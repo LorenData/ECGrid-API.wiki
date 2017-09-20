@@ -10,8 +10,9 @@ In a nutshell, Web Services are simply remote class library. It contains propert
 
 ## Attaching to the ECGridOS Web Services
 
-The ECGridOS most current web services are located at:
-    Production: [https://ecgridos.net/v3.2/prod/ECGridOS.asmx](https://ecgridos.net/v3.2/prod/ECGridOS.asmx)
+The ECGridOS most current web services are located at
+
+    [https://ecgridos.net/v3.2/prod/ECGridOS.asmx](https://ecgridos.net/v3.2/prod/ECGridOS.asmx)
 
 Given the confidential nature of electronic commerce, ECGridOS can only be accessed securely over HTTPS.
 
