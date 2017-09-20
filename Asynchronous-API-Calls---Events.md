@@ -71,7 +71,7 @@ namespace ECGrid_API
 
 ### C# Windows Forms
 
-![Form1](https://github.com/LorenData/ECGridOS_API/blob/master/Form1.png?raw=true)
+![Form1](https://github.com/LorenData/ECGridOS_API/blob/master/wiki_img/Form1.png)
 
 ```C#
 using System;
