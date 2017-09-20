@@ -14,7 +14,7 @@ A traditional Network, such as a VAN, provides its own routing and mailboxing se
 
 With this release of ECGridOS, a complete set of APIs allows the ECGrid attached Network to create and maintain individual mailboxes within their Network connection.
 
-![ECGrid Network](http://ecgridos.net/docs/scr/ECGRIDNE.gif)
+![ECGrid Network](https://github.com/LorenData/ECGridOS_API/blob/master/wiki_img/ECGridNetworkLayout.gif)
 
 Each Mailbox on ECGrid is assigned a unique MailboxID. The default Mailbox for each Network is 0 (zero).
 Redirecton
