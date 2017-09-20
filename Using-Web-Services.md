@@ -90,6 +90,7 @@ _C#_
 ```C#
 using ECGridService = <ProjectName>.net.ecgridos;
 ECGridService.ECGridOSAPIv3 ECGrid = new ECGridService.ECGridOSAPIv3();
+ECGridService.ParcelIDInfo Parcel = new ECGridService.ParcelIDInfo();
 Parcel = ECGrid.ParcelInBoxArchiveEx(SessionID, NetworkID, MailboxID, BeginDate, EndDate, EDGridIDFrom, ECGridIDTo, MailbagControlID, PageNo, RecordsPerPage);
 ```
 
