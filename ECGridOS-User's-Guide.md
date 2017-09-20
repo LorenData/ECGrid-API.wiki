@@ -4,7 +4,7 @@
 ***
 
 
-[About ECGridOs and Loren Data Corp.](https://github.com/LorenData/ECGridOS_API/wiki/About-ECGridOS-and-Loren-Data-Corp.)
+[About ECGridOS and Loren Data Corp.](https://github.com/LorenData/ECGridOS_API/wiki/About-ECGridOS-and-Loren-Data-Corp.)
 
 [Documentation & Nomenclature](https://github.com/LorenData/ECGridOS_API/wiki/Documentation-&-Nomenclature)
 
