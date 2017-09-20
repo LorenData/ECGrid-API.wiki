@@ -1,0 +1,791 @@
+[Back To Appendix Home](https://github.com/LorenData/ECGridOS_API/wiki/Appendix)
+
+***
+
+#### Acknowledgment
+
+   _String(0,511)_
+
+     Acknowledgment for this entity.
+ 
+***
+#### ActualBytes
+
+   _Integer_
+
+     The number of actual bytes. 
+ 
+***
+#### AuthLevel 
+
+   [AuthLevel ](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#authlevel )
+
+     An ENUM to represent the Authority Level for system access. 
+ 
+***
+#### BeginUsage
+
+   _System.DateTime_
+
+     If DateTime to begin or start using an entity. 
+ 
+***
+#### Bytes
+
+   _Integer_
+
+     The number of bytes for this entity. 
+ 
+***
+#### CarbonCopyID
+
+   _Integer_
+
+     The value assigned to a specific Carbon Copy entity. 
+ 
+***
+#### CCFrom
+
+   [ECGridIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/ECGridIDInfo)
+
+     An ECGridIDInfo Object matching the Carbon Copy interchange Sender. 
+ 
+***
+#### CCTo
+
+   [ECGridIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/ECGridIDInfo)
+
+     An ECGridIDInfo Object matching the Carbon Copy interchange Receiver. 
+ 
+***
+#### CellCarrier 
+
+   [CellCarrier](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#cellcarrier)
+
+     A ENUM to indicate the cell phone carrier in order to send SMS text messages. 
+ 
+***
+#### CellPhone 
+
+   _String(0,20)_
+
+     A cell phone number. 
+ 
+***
+#### Certificates
+
+   [CertificateInfo](https://github.com/LorenData/ECGridOS_API/wiki/CertificateInfo)[]
+
+     An array of CertificateInfo objects for the certificates of an entity. 
+ 
+***
+#### CommID
+
+   _Integer_
+
+     The CommID assigned to a AS2 Communication within a Mailbox within a Network on ECGrid.
+ 
+***
+#### Company 
+
+   _String(0,50)_
+
+     A company name. 
+ 
+***
+#### Completed
+
+   _System.DateTime_
+
+     The DateTime an entity was completed. 
+ 
+***
+#### CompressData
+
+   _Boolean_
+
+     If an entity requires data to be compressed or not. 
+ 
+***
+#### ContactEMail 
+
+   _String(6,48)_
+
+     The Email address of a contact person for the request. 
+ 
+***
+#### ContactName
+
+   _String(3,48)_
+
+     The name of a contact person for the request. 
+ 
+***
+#### ContactUser
+
+   [UserIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo)
+
+     A UserIDInfo Object to represent the contact user of this entity. 
+ 
+***
+#### Count
+
+   _Short_
+
+     The the number of records or entities. 
+ 
+***
+#### Created
+
+   _System.DateTime_
+
+     The DateTime an entity was created. 
+ 
+***
+#### DataEMail 
+
+   _String(0,511)_
+
+     When the data is to be forwarded to an SMTP or X.400 system, the e-mail address is entered here. X.400 addresses are noted by using "X400:" to prefix the address as in "X400:c=us;a=ecgrid;p=testdata;" 
+ 
+***
+#### Description
+
+   _String(3,35)_
+
+     The name associated with a Qualifier/ID pair.  
+ 
+***
+#### Direction 
+
+   [Direction](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#direction)
+
+    ENUM Indicating whether this was posted to an InBox or OutBox. 
+ 
+***
+
+#### DocumentType
+
+   _String_
+
+     The EDI document transaction try. 
+ 
+***
+#### ECGridID
+
+   _Integer_
+
+     A value representing a route-able address on ECGrid. See [ECGridIDs](https://github.com/LorenData/ECGridOS_API/wiki/Trading-Partners-&-ECGridIDs). 
+ 
+***
+#### Email
+
+   _String(1,50)_
+
+     A valid Email address. 
+ 
+***
+#### EncryptData
+
+   _Boolean_
+
+     If an entity requires data to be encrypted or not. 
+ 
+***
+#### EndUsage
+
+   _System.DateTime_
+
+     If DateTime to end or stop using an entity. 
+ 
+***
+#### FileName
+
+   _String_
+
+     The name of the file. 
+ 
+***
+#### FirstName
+
+   _String(1,50)_
+
+     A user's first name. 
+ 
+***
+#### Header
+
+   _String_
+
+     The EDI envelope header ISA or UNB.
+ 
+***
+#### Hosted
+
+   _Boolean_
+
+     If an entity is hosted on ECGrid or not. 
+ 
+***
+#### HTTPAuthentication
+
+   [HTTPAuthInfo](https://github.com/LorenData/ECGridOS_API/wiki/HTTPAuthInfo)
+
+     A HTTPAuthInfo Object to represent the HTTP authorization information of an entity. 
+ 
+***
+#### ID
+
+   _String(1,35)_
+
+     The X12 or EDIFACT ID for the ISA and UNB segments.
+ 
+***
+#### Identifier
+
+   _String_
+
+     The Unique AS2 Identifier to be used for an entity.
+ 
+***
+#### InterchangeControlID
+
+   _String_
+
+     The envelope control number for this interchange entity. 
+ 
+***
+#### InterchangeDateTime
+
+   _System.DateTime_
+
+     The date/time for this interchange.
+ 
+***
+#### InterchangeID
+
+   _Long_
+
+     The value assigned to a specific Interchange entity. 
+ 
+***
+#### InterchangeIDInfoList
+
+   [InterchangeIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeIDInfo)[]
+
+     A InterchangeIDInfo Object Collection of an entity. 
+ 
+***
+#### InterchangeProcessDate
+
+   _System.DateTime_
+
+     The date/time this interchange was processed.
+ 
+***
+#### Interchanges
+
+   [InterchangeIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeIDInfo)[]
+
+     A InterchangeIDInfo Object Collection of an entity. 
+ 
+***
+
+#### InterchangeNoteID
+
+   _Integer_
+
+     The serial number assigned to the specific Interconnect Note.  
+ 
+***
+
+#### LastName
+
+   _String(1,50)_
+
+     A user's last name. 
+ 
+***
+#### LastLogin 
+
+   _System.DateTime_
+
+     The last date/time this User logged in.
+ 
+***
+#### LastTraffic
+
+   _System.DateTime_
+
+     The last DateTime the an entity had traffic. 
+ 
+***
+#### LastTrafficInbound
+
+   _System.DateTime_
+
+     The last DateTime the an entity had inbound traffic. 
+ 
+***
+#### LastTrafficOutbound
+
+   _System.DateTime_
+
+     The last DateTime the an entity had outbound traffic. 
+ 
+***
+#### LocalStatus
+
+   _Short_
+
+   This is a status set by the developer to indicate local disposition of the Parcel. The default is 0. Values 0-31 are reserved for ECGridOS designated common values. 
+
+***
+#### LocalStatusDate
+
+   _System.DateTime_
+
+   The date/time of the local status.
+
+***
+#### LockedOut 
+
+   _Boolean_
+
+     Whether or not the User is currently locked out. 
+ 
+***
+#### Log
+
+   [ManifestInfo](https://github.com/LorenData/ECGridOS_API/wiki/ManifestInfo)[]
+
+     A ManifestInfo Object Collection of an entity. 
+ 
+***
+#### LoginName
+
+   _String(8,16)_
+
+     A user's login name. 
+ 
+***
+#### MailbagControlID
+
+   _String_
+
+     The X12.56 Mailbag Number if applied to this Parcel. 
+ 
+***
+#### MailboxDefault
+
+   _Boolean_
+
+     true if this mailbox is the default, False if it is not.
+
+#### MailboxID
+
+   _Integer_
+
+     The MailboxID assigned to a Mailbox within a Network on ECGrid. 
+ 
+***
+#### MailboxIDFrom
+
+   _Integer_
+
+     The MailboxID the entity is from. 
+ 
+***
+#### MailboxIDTo
+
+   _Integer_
+
+     The MailboxID the entity is to. 
+ 
+***
+#### MailboxName
+
+   _String(3,40)_
+
+     The name of the Mailbox. 
+ 
+***
+#### MailboxNameFrom
+
+   _String(3,40)_
+
+     The name of the Mailbox the entity is from. 
+ 
+***
+#### MailboxNameTo
+
+   _String(3,40)_
+
+     The name of the Mailbox the entity is to. 
+ 
+***
+#### MailTo
+
+   _String_
+
+     The list of e-mail addresses the note was sent to.  
+ 
+***
+#### MimeTypeOverride
+
+   _String_
+
+     The Multipurpose Internet Mail Extension to convert to in order to supersede/override the original. 
+ 
+***
+#### Modified
+
+   _System.DateTime_
+
+     The DateTime an entity was last modified. 
+ 
+***
+#### NetOps 
+
+   [UserIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo)
+
+     The ECGrid Network Operations technician assigned to the request. This is only partially implemented for v2.0 for backwards compatibility.
+ 
+***
+#### NetworkID
+
+   _Integer_
+
+     The NetworkID assigned to a Network on ECGrid. 
+ 
+***
+#### NetworkIDFrom
+
+   _Integer_
+
+     The NetworkID the entity is from. 
+ 
+***
+#### NetworkIDTo
+
+   _Integer_
+
+     The NetworkID the entity is to. 
+ 
+***
+#### NetworkName
+
+   _String(0,40)_
+
+     The name of the Network. 
+ 
+***
+#### NetworkNameFrom
+
+   _String(0,40)_
+
+     The name of the Network the entity is from. 
+ 
+***
+#### NetworkNameTo
+
+   _String(0,40)_
+
+     The name of the Network the entity is to. 
+ 
+***
+#### Note
+
+   _String(0,250)_
+
+     The text of the Note itself.
+ 
+***
+#### NoteDate
+
+   _System.DateTime_
+
+   The date/time the Note was posted to the system (UTC). 
+
+***
+#### OpenSessions 
+
+   _Short_
+
+     Number of current open sessions for this User.
+ 
+***
+#### OriginalFrom
+
+   [ECGridIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/ECGridIDInfo)
+
+     An ECGridIDInfo Object matching the Original interchange Sender. 
+ 
+***
+#### OriginalTo
+
+   [ECGridIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/ECGridIDInfo)
+
+     An ECGridIDInfo Object matching the Original interchange Receiver. 
+ 
+***
+#### Owner
+
+   [UserIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo)
+
+     A UserIDInfo Object to represent the owner of an entity. 
+ 
+***
+#### OwnerInfo
+
+   [ECGridOwnerInfo](https://github.com/LorenData/ECGridOS_API/wiki/ECGridOwnerInfo)
+   [NetworkOwnerInfo](https://github.com/LorenData/ECGridOS_API/wiki/NetworkOwnerInfo)
+   [MailboxOwnerInfo](https://github.com/LorenData/ECGridOS_API/wiki/MailboxOwnerInfo)
+
+     The OwnerInfo object is only returned if the current UserID has sufficient ownership rights to this entry; otherwise, a value of Nothing is returned for this object. Network-level users can see this information for any ECGridID in any Mailbox on the Network. Mailbox-level users only see this information within their own mailbox. 
+ 
+***
+#### PageNumber
+
+   _Short_
+
+     The page number. 
+ 
+***
+#### PageSize
+
+   _Short_
+
+     The size of the page. 
+ 
+***
+#### ParcelBytes
+
+   _Integer_
+
+     The total number of bytes in the Parcel. This includes all interchanges and any X12.56 mailbag segments if present in the Parcel. 
+ 
+***
+#### ParcelDate
+
+   _System.DateTime_
+
+     The date/time the Parcel was uploaded or created on ECGrid (UTC). 
+ 
+***
+#### ParcelID 
+
+   _Long_
+
+     The value assigned to track a specific Parcel on ECGrid. 
+ 
+***
+#### Parcels
+
+   [ParcelIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/ParcelIDInfo)[]
+
+     An ParcelIDInfo Object collection for this interchange. 
+ 
+***
+#### Phone
+
+   _String(0,20)_
+
+     A phone number. 
+ 
+***
+#### PostedBy
+
+   _String_
+
+     The name of the person or system that posted the note. 
+ 
+***
+#### Qualifier
+
+   _String(0,3)_
+
+     The X12 or EDIFACT ID Qualifier for the ISA and UNB segments. 
+ 
+***
+#### Receipt
+
+   [ReceiptType](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#receipttype)
+
+     An ENUM to represent the Type of Receipt to use for an entity. 
+ 
+***
+#### RecoveryQuestion 
+
+   _String(0,16)_
+
+     A user defined question used to restore lost password or to activate an account with too many failed logins. 
+ 
+***
+#### Reference1 
+
+   _String(0,50)_
+
+     A user-defined reference number to attach to a Interconnect request for TP1. 
+ 
+***
+#### Reference2 
+
+   _String(0,50)_
+
+     A user-defined reference number to attach to a Interconnect request for TP2. 
+ 
+***
+#### RequestorUser
+
+   [UserIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo)
+
+     A UserIDInfo Object to represent the requestor of this entity. 
+ 
+***
+#### SignData
+
+   _Boolean_
+
+     If an entity requires data to have a digital signature or not. 
+ 
+***
+#### SSLClientAuthentication
+
+   _Boolean_
+
+     If an entity requires SSL Client Authentication or not. 
+ 
+***
+#### Standard
+
+   [EDIStandard](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#edistandard)
+
+     An ENUM to represent the EDI Standard of an entity. 
+ 
+***
+#### Status
+
+   [Status](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#status)
+
+   [StatusInterconnect](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#statusinterconnect)
+
+     An ENUM to represent the status an entity. 
+ 
+***
+#### StatusCode
+
+   _String_
+
+   [Interchange Status Code](https://github.com/LorenData/ECGridOS_API/wiki/Interchange-Status-Codes) for this entity. 
+   [Parcel Status Code](https://github.com/LorenData/ECGridOS_API/wiki/Parcel-(Mailbag)-Status-Codes) for this entity. 
+
+***
+#### StatusDate
+
+   _System.DateTime_
+
+     The date/time for this Status.
+ 
+***
+#### StatusMessage
+
+   _String_
+
+   [Interchange Status Message](https://github.com/LorenData/ECGridOS_API/wiki/Interchange-Status-Codes) for this entity. 
+   [Parcel Status Message](https://github.com/LorenData/ECGridOS_API/wiki/Parcel-(Mailbag)-Status-Codes) for this entity. 
+ 
+***
+#### TimeZoneOffset  
+
+   _Short_
+
+     The number of minutes + or - the user local time is from UTC. 
+ 
+***
+#### TotalPages
+
+   _Short_
+
+     The the total number of pages. 
+ 
+***
+#### TotalRecords
+
+   _Integer_
+
+     The the total number of records. 
+ 
+***
+#### TP1
+
+   [ECGridIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/ECGridIDInfo)
+
+     An ECGridIDInfo Object for the requesting Trading Partner. 
+ 
+***
+#### TP2
+
+   [ECGridIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/ECGridIDInfo)
+
+     An ECGridIDInfo Object for the requesting Trading Partner. 
+ 
+***
+#### TPFrom
+
+   [ECGridIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/ECGridIDInfo)
+
+     An ECGridIDInfo Object matching the TP interchange Sender. 
+ 
+***
+#### TPTo
+
+   [ECGridIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/ECGridIDInfo)
+
+     An ECGridIDInfo Object matching the TP interchange Receiver. 
+ 
+***
+#### TransactionSet
+
+   _String(0,20)_
+
+     String to match the Transaction Set type, standard dependent. 
+ 
+***
+#### UniqueID
+
+   _String_
+
+     Unique ID for an interconnect. 
+ 
+***
+#### URL
+
+   _String_
+
+     Uniform Resource Locator: a specific web page or file on the internet. 
+ 
+***
+#### UserID
+
+   _Integer_
+
+     A numeric value used to represent a specific user on the system. 
+ 
+***
+#### UseType
+
+   [UseType](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#usetype)
+
+     An ENUM to represent the type of use for an entity. 
+ 
+***
+#### Valid
+
+   [ParcelValid](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#parcelvalid)
+
+    ENUM Indicating whether this Parcel was able to be processed completely. 
+ 
+***
+
+[Back To Appendix Home](https://github.com/LorenData/ECGridOS_API/wiki/Appendix)
