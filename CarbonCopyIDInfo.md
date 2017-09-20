@@ -1,4 +1,4 @@
-[Back To Object Classes](https://github.com/gmkolinski15/ECGridOS_API_Test/wiki/Object-Classes)
+[Back To Object Classes](https://github.com/LorenData/ECGridOS_API/wiki/Object-Classes)
 
 ***
 
@@ -21,18 +21,18 @@ public partial class CarbonCopyIDInfo {
 ***
 ## Public Properties
 
-* [CarbonCopyID](https://github.com/gmkolinski15/ECGridOS_API_Test/wiki/Class-Properties#carboncopyid)
-* [NetworkID](https://github.com/gmkolinski15/ECGridOS_API_Test/wiki/Class-Properties#networkid)
-* [MailboxID](https://github.com/gmkolinski15/ECGridOS_API_Test/wiki/Class-Properties#mailboxid)
-* [Created](https://github.com/gmkolinski15/ECGridOS_API_Test/wiki/Class-Properties#created)
-* [Modified](https://github.com/gmkolinski15/ECGridOS_API_Test/wiki/Class-Properties#modified)
-* [Status](https://github.com/gmkolinski15/ECGridOS_API_Test/wiki/Class-Properties#status)
-* [OriginalFrom](https://github.com/gmkolinski15/ECGridOS_API_Test/wiki/Class-Properties#originalfrom)
-* [OriginalTo](https://github.com/gmkolinski15/ECGridOS_API_Test/wiki/Class-Properties#originalto)
-* [CCFrom](https://github.com/gmkolinski15/ECGridOS_API_Test/wiki/Class-Properties#ccfrom)
-* [CCTo](https://github.com/gmkolinski15/ECGridOS_API_Test/wiki/Class-Properties#ccto)
-* [TransactionSet](https://github.com/gmkolinski15/ECGridOS_API_Test/wiki/Class-Properties#transactionset)
+* [CarbonCopyID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#carboncopyid)
+* [NetworkID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networkid)
+* [MailboxID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#mailboxid)
+* [Created](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#created)
+* [Modified](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#modified)
+* [Status](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#status)
+* [OriginalFrom](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#originalfrom)
+* [OriginalTo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#originalto)
+* [CCFrom](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ccfrom)
+* [CCTo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ccto)
+* [TransactionSet](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#transactionset)
 
 ***
 
-[Back To Object Classes](https://github.com/gmkolinski15/ECGridOS_API_Test/wiki/Object-Classes)
+[Back To Object Classes](https://github.com/LorenData/ECGridOS_API/wiki/Object-Classes)
