@@ -93,7 +93,7 @@ ECGridService.ECGridOSAPIv3 ECGrid = new ECGridService.ECGridOSAPIv3();
 Parcel = ECGrid.ParcelInBoxArchiveEx(SessionID, NetworkID, MailboxID, BeginDate, EndDate, EDGridIDFrom, ECGridIDTo, MailbagControlID, PageNo, RecordsPerPage);
 ```
 
-of if you prefer generics
+of if you prefer
 
 ```C#
 using ECGridService = <ProjectName>.net.ecgridos;
