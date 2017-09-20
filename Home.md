@@ -1,0 +1,11 @@
+# Welcome to the ECGridOS API Documentation wiki!
+
+ECGridOS uses SOAP protocol for its web services and the documentation contains the following sections. The example code provided is there for your reference only to give you a starting point for using this API not as a complete solution. We encourage you to provide feedback, ask questions, and share your code/experiences using the ECGridOS API in our issues section. As this is an active and evolving API this documentation may not be 100% inclusive.
+
+***
+
+[ECGridOS User's Guide](https://github.com/LorenData/ECGridOS_API/wiki/ECGridOS-User's-Guide) - The basics on how to use the API. 
+
+[ECGridOS API Calls](https://github.com/LorenData/ECGridOS_API/wiki/ECGridOS-API-Calls) - A Description of the API Calls.
+
+[Appendix](https://github.com/LorenData/ECGridOS_API/wiki/Appendix) - Definitions of API Classes, Parameters, Return Values, ENUMs Etc..
