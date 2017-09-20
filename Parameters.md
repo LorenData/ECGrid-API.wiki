@@ -1,0 +1,343 @@
+[Back To Appendix Home](https://github.com/LorenData/ECGridOS_API/wiki/Appendix)
+
+***
+
+#### AS2Identifier
+
+   _String_
+
+     The Unique AS2 Identifier to be used for this AS2 connection.
+ 
+***
+
+#### AuthLevel
+
+   _[AuthLevel](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#authlevel)_
+
+     The Authority Level required to access this specific note. An AuthLevel of MailboxUser allows everyone to view the note. 
+
+***
+
+#### BeginDate
+
+   _System.DateTime_
+
+     The DateTime to begin the result return or search of an Inbox or Outbox.
+
+***
+
+#### BeginUsage
+
+   _System.DateTime_
+
+     The DateTime to begin using this AS2 Connection.
+
+***
+
+#### CarbonCopyID
+
+   _Integer_
+
+     The value assigned to a specific Carbon Copy entry. 
+
+***
+
+#### CompressData
+
+   _Boolean_
+
+     If this AS2 Connection will compress the data.
+
+***
+#### ECGridID
+
+   _Integer_
+
+     The ECGridID representing the sending Trading Partner. 
+
+***
+#### ECGridIDCCFrom
+
+   _Integer_
+
+     The Trading Partner a Carbon Copy is to be sent from.  See [ECGridIDs](https://github.com/LorenData/ECGridOS_API/wiki/Trading-Partners-&-ECGridIDs). 
+
+***
+
+#### ECGridIDCCTo
+
+   _Integer_
+
+     The Trading Partner a Carbon Copy is to be sent to. See [ECGridIDs](https://github.com/LorenData/ECGridOS_API/wiki/Trading-Partners-&-ECGridIDs). 
+
+***
+
+#### ECGridIDFrom
+
+   _Integer_
+
+     The ECGridID representing the sending Trading Partner. The ECGridID representing the Original Sending Trading Partner. User -1 to match any.  See [ECGridIDs](https://github.com/LorenData/ECGridOS_API/wiki/Trading-Partners-&-ECGridIDs). 
+
+***
+
+#### ECGridHosted
+
+   _Boolean_
+
+     If this AS2 Connection will be hosted on ECGrid.
+
+***
+
+#### ECGridIDTo
+
+   _Integer_
+
+     The Trading Partner a Carbon Copy is to be sent from. The ECGridID representing the Original Receiving Trading Partner. User -1 to match any. See [ECGridIDs](https://github.com/LorenData/ECGridOS_API/wiki/Trading-Partners-&-ECGridIDs). 
+
+#### eMailTo
+
+   _[eMailTo](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#emailto)_
+
+     A flag to indicate to whom a note or update should be emailed. 
+
+***
+
+#### EncryptData
+
+   _Boolean_
+
+     If this AS2 Connection will use encrypted data.
+
+***
+
+#### EndDate
+
+   _System.DateTime_
+
+     The DateTime to begin the result return or search of an Inbox or Outbox.
+
+***
+
+#### EndUsage
+
+   _System.DateTime_
+
+     The DateTime to end using this AS2 Connection.
+
+***
+
+#### HTTPAuthentication
+
+   _[HTTPAuthType](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#httpauthtype)_
+
+     The type of HTTPAuthentication expressed as an Integer - Basic (2), Digest (1), None (0)
+
+***
+
+#### HTTPPassword
+
+   _String_
+
+     The password for HTTPAuthentication - if none use empty string.
+
+***
+
+#### HTTPUser
+
+   _String_
+
+     The user for HTTPAuthentication - if none use empty string.
+
+***
+
+#### InterchangeControlID
+
+   _String_
+
+     The interchange control ID of the envelope.
+
+***
+
+#### InterchangeHeader
+
+   _String or Base64 Byte[]_
+
+     The EDI interchange header envelope.
+
+***
+
+#### InterchangeID
+
+   _Integer_
+
+     The value assigned to a specific interchange. 
+
+***
+
+#### Length
+
+   _Short_
+
+     The Number of characters or positions for a string/number.
+
+***
+
+#### MaxDays
+
+   _Short_
+
+     The Max Number of Days returned.
+
+***
+
+#### MailboxID
+
+   _Integer_
+
+     The ECGrid MailboxID assigned to the ID on the specified network. 
+
+***
+
+#### NetworkID 
+
+   _Integer_
+    
+    The ECGrid NetworkID assigned to the network. 
+
+***
+
+#### NewPassword  
+
+   _String(8,32)_
+
+     A "strong" password with a minimum length of 8 and maximum length of 32.  
+
+***
+
+#### Note 
+
+   _String(0,250)_
+
+     A free-form note to document the transaction. 
+
+***
+
+#### OldPassword
+
+   _String(8,32)_
+
+     Must match current session password.  
+
+***
+#### OtherEMailAddress 
+
+   _String(0,48)_
+
+     A valid e-mail address outside of a system User address. 
+
+***
+#### OwnerUserID
+
+   _Integer_
+
+     The ECGrid UserID for the owner of this AS2 Connection assigned to the ID on the specified mailbox. 
+
+***
+
+#### PageNo
+
+   _Short_
+
+     The number of pages to return.
+
+***
+
+#### ReceiptType 
+
+   _[ReceiptType](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#receipttype)_
+
+     The type of MDN Receipt expressed as an Integer ENUM
+
+***
+
+#### RecordsPerPage
+
+   _Short_
+
+     The Number of records to return per page.
+
+***
+
+#### SessionID
+
+   _String - GUID_
+    
+    The current session's GUID in string format. This is a 32-character hexidecimal string in the format:00000000-0000-0000-0000-000000000000. This is your API Key. For Legacy Calls this is the value returned by the Login() function.
+  
+***   
+#### ShowInactive 
+
+   _Boolean_
+
+     A logical flag which determines if Inactive (Suspended and Terminated) records should be included in the return set. 
+
+***
+#### SignData
+
+   _Boolean_
+
+     If this AS2 Connection will use a digital signature.
+
+***
+
+#### Status
+
+   _[Status](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#status)_
+
+     The type of Use this AS2 connection will be used for expressed as an Integer ENUM
+
+   _[StatusInterconnect](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#statusinterconnect)_
+
+     A numeric value representing the Interconnect's status expressed as an Short ENUM. 
+
+***
+
+#### TransactionSet  
+
+   _String(0,20)_
+
+     String to match the Transaction Set type, standard dependant. 
+
+***
+
+#### UniqueID
+
+    _String - GUID_
+    
+     GUID in string format. This is a 32-character hexidecimal string in the format:00000000-0000-0000-0000-000000000000. 
+
+#### URL
+
+   _String_
+
+     The URL that AS2 Connection uses to communicate/connect.
+
+***
+
+#### UserID
+
+   _Integer_
+
+     A numeric value used to represent a specific user on the system.
+
+***
+
+#### UseType
+
+   _[UseType](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#usetype)_
+
+     The type of Use this AS2 connection will be used for expressed as an Integer ENUM
+
+***
+
+[Back To Appendix Home](https://github.com/LorenData/ECGridOS_API/wiki/Appendix)
