@@ -451,31 +451,31 @@ _\*\*\* Requires NetOps authorization. \*\*\*_
 
     Upload an X12 or EDIFACT Parcel to the OutBox with GZip Compression.
 ***
-### [ReportInstantStats]()
+### [ReportInstantStats](https://github.com/LorenData/ECGridOS_API/wiki/ReportInstantStats)
 
     Instant Statistics for the Session Network/Mailbox.
 ***
-### [ReportInstantStatsEx]()
+### [ReportInstantStatsEx](https://github.com/LorenData/ECGridOS_API/wiki/ReportInstantStatsEx)
 
     Instant Statistics for a specified Network/Mailbox.
 ***
-### [ReportMonthly]()
+### [ReportMonthly](https://github.com/LorenData/ECGridOS_API/wiki/ReportMonthly)
 
     Selected Monthly Report for the Session Network/Mailbox.
 ***
-### [ReportMonthlyEx]()
+### [ReportMonthlyEx](https://github.com/LorenData/ECGridOS_API/wiki/ReportMonthlyEx)
 
     Selected Monthly Report for a specified Network/Mailbox.
 ***
-### [ReportTrafficStats]()
+### [ReportTrafficStats](https://github.com/LorenData/ECGridOS_API/wiki/ReportTrafficStats)
 
     Statistical Traffic Report for a period of time for the Session Network/Mailbox.
 ***
-### [ReportTrafficStatsEx]()
+### [ReportTrafficStatsEx](https://github.com/LorenData/ECGridOS_API/wiki/ReportTrafficStatsEx)
 
     Statistical Traffic Report for a period of time for a specified Network/Mailbox.
 ***
-### [ReportTrafficStatsPublic]()
+### [ReportTrafficStatsPublic](https://github.com/LorenData/ECGridOS_API/wiki/ReportTrafficStatsPublic)
 
     Statistical Public System-Wide Traffic Report for Last 72 Hours.
 ***
