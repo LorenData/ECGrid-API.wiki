@@ -28,10 +28,7 @@ Selected Monthly Report for the Session Network/Mailbox.
 
 The current reports available are:
 
-Report
-	
-
-Number|Description
+Report|Description
 ------|------------
 1|Traffic Summary by Day
 2|Traffic Summary by Trading Partner
