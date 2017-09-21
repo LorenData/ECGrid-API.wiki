@@ -479,15 +479,15 @@ _\*\*\* Requires NetOps authorization. \*\*\*_
 
     Statistical Public System-Wide Traffic Report for Last 72 Hours.
 ***
-### [SessionLog]()
+### [SessionLog](https://github.com/LorenData/ECGridOS_API/wiki/SessionLog)
 
     Get a Session Log for the Session User.
 ***
-### [SessionLogCurrent]()
+### [SessionLogCurrent](https://github.com/LorenData/ECGridOS_API/wiki/SessionLogCurrent)
 
     Get a Session Log for the Current Session.
 ***
-### [SessionLogEx]()
+### [SessionLogEx](https://github.com/LorenData/ECGridOS_API/wiki/SessionLogEx)
 
     Get a Session Log for a specified User.
 ***
