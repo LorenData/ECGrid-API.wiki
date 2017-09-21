@@ -519,7 +519,7 @@ _\*\*\* Requires NetOps authorization. \*\*\*_
 
     Detail for an ECGridID.
 ***
-### [TPList]()
+### [TPList](https://github.com/LorenData/ECGridOS_API/wiki/TPList)
 
     List all Trading Partners in the Session Network/Mailbox.
 ***
