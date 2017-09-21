@@ -1,0 +1,458 @@
+[Back To Common API Calls](https://github.com/LorenData/ECGridOS_API/wiki/Common-API-Calls)
+
+***
+
+List of Parcels which are in process for the session Network/Mailbox.
+
+```C#
+ public ParcelIDInfoCollection ParcelOutBoxInProcess(string SessionID)
+```
+
+***
+
+## Parameters:
+
+  * [SessionID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#sessionid) - String - GUID
+
+***
+
+## Returns
+
+   [ParcelIDInfoCollection](https://github.com/LorenData/ECGridOS_API/wiki/ParcelIDInfoCollection)
+
+***
+
+## Remarks
+
+***
+
+## Code Example
+
+C#
+```C#
+using System.Xml;
+using System.Web.Services.Protocols;
+using ECGridService = <ProjectName>.net.ecgridos;
+
+try
+{
+    using (ECGridService.ECGridOSAPIv3 ECGrid = new ECGridService.ECGridOSAPIv3())
+    {
+        try
+        {
+            string SessionID = "00000000-0000-0000-0000-000000000000";
+
+            ECGridService.ParcelIDInfoCollection ParcelOutBoxInProcessResults = ECGrid.ParcelOutBoxInProcess(SessionID);
+
+            Console.WriteLine(ParcelOutBoxInProcessResults.Count);
+            if (ParcelOutBoxInProcessResults.Count > 0)
+            {
+                 ECGridService.ParcelIDInfo[] BoxParcels = ParcelOutBoxInProcessResults.ParcelIDInfoList;
+
+                 foreach (var Parcel in BoxParcels)
+                 {
+                     Console.WriteLine(Parcel.ParcelID);
+                     Console.WriteLine(Parcel.StatusCode);
+                     Console.WriteLine(Parcel.FileName);
+                     Console.WriteLine(Parcel.Acknowledgment);
+                 }
+            }
+
+        }
+        catch (SoapException SoapEx)
+        {
+            // See SOAP Exceptions in the Appendix
+            var ECG_Ex = CatchException(SoapEx);
+            Console.WriteLine($"ECGridOS Soap Exception: {ECG_Ex.ErrorCode} , Item: {ECG_Ex.ErrorItem}, Message: {ECG_Ex.ErrorMessage}, String: {ECG_Ex.ErrorString}");
+        }
+    } // END USING
+}
+catch (Exception ex){ Console.WriteLine("Unhandled Exception: " + ex.ToString()); }
+```
+
+***
+
+## SOAP 1.1 
+
+The following is a sample SOAP 1.1 request and response. The placeholders shown need to be replaced with actual values.
+
+```XML
+POST /v3.2/prod/ecgridos.asmx HTTP/1.1
+Host: ecgridos.net
+Content-Type: text/xml; charset=utf-8
+Content-Length: length
+SOAPAction: "http://ecgridos.net/ParcelOutBoxInProcess"
+
+<?xml version="1.0" encoding="utf-8"?>
+<soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+  <soap:Body>
+    <ParcelOutBoxInProcess xmlns="http://ecgridos.net/">
+      <SessionID>string</SessionID>
+    </ParcelOutBoxInProcess>
+  </soap:Body>
+</soap:Envelope>
+```
+
+```XML
+HTTP/1.1 200 OK
+Content-Type: text/xml; charset=utf-8
+Content-Length: length
+
+<?xml version="1.0" encoding="utf-8"?>
+<soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+  <soap:Body>
+    <ParcelOutBoxInProcessResponse xmlns="http://ecgridos.net/">
+      <ParcelOutBoxInProcessResult>
+        <PageSize>short</PageSize>
+        <PageNumber>short</PageNumber>
+        <Count>short</Count>
+        <TotalRecords>int</TotalRecords>
+        <TotalPages>short</TotalPages>
+        <ParcelIDInfoList>
+          <ParcelIDInfo>
+            <ParcelID>long</ParcelID>
+            <ParcelBytes>int</ParcelBytes>
+            <ParcelDate>dateTime</ParcelDate>
+            <ActualBytes>int</ActualBytes>
+            <NetworkIDFrom>int</NetworkIDFrom>
+            <NetworkNameFrom>string</NetworkNameFrom>
+            <MailboxIDFrom>int</MailboxIDFrom>
+            <MailboxNameFrom>string</MailboxNameFrom>
+            <NetworkIDTo>int</NetworkIDTo>
+            <NetworkNameTo>string</NetworkNameTo>
+            <MailboxIDTo>int</MailboxIDTo>
+            <MailboxNameTo>string</MailboxNameTo>
+            <FileName>string</FileName>
+            <MailbagControlID>string</MailbagControlID>
+            <StatusDate>dateTime</StatusDate>
+            <StatusCode>string</StatusCode>
+            <StatusMessage>string</StatusMessage>
+            <LocalStatus>short</LocalStatus>
+            <LocalStatusDate>dateTime</LocalStatusDate>
+            <Valid>Pending or Invalid or Valid or ValidPartialRouted or ValidNoneRouted</Valid>
+            <Acknowledgment>string</Acknowledgment>
+            <Direction>NoDir or OutBox or InBox</Direction>
+            <Interchanges xsi:nil="true" />
+            <Log xsi:nil="true" />
+          </ParcelIDInfo>
+          <ParcelIDInfo>
+            <ParcelID>long</ParcelID>
+            <ParcelBytes>int</ParcelBytes>
+            <ParcelDate>dateTime</ParcelDate>
+            <ActualBytes>int</ActualBytes>
+            <NetworkIDFrom>int</NetworkIDFrom>
+            <NetworkNameFrom>string</NetworkNameFrom>
+            <MailboxIDFrom>int</MailboxIDFrom>
+            <MailboxNameFrom>string</MailboxNameFrom>
+            <NetworkIDTo>int</NetworkIDTo>
+            <NetworkNameTo>string</NetworkNameTo>
+            <MailboxIDTo>int</MailboxIDTo>
+            <MailboxNameTo>string</MailboxNameTo>
+            <FileName>string</FileName>
+            <MailbagControlID>string</MailbagControlID>
+            <StatusDate>dateTime</StatusDate>
+            <StatusCode>string</StatusCode>
+            <StatusMessage>string</StatusMessage>
+            <LocalStatus>short</LocalStatus>
+            <LocalStatusDate>dateTime</LocalStatusDate>
+            <Valid>Pending or Invalid or Valid or ValidPartialRouted or ValidNoneRouted</Valid>
+            <Acknowledgment>string</Acknowledgment>
+            <Direction>NoDir or OutBox or InBox</Direction>
+            <Interchanges xsi:nil="true" />
+            <Log xsi:nil="true" />
+          </ParcelIDInfo>
+        </ParcelIDInfoList>
+      </ParcelOutBoxInProcessResult>
+    </ParcelOutBoxInProcessResponse>
+  </soap:Body>
+</soap:Envelope>
+```
+
+***
+
+## SOAP 1.2
+
+The following is a sample SOAP 1.2 request and response. The placeholders shown need to be replaced with actual values.
+
+```XML
+POST /v3.2/prod/ecgridos.asmx HTTP/1.1
+Host: ecgridos.net
+Content-Type: application/soap+xml; charset=utf-8
+Content-Length: length
+
+<?xml version="1.0" encoding="utf-8"?>
+<soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
+  <soap12:Body>
+    <ParcelOutBoxInProcess xmlns="http://ecgridos.net/">
+      <SessionID>string</SessionID>
+    </ParcelOutBoxInProcess>
+  </soap12:Body>
+</soap12:Envelope>
+```
+
+```XML
+HTTP/1.1 200 OK
+Content-Type: application/soap+xml; charset=utf-8
+Content-Length: length
+
+<?xml version="1.0" encoding="utf-8"?>
+<soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
+  <soap12:Body>
+    <ParcelOutBoxInProcessResponse xmlns="http://ecgridos.net/">
+      <ParcelOutBoxInProcessResult>
+        <PageSize>short</PageSize>
+        <PageNumber>short</PageNumber>
+        <Count>short</Count>
+        <TotalRecords>int</TotalRecords>
+        <TotalPages>short</TotalPages>
+        <ParcelIDInfoList>
+          <ParcelIDInfo>
+            <ParcelID>long</ParcelID>
+            <ParcelBytes>int</ParcelBytes>
+            <ParcelDate>dateTime</ParcelDate>
+            <ActualBytes>int</ActualBytes>
+            <NetworkIDFrom>int</NetworkIDFrom>
+            <NetworkNameFrom>string</NetworkNameFrom>
+            <MailboxIDFrom>int</MailboxIDFrom>
+            <MailboxNameFrom>string</MailboxNameFrom>
+            <NetworkIDTo>int</NetworkIDTo>
+            <NetworkNameTo>string</NetworkNameTo>
+            <MailboxIDTo>int</MailboxIDTo>
+            <MailboxNameTo>string</MailboxNameTo>
+            <FileName>string</FileName>
+            <MailbagControlID>string</MailbagControlID>
+            <StatusDate>dateTime</StatusDate>
+            <StatusCode>string</StatusCode>
+            <StatusMessage>string</StatusMessage>
+            <LocalStatus>short</LocalStatus>
+            <LocalStatusDate>dateTime</LocalStatusDate>
+            <Valid>Pending or Invalid or Valid or ValidPartialRouted or ValidNoneRouted</Valid>
+            <Acknowledgment>string</Acknowledgment>
+            <Direction>NoDir or OutBox or InBox</Direction>
+            <Interchanges xsi:nil="true" />
+            <Log xsi:nil="true" />
+          </ParcelIDInfo>
+          <ParcelIDInfo>
+            <ParcelID>long</ParcelID>
+            <ParcelBytes>int</ParcelBytes>
+            <ParcelDate>dateTime</ParcelDate>
+            <ActualBytes>int</ActualBytes>
+            <NetworkIDFrom>int</NetworkIDFrom>
+            <NetworkNameFrom>string</NetworkNameFrom>
+            <MailboxIDFrom>int</MailboxIDFrom>
+            <MailboxNameFrom>string</MailboxNameFrom>
+            <NetworkIDTo>int</NetworkIDTo>
+            <NetworkNameTo>string</NetworkNameTo>
+            <MailboxIDTo>int</MailboxIDTo>
+            <MailboxNameTo>string</MailboxNameTo>
+            <FileName>string</FileName>
+            <MailbagControlID>string</MailbagControlID>
+            <StatusDate>dateTime</StatusDate>
+            <StatusCode>string</StatusCode>
+            <StatusMessage>string</StatusMessage>
+            <LocalStatus>short</LocalStatus>
+            <LocalStatusDate>dateTime</LocalStatusDate>
+            <Valid>Pending or Invalid or Valid or ValidPartialRouted or ValidNoneRouted</Valid>
+            <Acknowledgment>string</Acknowledgment>
+            <Direction>NoDir or OutBox or InBox</Direction>
+            <Interchanges xsi:nil="true" />
+            <Log xsi:nil="true" />
+          </ParcelIDInfo>
+        </ParcelIDInfoList>
+      </ParcelOutBoxInProcessResult>
+    </ParcelOutBoxInProcessResponse>
+  </soap12:Body>
+</soap12:Envelope>
+```
+
+***
+
+## HTTP GET
+
+The following is a sample HTTP GET request and response. The placeholders shown need to be replaced with actual values.
+
+```HTTP
+GET /v3.2/prod/ecgridos.asmx/ParcelOutBoxInProcess?SessionID=string HTTP/1.1
+Host: ecgridos.net
+```
+
+```XML
+HTTP/1.1 200 OK
+Content-Type: text/xml; charset=utf-8
+Content-Length: length
+
+<?xml version="1.0" encoding="utf-8"?>
+<ParcelIDInfoCollection xmlns="http://ecgridos.net/">
+  <PageSize>short</PageSize>
+  <PageNumber>short</PageNumber>
+  <Count>short</Count>
+  <TotalRecords>int</TotalRecords>
+  <TotalPages>short</TotalPages>
+  <ParcelIDInfoList>
+    <ParcelIDInfo>
+      <ParcelID>long</ParcelID>
+      <ParcelBytes>int</ParcelBytes>
+      <ParcelDate>dateTime</ParcelDate>
+      <ActualBytes>int</ActualBytes>
+      <NetworkIDFrom>int</NetworkIDFrom>
+      <NetworkNameFrom>string</NetworkNameFrom>
+      <MailboxIDFrom>int</MailboxIDFrom>
+      <MailboxNameFrom>string</MailboxNameFrom>
+      <NetworkIDTo>int</NetworkIDTo>
+      <NetworkNameTo>string</NetworkNameTo>
+      <MailboxIDTo>int</MailboxIDTo>
+      <MailboxNameTo>string</MailboxNameTo>
+      <FileName>string</FileName>
+      <MailbagControlID>string</MailbagControlID>
+      <StatusDate>dateTime</StatusDate>
+      <StatusCode>string</StatusCode>
+      <StatusMessage>string</StatusMessage>
+      <LocalStatus>short</LocalStatus>
+      <LocalStatusDate>dateTime</LocalStatusDate>
+      <Valid>Pending or Invalid or Valid or ValidPartialRouted or ValidNoneRouted</Valid>
+      <Acknowledgment>string</Acknowledgment>
+      <Direction>NoDir or OutBox or InBox</Direction>
+      <Interchanges>
+        <InterchangeIDInfo d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
+        <InterchangeIDInfo d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
+      </Interchanges>
+      <Log>
+        <ManifestInfo d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
+        <ManifestInfo d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
+      </Log>
+    </ParcelIDInfo>
+    <ParcelIDInfo>
+      <ParcelID>long</ParcelID>
+      <ParcelBytes>int</ParcelBytes>
+      <ParcelDate>dateTime</ParcelDate>
+      <ActualBytes>int</ActualBytes>
+      <NetworkIDFrom>int</NetworkIDFrom>
+      <NetworkNameFrom>string</NetworkNameFrom>
+      <MailboxIDFrom>int</MailboxIDFrom>
+      <MailboxNameFrom>string</MailboxNameFrom>
+      <NetworkIDTo>int</NetworkIDTo>
+      <NetworkNameTo>string</NetworkNameTo>
+      <MailboxIDTo>int</MailboxIDTo>
+      <MailboxNameTo>string</MailboxNameTo>
+      <FileName>string</FileName>
+      <MailbagControlID>string</MailbagControlID>
+      <StatusDate>dateTime</StatusDate>
+      <StatusCode>string</StatusCode>
+      <StatusMessage>string</StatusMessage>
+      <LocalStatus>short</LocalStatus>
+      <LocalStatusDate>dateTime</LocalStatusDate>
+      <Valid>Pending or Invalid or Valid or ValidPartialRouted or ValidNoneRouted</Valid>
+      <Acknowledgment>string</Acknowledgment>
+      <Direction>NoDir or OutBox or InBox</Direction>
+      <Interchanges>
+        <InterchangeIDInfo d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
+        <InterchangeIDInfo d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
+      </Interchanges>
+      <Log>
+        <ManifestInfo d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
+        <ManifestInfo d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
+      </Log>
+    </ParcelIDInfo>
+  </ParcelIDInfoList>
+</ParcelIDInfoCollection>
+```
+
+***
+
+## HTTP POST
+
+The following is a sample HTTP POST request and response. The placeholders shown need to be replaced with actual values.
+
+```HTTP
+POST /v3.2/prod/ecgridos.asmx/ParcelOutBoxInProcess HTTP/1.1
+Host: ecgridos.net
+Content-Type: application/x-www-form-urlencoded
+Content-Length: length
+
+SessionID=string
+```
+
+```XML
+HTTP/1.1 200 OK
+Content-Type: text/xml; charset=utf-8
+Content-Length: length
+
+<?xml version="1.0" encoding="utf-8"?>
+<ParcelIDInfoCollection xmlns="http://ecgridos.net/">
+  <PageSize>short</PageSize>
+  <PageNumber>short</PageNumber>
+  <Count>short</Count>
+  <TotalRecords>int</TotalRecords>
+  <TotalPages>short</TotalPages>
+  <ParcelIDInfoList>
+    <ParcelIDInfo>
+      <ParcelID>long</ParcelID>
+      <ParcelBytes>int</ParcelBytes>
+      <ParcelDate>dateTime</ParcelDate>
+      <ActualBytes>int</ActualBytes>
+      <NetworkIDFrom>int</NetworkIDFrom>
+      <NetworkNameFrom>string</NetworkNameFrom>
+      <MailboxIDFrom>int</MailboxIDFrom>
+      <MailboxNameFrom>string</MailboxNameFrom>
+      <NetworkIDTo>int</NetworkIDTo>
+      <NetworkNameTo>string</NetworkNameTo>
+      <MailboxIDTo>int</MailboxIDTo>
+      <MailboxNameTo>string</MailboxNameTo>
+      <FileName>string</FileName>
+      <MailbagControlID>string</MailbagControlID>
+      <StatusDate>dateTime</StatusDate>
+      <StatusCode>string</StatusCode>
+      <StatusMessage>string</StatusMessage>
+      <LocalStatus>short</LocalStatus>
+      <LocalStatusDate>dateTime</LocalStatusDate>
+      <Valid>Pending or Invalid or Valid or ValidPartialRouted or ValidNoneRouted</Valid>
+      <Acknowledgment>string</Acknowledgment>
+      <Direction>NoDir or OutBox or InBox</Direction>
+      <Interchanges>
+        <InterchangeIDInfo d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
+        <InterchangeIDInfo d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
+      </Interchanges>
+      <Log>
+        <ManifestInfo d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
+        <ManifestInfo d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
+      </Log>
+    </ParcelIDInfo>
+    <ParcelIDInfo>
+      <ParcelID>long</ParcelID>
+      <ParcelBytes>int</ParcelBytes>
+      <ParcelDate>dateTime</ParcelDate>
+      <ActualBytes>int</ActualBytes>
+      <NetworkIDFrom>int</NetworkIDFrom>
+      <NetworkNameFrom>string</NetworkNameFrom>
+      <MailboxIDFrom>int</MailboxIDFrom>
+      <MailboxNameFrom>string</MailboxNameFrom>
+      <NetworkIDTo>int</NetworkIDTo>
+      <NetworkNameTo>string</NetworkNameTo>
+      <MailboxIDTo>int</MailboxIDTo>
+      <MailboxNameTo>string</MailboxNameTo>
+      <FileName>string</FileName>
+      <MailbagControlID>string</MailbagControlID>
+      <StatusDate>dateTime</StatusDate>
+      <StatusCode>string</StatusCode>
+      <StatusMessage>string</StatusMessage>
+      <LocalStatus>short</LocalStatus>
+      <LocalStatusDate>dateTime</LocalStatusDate>
+      <Valid>Pending or Invalid or Valid or ValidPartialRouted or ValidNoneRouted</Valid>
+      <Acknowledgment>string</Acknowledgment>
+      <Direction>NoDir or OutBox or InBox</Direction>
+      <Interchanges>
+        <InterchangeIDInfo d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
+        <InterchangeIDInfo d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
+      </Interchanges>
+      <Log>
+        <ManifestInfo d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
+        <ManifestInfo d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
+      </Log>
+    </ParcelIDInfo>
+  </ParcelIDInfoList>
+</ParcelIDInfoCollection>
+```
+
+***
+
+[Back To Common API Calls](https://github.com/LorenData/ECGridOS_API/wiki/Common-API-Calls)
