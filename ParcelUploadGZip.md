@@ -87,7 +87,7 @@ try
             byte[] ContentBase64EncodedBytes = Convert.FromBase64String(Base64FileString);
             */
 
-            int ParcelUploadResults = ECGrid.ParcelUploadGZip(SessionID, FileName, ContentFromFile.Length, ContentFromFile);
+            int ParcelUploadResults = ECGrid.ParcelUploadGZip(SessionID, FileName, compressedContent.Length, compressedContent);
 
         }
         catch (SoapException SoapEx)
