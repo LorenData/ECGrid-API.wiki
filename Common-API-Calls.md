@@ -491,31 +491,31 @@ _\*\*\* Requires NetOps authorization. \*\*\*_
 
     Get a Session Log for a specified User.
 ***
-### [TPActivate]()
+### [TPActivate](https://github.com/LorenData/ECGridOS_API/wiki/TPActivate)
 
     Activate a suspended ECGridID entry.
 ***
-### [TPAdd]()
+### [TPAdd](https://github.com/LorenData/ECGridOS_API/wiki/TPAdd)
 
     Add a Trading Partner ID to the Session Network/Mailbox.
 ***
-### [TPAddEx]()
+### [TPAddEx](https://github.com/LorenData/ECGridOS_API/wiki/TPAddEx)
 
     Add a Trading Partner ID to specified Network/Mailbox.
 ***
-### [TPAddVAN]()
+### [TPAddVAN](https://github.com/LorenData/ECGridOS_API/wiki/TPAddVAN)
 
     Add a Trading Partner ID to a Value Added Network (VAN) connection.
 ***
-### [TPFindEx]()
+### [TPFindEx](https://github.com/LorenData/ECGridOS_API/wiki/TPFindEx)
 
     Find Trading Partners by Description in a specified Network/Mailbox.
 ***
-### [TPGetMailboxDefault]()
+### [TPGetMailboxDefault](https://github.com/LorenData/ECGridOS_API/wiki/TPGetMailboxDefault)
 
     Gets the default ECGridID for a mailbox.
 ***
-### [TPInfo]()
+### [TPInfo](https://github.com/LorenData/ECGridOS_API/wiki/TPInfo)
 
     Detail for an ECGridID.
 ***
