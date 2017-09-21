@@ -523,7 +523,7 @@ _\*\*\* Requires NetOps authorization. \*\*\*_
 
     List all Trading Partners in the Session Network/Mailbox.
 ***
-### [TPListByOwner]()
+### [TPListByOwner](https://github.com/LorenData/ECGridOS_API/wiki/TPListByOwner)
 
     List Trading Partners by Owner UserID.
 ***
