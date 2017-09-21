@@ -26,6 +26,18 @@ Selected Monthly Report for the Session Network/Mailbox.
 
 ## Remarks
 
+The current reports available are:
+
+Report
+	
+
+Number|Description
+------|------------
+1|Traffic Summary by Day
+2|Traffic Summary by Trading Partner
+3|Trading Partner Summary by Network
+4|Trading Partner Transaction Detail
+
 ***
 
 ## Code Example
