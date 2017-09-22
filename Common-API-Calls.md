@@ -547,23 +547,23 @@ _\*\*\* Requires NetOps authorization. \*\*\*_
 
     Move a single Trading Partner ID to a different Mailbox on the same Network.
 ***
-### [TPSearch]()
+### [TPSearch](https://github.com/LorenData/ECGridOS_API/wiki/TPSearch)
 
     Finds matching ECGridID(s) for specified X12 or EDIFACT Qualifier/ID pair in the session Network/Mailbox.
 ***
-### [TPSearchEx]()
+### [TPSearchEx](https://github.com/LorenData/ECGridOS_API/wiki/TPSearchEx)
 
     Finds matching ECGridID(s) for specified X12 or EDIFACT Qualifier/ID pair in a specified Network/Mailbox.
 ***
-### [TPSetMailboxDefault]()
+### [TPSetMailboxDefault](https://github.com/LorenData/ECGridOS_API/wiki/TPSetMailboxDefault)
 
     Sets an ECGridID as the default in its mailbox.
 ***
-### [TPSetOwner]()
+### [TPSetOwner](https://github.com/LorenData/ECGridOS_API/wiki/TPSetOwner)
 
     Update an ECGridID entry's Owner (OwnerUserID=0 to remove owner).
 ***
-### [TPSetRoutingGroup]()
+### [TPSetRoutingGroup](https://github.com/LorenData/ECGridOS_API/wiki/TPSetRoutingGroup)
 
     Suspend an active ECGridID entry.
 ***
