@@ -527,23 +527,23 @@ _\*\*\* Requires NetOps authorization. \*\*\*_
 
     List Trading Partners by Owner UserID.
 ***
-### [TPListEx]()
+### [TPListEx](https://github.com/LorenData/ECGridOS_API/wiki/TPListEx)
 
     List all Trading Partners in a specified Network/Mailbox.
 ***
-### [TPListExPaged]()
+### [TPListExPaged](https://github.com/LorenData/ECGridOS_API/wiki/TPListExPaged)
 
     List all Trading Partners in a specified Network/Mailbox with Paging.
 ***
-### [TPMove]()
+### [TPMove](https://github.com/LorenData/ECGridOS_API/wiki/TPMove)
 
     Move a single Trading Partner ID from a Network/Mailbox to the Session Network/Mailbox.
 ***
-### [TPMoveEx]()
+### [TPMoveEx](https://github.com/LorenData/ECGridOS_API/wiki/TPMoveEx)
 
     Move a single Trading Partner ID from a Network/Mailbox to a specified Network/Mailbox.
 ***
-### [TPMoveMailbox]()
+### [TPMoveMailbox](https://github.com/LorenData/ECGridOS_API/wiki/TPMoveMailbox)
 
     Move a single Trading Partner ID to a different Mailbox on the same Network.
 ***
