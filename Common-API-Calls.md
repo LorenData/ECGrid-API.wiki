@@ -595,11 +595,11 @@ _\*\*\* Requires NetOps authorization. \*\*\*_
 
     Create a User for a specified Network/Mailbox.
 ***
-### [UserGetAPIKey](https://github.com/LorenData/ECGridOS_API/wiki/UserGetAPIKey)
+### [UserGetAPIKey](https://github.com/LorenData/ECGridOS_API/wiki/)
 
     Retrieve a persistent APIKey for a specified UserID
 ***
-### [UserInfo](https://github.com/LorenData/ECGridOS_API/wiki/UserInfo)
+### [UserInfo](https://github.com/LorenData/ECGridOS_API/wiki/)
 
     Detail for a specified User.
 ***
