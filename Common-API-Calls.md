@@ -567,19 +567,19 @@ _\*\*\* Requires NetOps authorization. \*\*\*_
 
     Suspend an active ECGridID entry.
 ***
-### [TPSuspend]()
+### [TPSuspend](https://github.com/LorenData/ECGridOS_API/wiki/TPSuspend)
 
     Suspend an active ECGridID entry.
 ***
-### [TPTerminate]()
+### [TPTerminate](https://github.com/LorenData/ECGridOS_API/wiki/TPTerminate)
 
     Terminate an ECGridID entry.
 ***
-### [TPUpdateDataEMail]()
+### [TPUpdateDataEMail](https://github.com/LorenData/ECGridOS_API/wiki/TPUpdateDataEMail)
 
     Update an ECGridID entry's EMail Address for Data.
 ***
-### [TPUpdateDescription]()
+### [TPUpdateDescription](https://github.com/LorenData/ECGridOS_API/wiki/TPUpdateDescription)
 
     Update an ECGridID entry's Description.
 ***
