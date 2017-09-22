@@ -583,23 +583,23 @@ _\*\*\* Requires NetOps authorization. \*\*\*_
 
     Update an ECGridID entry's Description.
 ***
-### [UserActivate]()
+### [UserActivate](https://github.com/LorenData/ECGridOS_API/wiki/UserActivate)
 
     Activate a suspended User.
 ***
-### [UserAdd]()
+### [UserAdd](https://github.com/LorenData/ECGridOS_API/wiki/UserAdd)
 
     Create a User for the Session Network and a specified Mailbox.
 ***
-### [UserAddEx]()
+### [UserAddEx](https://github.com/LorenData/ECGridOS_API/wiki/UserAddEx)
 
     Create a User for a specified Network/Mailbox.
 ***
-### [UserGetAPIKey]()
+### [UserGetAPIKey](https://github.com/LorenData/ECGridOS_API/wiki/UserGetAPIKey)
 
     Retrieve a persistent APIKey for a specified UserID
 ***
-### [UserInfo]()
+### [UserInfo](https://github.com/LorenData/ECGridOS_API/wiki/UserInfo)
 
     Detail for a specified User.
 ***
