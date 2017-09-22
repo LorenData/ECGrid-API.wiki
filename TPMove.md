@@ -13,7 +13,7 @@ Move a single Trading Partner ID from a Network/Mailbox to the Session Network/M
 ## Parameters:
 
   * [SessionID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#sessionid) - String - GUID
-  * [ECGridID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#ECGridID) - Integer
+  * [ECGridID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#ecgridid) - Integer
   * [MoveDateTime](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#movedatetime) - DateTime
 
 ***
