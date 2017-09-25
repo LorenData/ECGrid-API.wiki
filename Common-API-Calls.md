@@ -633,15 +633,15 @@ _\*\*\* Requires Root authorization. \*\*\*_
 
     Reset all locked out users after timeout.
 ***
-### [UserSendSMS]()
+### [UserSendSMS](https://github.com/LorenData/ECGridOS_API/wiki/UserSendSMS)
 
     Send an SMS to a User.
 ***
-### [UserSetAuthLevel]()
+### [UserSetAuthLevel](https://github.com/LorenData/ECGridOS_API/wiki/UserSetAuthLevel)
 
     Change a User's Authorizaton Level.
 ***
-### [UserSetNetworkMailbox]()
+### [UserSetNetworkMailbox](https://github.com/LorenData/ECGridOS_API/wiki/UserSetNetworkMailbox)
 
     Change a User's Network/Mailbox.
 ***
