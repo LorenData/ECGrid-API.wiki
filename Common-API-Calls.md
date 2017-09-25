@@ -611,23 +611,23 @@ _\*\*\* Requires NetOps authorization. \*\*\*_
 
     Get a list of Users for a specified Network/Mailbox.
 ***
-### [UserListLockedOut]()
+### [UserListLockedOut](https://github.com/LorenData/ECGridOS_API/wiki/UserListLockedOut)
 
     Get a list of Locked Out Users for a specified Network/Mailbox.
 ***
-### [UserListLockedOutEx]()
+### [UserListLockedOutEx](https://github.com/LorenData/ECGridOS_API/wiki/UserListLockedOutEx)
 
     Get a list of Locked Out Users for a specified Network/Mailbox.
 ***
-### [UserPassword]()
+### [UserPassword](https://github.com/LorenData/ECGridOS_API/wiki/UserPassword)
 
     Update a User's security information.
 ***
-### [UserReset]()
+### [UserReset](https://github.com/LorenData/ECGridOS_API/wiki/UserReset)
 
     Reset a user's GraceLogins and OpenSessions count.
 ***
-### [UserResetAll]()
+### [UserResetAll](https://github.com/LorenData/ECGridOS_API/wiki/UserResetAll)
 
 _\*\*\* Requires Root authorization. \*\*\*_
 
