@@ -2,30 +2,27 @@
 
 ***
 
-Terminate a User.
+ECGridOS Version.
 
 ```C#
- public bool UserTerminate(string SessionID, int UserID)
+ public string Version()
 ```
 
 ***
 
 ## Parameters:
 
-  * [SessionID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#sessionid) - String - GUID
-  * [UserID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#userid) - Integer
-
 ***
 
 ## Returns
 
-   True if successful, false on failure. - Boolean
+   Version Information. - String
 
 ***
 
 ## Remarks
 
-Termination completely ends the life of a UserID on ECGrid. It cannot be activated once terminated. Use [UserSuspend()](https://github.com/LorenData/ECGridOS_API/wiki/UserSuspend) to temporarily suspend a UserID.
+This is purely an informational call and can be used to verify system functionality. It does not require a login.
 
 ***
 
@@ -43,11 +40,7 @@ try
     {
         try
         {
-            string SessionID = "00000000-0000-0000-0000-000000000000";
-            int UserID = 37235;
-
-            bool UserResults = ECGrid.UserTerminate(SessionID, UserID);
-
+            string Results = ECGrid.Version();
         }
         catch (SoapException SoapEx)
         {
@@ -71,15 +64,12 @@ POST /v3.2/prod/ecgridos.asmx HTTP/1.1
 Host: ecgridos.net
 Content-Type: text/xml; charset=utf-8
 Content-Length: length
-SOAPAction: "http://ecgridos.net/UserTerminate"
+SOAPAction: "http://ecgridos.net/Version"
 
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <UserTerminate xmlns="http://ecgridos.net/">
-      <SessionID>string</SessionID>
-      <UserID>int</UserID>
-    </UserTerminate>
+    <Version xmlns="http://ecgridos.net/" />
   </soap:Body>
 </soap:Envelope>
 ```
@@ -92,9 +82,9 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <UserTerminateResponse xmlns="http://ecgridos.net/">
-      <UserTerminateResult>boolean</UserTerminateResult>
-    </UserTerminateResponse>
+    <VersionResponse xmlns="http://ecgridos.net/">
+      <VersionResult>string</VersionResult>
+    </VersionResponse>
   </soap:Body>
 </soap:Envelope>
 ```
@@ -114,10 +104,7 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <UserTerminate xmlns="http://ecgridos.net/">
-      <SessionID>string</SessionID>
-      <UserID>int</UserID>
-    </UserTerminate>
+    <Version xmlns="http://ecgridos.net/" />
   </soap12:Body>
 </soap12:Envelope>
 ```
@@ -130,9 +117,9 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <UserTerminateResponse xmlns="http://ecgridos.net/">
-      <UserTerminateResult>boolean</UserTerminateResult>
-    </UserTerminateResponse>
+    <VersionResponse xmlns="http://ecgridos.net/">
+      <VersionResult>string</VersionResult>
+    </VersionResponse>
   </soap12:Body>
 </soap12:Envelope>
 ```
@@ -144,7 +131,7 @@ Content-Length: length
 The following is a sample HTTP GET request and response. The placeholders shown need to be replaced with actual values.
 
 ```HTTP
-GET /v3.2/prod/ecgridos.asmx/UserTerminate?SessionID=string&UserID=string HTTP/1.1
+GET /v3.2/prod/ecgridos.asmx/Version? HTTP/1.1
 Host: ecgridos.net
 ```
 
@@ -154,7 +141,7 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<boolean xmlns="http://ecgridos.net/">boolean</boolean>
+<string xmlns="http://ecgridos.net/">string</string>
 ```
 
 ***
@@ -164,12 +151,10 @@ Content-Length: length
 The following is a sample HTTP POST request and response. The placeholders shown need to be replaced with actual values.
 
 ```HTTP
-POST /v3.2/prod/ecgridos.asmx/UserTerminate HTTP/1.1
+POST /v3.2/prod/ecgridos.asmx/Version HTTP/1.1
 Host: ecgridos.net
 Content-Type: application/x-www-form-urlencoded
 Content-Length: length
-
-SessionID=string&UserID=string
 ```
 
 ```XML
@@ -178,7 +163,7 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<boolean xmlns="http://ecgridos.net/">boolean</boolean>
+<string xmlns="http://ecgridos.net/">string</string>
 ```
 
 ***
