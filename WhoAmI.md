@@ -18,7 +18,7 @@ Returns current session information.
 
 ## Returns
 
-   This is purely an informational call and can be used to verify system functionality.
+   [SessionInfo](https://github.com/LorenData/ECGridOS_API/wiki/SessionInfo)
 
 ***
 
