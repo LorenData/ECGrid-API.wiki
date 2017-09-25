@@ -657,15 +657,15 @@ _\*\*\* Requires Root authorization. \*\*\*_
 
     Update a User account.
 ***
-### [Version]()
+### [Version](https://github.com/LorenData/ECGridOS_API/wiki/Version)
 
     ECGridOS Version.
 ***
-### [WhoAmI]()
+### [WhoAmI](https://github.com/LorenData/ECGridOS_API/wiki/WhoAmI)
 
     Returns current session information.
 ***
-### [X400Format]()
+### [X400Format](https://github.com/LorenData/ECGridOS_API/wiki/X400Format)
 
     Convert X.400 Address Elements into Compatible ECGrid Format.
 ***
