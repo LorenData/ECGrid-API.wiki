@@ -645,15 +645,15 @@ _\*\*\* Requires Root authorization. \*\*\*_
 
     Change a User's Network/Mailbox.
 ***
-### [UserSuspend]()
+### [UserSuspend](https://github.com/LorenData/ECGridOS_API/wiki/UserSuspend)
 
     Suspend a User.
 ***
-### [UserTerminate]()
+### [UserTerminate](https://github.com/LorenData/ECGridOS_API/wiki/UserTerminate)
 
     Terminate a User.
 ***
-### [UserUpdate]()
+### [UserUpdate](https://github.com/LorenData/ECGridOS_API/wiki/UserUpdate)
 
     Update a User account.
 ***
