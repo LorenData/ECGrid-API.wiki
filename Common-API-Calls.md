@@ -595,19 +595,19 @@ _\*\*\* Requires NetOps authorization. \*\*\*_
 
     Create a User for a specified Network/Mailbox.
 ***
-### [UserGetAPIKey](https://github.com/LorenData/ECGridOS_API/wiki/)
+### [UserGetAPIKey](https://github.com/LorenData/ECGridOS_API/wiki/UserGetAPIKey)
 
     Retrieve a persistent APIKey for a specified UserID
 ***
-### [UserInfo](https://github.com/LorenData/ECGridOS_API/wiki/)
+### [UserInfo](https://github.com/LorenData/ECGridOS_API/wiki/UserInfo)
 
     Detail for a specified User.
 ***
-### [UserList]()
+### [UserList](https://github.com/LorenData/ECGridOS_API/wiki/UserList)
 
     Get a list of Users for the Session Network/Mailbox.
 ***
-### [UserListEx]()
+### [UserListEx](https://github.com/LorenData/ECGridOS_API/wiki/UserListEx)
 
     Get a list of Users for a specified Network/Mailbox.
 ***
