@@ -775,6 +775,14 @@
 
 ***
 
+#### Text
+
+   _String_
+
+     The text string content to send.
+
+***
+
 #### TimeOutMinutes 
 
    _Short_
