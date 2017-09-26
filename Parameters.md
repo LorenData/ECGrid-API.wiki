@@ -2,6 +2,14 @@
 
 ***
 
+#### ADMD
+
+   _String_
+
+     The X400 ADMD Value.
+ 
+***
+
 #### AS2Identifier
 
    _String_
@@ -82,6 +90,14 @@
 
 ***
 
+#### CommonName
+
+   _String_
+
+     The X400 CommonName Value.
+ 
+***
+
 #### Company
 
    _String(0,50)_
@@ -130,6 +146,14 @@
 
 ***
 
+#### Country
+
+   _String_
+
+     The X400 Country.
+ 
+***
+
 #### CurrentRecoveryAnswer
 
    _String(0,50)_
@@ -144,6 +168,14 @@
 
      The email address associated with the Trading Partner Data
 
+***
+
+#### DDA
+
+   _String_
+
+     The X400 DDA Value.
+ 
 ***
 
 #### Description
@@ -288,6 +320,22 @@
 
 ***
 
+#### Generation
+
+   _String_
+
+     The X400 Generation Value.
+ 
+***
+
+#### GivenName
+
+   _String_
+
+     The X400 GivenName Value.
+ 
+***
+
 #### HTTPAuthentication
 
    _[HTTPAuthType](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#httpauthtype)_
@@ -350,6 +398,14 @@
 
      The value assigned to a specific Interconnect request.
 
+***
+
+#### Initials
+
+   _String_
+
+     The X400 Initials Value.
+ 
 ***
 
 #### LastName 
@@ -496,6 +552,13 @@
 
 ***
 
+#### N_ID
+
+   _String_
+
+     The X400 N_ID Value.
+ 
+***
 
 #### OldPassword
 
@@ -511,6 +574,22 @@
 
      A numeric value representing the way to organize the data using a numeric ENUM. 
 
+***
+
+#### Organization
+
+   _String_
+
+     The X400 Organization Value.
+ 
+***
+
+#### OrganizationUnit
+
+   _String_
+
+     The X400 Organization Unit Value.
+ 
 ***
 
 #### OtherEMailAddress 
@@ -592,13 +671,20 @@
 
 ***
 
-
 #### Preconfirm 
 
    _Boolean_
 
      Indicates whether the interconnect should be preconfirmed.  
 
+***
+
+#### PRMD
+
+   _String_
+
+     The X400 PRMD Value.
+ 
 ***
 
 #### Qualifier
@@ -759,6 +845,14 @@
 
 ***
 
+#### Surname
+
+   _String_
+
+     The X400 Surname Value.
+ 
+***
+
 #### Subject
 
    _String_
@@ -816,6 +910,22 @@
 
 ***
 
+#### T_ID
+
+   _String_
+
+     The X400 T_ID Value.
+ 
+***
+
+#### T_TY
+
+   _String_
+
+     The X400 T_TY Value.
+ 
+***
+
 #### UniqueID
 
     _String - GUID_
@@ -852,6 +962,14 @@
 
      The type of website this entity will be used for or contains expressed as an ENUM
 
+***
+
+#### X_121
+
+   _String_
+
+     The X400 X_121 Value.
+ 
 ***
 
 [Back To Appendix Home](https://github.com/LorenData/ECGridOS_API/wiki/Appendix)
