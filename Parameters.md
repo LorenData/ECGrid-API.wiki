@@ -360,6 +360,14 @@
 
 ***
 
+#### MoveDateTime
+
+   _System.DateTime_
+
+     Specified date and time in UTC (see NowUTC) for the move. At that date and time the old ECGridID will be terminated and the new ECGridID will be activated. 
+
+***
+
 #### Name
 
    _String_
