@@ -50,6 +50,14 @@
 
 ***
 
+#### Bytes
+
+   _Integer_
+
+     The number of bytes in the uploaded Parcel. 
+
+***
+
 #### CarbonCopyID
 
    _Integer_
@@ -87,6 +95,14 @@
    _[NetworkContactType](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#networkcontacttype)_
 
      The Type of contact this entity is being use for or the type that should be notified. 
+
+***
+
+#### Content
+
+   _Byte[] (Base64)_
+
+     A byte array representing the data in a Parcel/Entity.
 
 ***
 
@@ -188,6 +204,14 @@
    _System.DateTime_
 
      The DateTime to end using this AS2 Connection.
+
+***
+
+#### FileName 
+
+   _String(1,127)_
+
+     The file name assigned to a Parcel. It will be stored on disk with this name. 
 
 ***
 
