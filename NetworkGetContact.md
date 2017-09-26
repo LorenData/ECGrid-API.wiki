@@ -14,7 +14,7 @@ Get Specified Network Contact Info.
 
   * [SessionID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#sessionid) - String - GUID
   * [NetworkID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#networkid) - Integer
-  * [ContactType](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#sessionid) - Short
+  * [ContactType](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#contacttype) - Short
 
 ***
 
