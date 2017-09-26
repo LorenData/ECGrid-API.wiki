@@ -360,7 +360,7 @@
 
 #### ParcelID
 
-   _Integer_
+   _Long_
 
      The value assigned to track a specific Parcel on ECGrid. 
 
