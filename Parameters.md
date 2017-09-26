@@ -416,6 +416,15 @@
      Must match current session password.  
 
 ***
+
+#### OrderBy
+
+   _[OrderBy](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#orderby)_
+
+     A numeric value representing the way to organize the data using a numeric ENUM. 
+
+***
+
 #### OtherEMailAddress 
 
    _String(0,48)_
