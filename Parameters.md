@@ -247,6 +247,14 @@
 
 ***
 
+#### Minutes 
+
+   _Short_
+
+     The Number of minutes for a duration as a number.
+
+***
+
 #### Name
 
    _String_
