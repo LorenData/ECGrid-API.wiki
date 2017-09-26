@@ -98,6 +98,14 @@
 
 ***
 
+#### DocumentType
+
+   _[EDIStandard](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#edistandard)_
+
+     The EDI Document Type for this parcel entity. 
+
+***
+
 #### ECGridID
 
    _Integer_
