@@ -358,6 +358,15 @@
 
 ***
 
+#### Password
+
+   _String(0,16)_
+
+     A "strong" password with a minimum length of 8 and maximum length of 32 for this entity. 
+
+***
+
+
 #### Preconfirm 
 
    _Boolean_
@@ -387,6 +396,14 @@
    _String(0,16)_
 
      A user-defined reference number to attach to a Interconnect request. 
+
+***
+
+#### RoutingType
+
+_[NetworkType](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#networkroutingtype)_
+
+     The type of network routing this entity is or is used for as an ENUM.
 
 ***
 
