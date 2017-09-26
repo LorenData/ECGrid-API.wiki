@@ -111,6 +111,7 @@
    _String_
 
      A generic variable that is used to match any type of Description of an entity/field.
+     The name associated with a Qualifier/ID pair.
 
 ***
 
@@ -245,6 +246,14 @@
 
      The user for HTTPAuthentication - if none use empty string.
 
+***
+
+#### ID
+
+   _String(1,35)_
+
+     The X12 or EDIFACT ID for the ISA and UNB segments.
+ 
 ***
 
 #### InterchangeControlID
@@ -454,13 +463,20 @@
 
 ***
 
-
 #### Preconfirm 
 
    _Boolean_
 
      Indicates whether the interconnect should be preconfirmed.  
 
+***
+
+#### Qualifier
+
+   _String(0,3)_
+
+     The X12 or EDIFACT ID Qualifier for the ISA and UNB segments. 
+ 
 ***
 
 #### ReceiptType 
