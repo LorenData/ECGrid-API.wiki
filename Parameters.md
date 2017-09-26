@@ -130,6 +130,14 @@
 
 ***
 
+#### CurrentRecoveryAnswer
+
+   _String(0,50)_
+
+     The current user defined answer to the RecoveryQuestion, used to restore lost password or to activate an account with too many failed logins. 
+
+***
+
 #### DataEMail
 
    _String_
