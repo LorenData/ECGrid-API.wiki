@@ -263,6 +263,14 @@
 
 ***
 
+#### MailbagControlID
+
+   _String_
+
+     The ECGrid MailbagControlID assigned to the ID on the specified network. 
+
+***
+
 #### MailboxID
 
    _Integer_
