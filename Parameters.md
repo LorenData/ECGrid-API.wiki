@@ -525,6 +525,14 @@ _[NetworkRoutingType](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#netwo
 
 ***
 
+#### TransLogOnly   
+
+   _Boolean_
+
+     Flag to identify if this parcel is to return log only. 
+
+***
+
 #### Type
 
    _[NetworkType](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#networktype)_
