@@ -463,14 +463,6 @@ _[NetworkRoutingType](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#netwo
 
 #### Status
 
-   _[Status](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#status)_
-
-     The type of Use this AS2 connection will be used for expressed as an Integer ENUM
-
-   _[StatusInterconnect](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#statusinterconnect)_
-
-     A numeric value representing the Interconnect's status expressed as an Short ENUM. 
-
    _[NetworkStatus](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#networkstatus)_
 
      A numeric value representing the Network status expressed as an Short ENUM. 
@@ -478,6 +470,18 @@ _[NetworkRoutingType](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#netwo
    _[NetworkRunStatus](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#networkrunstatus)_
 
      A numeric value representing the Network Run status expressed as an Short ENUM. 
+
+   _[ParcelStatus](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#parcelstatus)_
+
+     A numeric value representing the Parcel status expressed as an Short ENUM. 
+
+   _[Status](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#status)_
+
+     The type of Use this AS2 connection will be used for expressed as an Integer ENUM
+
+   _[StatusInterconnect](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#statusinterconnect)_
+
+     A numeric value representing the Interconnect's status expressed as an Short ENUM. 
 
 ***
 
