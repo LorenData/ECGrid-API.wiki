@@ -199,6 +199,14 @@
 
 ***
 
+#### EndTime
+
+   _System.DateTime_
+
+     When the Session ended.
+
+***
+
 #### EndUsage
 
    _System.DateTime_
@@ -316,6 +324,14 @@
    _Boolean_
 
      A flag to identify if the entity/mailbox is managed or not. 
+
+***
+
+#### MaxRecords
+
+   _Short_
+
+     The maximum number of records to be returned by the API call.  
 
 ***
 
@@ -530,6 +546,14 @@
    _Boolean_
 
      If this AS2 Connection will use a digital signature.
+
+***
+
+#### StartTime
+
+   _System.DateTime_
+
+     When the Session started.
 
 ***
 
