@@ -106,6 +106,14 @@
 
 ***
 
+#### DataEMail
+
+   _String_
+
+     The email address associated with the Trading Partner Data
+
+***
+
 #### Description
 
    _String_
@@ -173,6 +181,14 @@
    _Byte (0-127) _
 
      The decimal representation of an ASCII character an X12 Element Separator. The value of 0 is used to signify no translation. 
+
+***
+
+#### EMailSystem
+
+   _[EMailSystem](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#emailsystem)_
+
+     The Email system type used to send/receive Trading Partner Data as an ENUM.
 
 ***
 
@@ -485,6 +501,14 @@
    _String(8,32)_
 
      A "strong" password with a minimum length of 8 and maximum length of 32 for this entity. 
+
+***
+
+#### EMailPayload 
+
+   _[EMailPayload](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#emailpayload)_
+
+     The Email payload type for the data as an ENUM.
 
 ***
 
