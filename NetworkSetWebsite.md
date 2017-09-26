@@ -16,7 +16,7 @@ Update Specified Network Website.
   * [SessionID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#sessionid) - String - GUID
   * [NetworkID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#networkid) - Integer
   * [URL](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#url) - String
-  * [WebsiteType](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#networkid) - Short
+  * [WebsiteType](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#websitetype) - Short
 
 ***
 
