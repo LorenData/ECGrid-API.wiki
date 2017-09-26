@@ -407,11 +407,27 @@ _[NetworkType](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#networkrouti
 
 ***
 
+#### RunDir
+
+   _String_
+
+     The Run Directory for this Network.
+
+***
+
 #### SegTerm 
 
    _Byte (0-127) _
 
      The decimal representation of an ASCII character an X12 Segment Terminator. The value of 0 is used to signify no translation. 
+
+***
+
+#### Server
+
+   _String_
+
+     The Server for this Network.
 
 ***
 
