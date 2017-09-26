@@ -17,7 +17,7 @@ Set Network Status.
 
   * [SessionID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#sessionid) - String - GUID
   * [NetworkID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#networkid) - Integer
-  * [Status](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#networkid) - Status
+  * [Status](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#status) - Status
 
 ***
 
