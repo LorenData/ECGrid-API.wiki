@@ -82,6 +82,14 @@
 
 ***
 
+#### Description
+
+   _String_
+
+     A generic variable that is used to match any type of Description of an entity/field.
+
+***
+
 #### ECGridID
 
    _Integer_
