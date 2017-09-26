@@ -34,10 +34,10 @@ Convert X.400 Address Elements into Compatible ECGrid Format.
   * [ADMD](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#admd) - String
   * [PRMD](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#prmd) - String
   * [Organization](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#organization) - String
-  * [OrganizationalUnit1](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#organizationalunit1) - String
-  * [OrganizationalUnit2](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#organizationalunit2) - String
-  * [OrganizationalUnit3](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#organizationalunit3) - String
-  * [OrganizationalUnit4](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#organizationalunit4) - String
+  * [OrganizationalUnit1](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#organizationalunit) - String
+  * [OrganizationalUnit2](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#organizationalunit) - String
+  * [OrganizationalUnit3](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#organizationalunit) - String
+  * [OrganizationalUnit4](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#organizationalunit) - String
   * [Surname](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#surname) - String
   * [GivenName](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#givenname) - String
   * [Initials](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#initials) - String
