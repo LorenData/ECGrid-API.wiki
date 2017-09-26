@@ -375,6 +375,14 @@
 
 ***
 
+#### NumPeriods
+
+   _Short_
+
+     The number of reporting periods to include. A positive number are peroids after the TargetTime. A negative number samples periods with the TargetTime as the last period. 
+
+***
+
 
 #### OldPassword
 
@@ -419,6 +427,14 @@
    _String(8,32)_
 
      A "strong" password with a minimum length of 8 and maximum length of 32 for this entity. 
+
+***
+
+#### Period
+
+   _[StatisticsPeriod](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#statisticsperiod)_
+
+     A numeric value representing the sampling interval. 
 
 ***
 
@@ -554,6 +570,14 @@
    _String_
 
      The subject or brief description of a note/attachment/entity.
+
+***
+
+#### TargetTime
+
+   _System.DateTime_
+
+     This indicates the inital or final time for the report based on whether NumPeriods is positive or negative.
 
 ***
 
