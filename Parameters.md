@@ -527,4 +527,12 @@ _[NetworkRoutingType](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#netwo
 
 ***
 
+#### WebsiteType
+
+   _[NetworkWebsiteType](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#networkwebsitetype)_
+
+     The type of website this entity will be used for or contains expressed as an ENUM
+
+***
+
 [Back To Appendix Home](https://github.com/LorenData/ECGridOS_API/wiki/Appendix)
