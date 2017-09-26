@@ -775,6 +775,15 @@
 
 ***
 
+#### TimeOutMinutes 
+
+   _Short_
+
+     The Number of minutes for a duration as a timeout.
+
+***
+
+
 #### TransactionSet  
 
    _String(0,20)_
