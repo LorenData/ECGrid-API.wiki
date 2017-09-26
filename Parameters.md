@@ -463,6 +463,14 @@ _[NetworkRoutingType](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#netwo
 
      A numeric value representing the Interconnect's status expressed as an Short ENUM. 
 
+   _[NetworkStatus](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#networkstatus)_
+
+     A numeric value representing the Network status expressed as an Short ENUM. 
+
+   _[NetworkRunStatus](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#networkrunstatus)_
+
+     A numeric value representing the Network Run status expressed as an Short ENUM. 
+
 ***
 
 #### SubElmSep  
