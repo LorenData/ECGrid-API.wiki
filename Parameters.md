@@ -448,6 +448,14 @@
 
 ***
 
+#### Type
+
+   _[NetworkType](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#networktype)_
+
+     The type of network this entity is or is used for as an ENUM
+
+***
+
 #### UniqueID
 
     _String - GUID_
