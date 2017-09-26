@@ -191,6 +191,14 @@
 
 ***
 
+#### InterconnectID
+
+   _Integer_
+
+     The value assigned to a specific Interconnect request.
+
+***
+
 #### Length
 
    _Short_
