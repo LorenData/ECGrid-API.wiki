@@ -16,7 +16,7 @@ Listing of Interconnects for a specific Status for the session Network/Mailbox. 
 ## Parameters:
 
   * [SessionID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#sessionid) - String - GUID
-  * [Status](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#statusinterconnect) - Short
+  * [Status](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#status) - Short ENUM
   * [ECGridID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#ecgridid) - Integer
   * [MaxDays](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#maxdays) - Short
 
