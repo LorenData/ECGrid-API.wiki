@@ -66,6 +66,14 @@
 
 ***
 
+#### ContactEMail
+
+   _String(6,48)_
+
+     The Email address of a contact person for the request. 
+
+***
+
 #### ContactName 
 
    _String(3,48)_
@@ -74,11 +82,11 @@
 
 ***
 
-#### ContactEMail
+#### ContactType
 
-   _String(6,48)_
+   _[NetworkContactType](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#networkcontacttype)_
 
-     The Email address of a contact person for the request. 
+     The Type of contact this entity is being use for or the type that should be notified. 
 
 ***
 
