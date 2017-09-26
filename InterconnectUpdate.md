@@ -22,7 +22,7 @@ _\*\*\* Requires NetOps authorization \*\*\*_
 
   * [SessionID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#sessionid) - String - GUID
   * [InterconnectID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#interconnectid) - Integer
-  * [Status](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#statusinterconnect) - Short
+  * [Status](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#status) - Short
   * [AuthLevel](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#authlevel) - AuthLevel
   * [Note](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#note) - String
   * [eMailTo](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#emailto) - Short
