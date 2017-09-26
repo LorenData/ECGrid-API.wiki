@@ -360,7 +360,7 @@
 
 #### Password
 
-   _String(0,16)_
+   _String(8,32)_
 
      A "strong" password with a minimum length of 8 and maximum length of 32 for this entity. 
 
@@ -401,7 +401,7 @@
 
 #### RoutingType
 
-_[NetworkType](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#networkroutingtype)_
+_[NetworkRoutingType](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#networkroutingtype)_
 
      The type of network routing this entity is or is used for as an ENUM.
 
