@@ -358,6 +358,14 @@
 
 ***
 
+#### ParcelID
+
+   _Integer_
+
+     The value assigned to track a specific Parcel on ECGrid. 
+
+***
+
 #### Password
 
    _String(8,32)_
@@ -478,6 +486,14 @@ _[NetworkRoutingType](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#netwo
    _Byte (0-127) _
 
      The decimal representation of an ASCII character an X12 Subelement Separator. The value of 0 is used to signify no translation. 
+
+***
+
+#### Subject
+
+   _String_
+
+     The subject or brief description of a note/attachment/entity.
 
 ***
 
