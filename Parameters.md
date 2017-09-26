@@ -448,6 +448,14 @@
 
 ***
 
+#### PageSize
+
+   _Short_
+
+     The number of records/size to return per page.
+
+***
+
 #### ParcelID
 
    _Long_
