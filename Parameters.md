@@ -247,6 +247,14 @@
 
 ***
 
+#### Location
+
+   _String_
+
+     The location associated with this network.
+
+***
+
 #### MaxDays
 
    _Short_
