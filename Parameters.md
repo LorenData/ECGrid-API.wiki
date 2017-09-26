@@ -54,7 +54,7 @@
 
    _Integer_
 
-     The number of bytes in the uploaded Parcel. 
+     The number of bytes in the uploaded/downloaded Parcel. 
 
 ***
 
