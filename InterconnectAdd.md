@@ -22,8 +22,8 @@ public InterconnectIDInfo InterconnectAdd(
 ## Parameters:
 
   * [SessionID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#sessionid) - String - GUID
-  * [ECGridID1](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#ecgridid1) - Integer
-  * [ECGridID2](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#ecgridid2) - Integer
+  * [ECGridID1](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#ecgridid) - Integer
+  * [ECGridID2](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#ecgridid) - Integer
   * [Reference](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#reference) - String
   * [ContactName](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#contactname) - String
   * [ContactEMail](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#contactemail) - String
