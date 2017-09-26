@@ -25,7 +25,7 @@ Add a Note to an Interconnect Request.
   * [Note](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#note) - String
   * [AttachmentName](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#attachmentname) - String
   * [AttachmentContent](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#attachmentcontent) - byte[]
-  * [EMailTo](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#eMailto) - eMailTo
+  * [EMailTo](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#emailto) - eMailTo
   * [OtherEMailAddress](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#otheremailaddress) - String
 
 ***
