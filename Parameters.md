@@ -511,6 +511,14 @@
 
 ***
 
+#### RoutingGroup
+
+   _[RoutingGroup](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#routinggroup)_
+
+     The type of routing group this entity is or is used for as an ENUM.
+
+***
+
 #### RoutingType
 
    _[NetworkRoutingType](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#networkroutingtype)_
