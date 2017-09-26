@@ -13,8 +13,8 @@ Instant Statistics for the Session Network/Mailbox.
 ## Parameters:
 
   * [SessionID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#sessionid) - String - GUID
-  * [Minutes1](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#minutes1) - Short
-  * [Minutes2](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#minutes2) - Short
+  * [Minutes1](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#minutes) - Short
+  * [Minutes2](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#minutes) - Short
 
 ***
 
