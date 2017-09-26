@@ -17,10 +17,10 @@ Listing of Interconnects for a specific Status for the session Network/Mailbox. 
 
 ## Parameters:
 
-  * [NetworkID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#sessionid) - String - GUID
-  * [ECGridID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#ecgridid) - Integer
+  * [SessionID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#sessionid) - String - GUID
+  * [NetworkID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#networkid) - Integer
   * [MailboxID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#ecgridid) - Integer
-  * [IntStatus](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#statusInterconnect) - Short
+  * [IntStatus](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#status) - Short
   * [ECGridID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#ecgridid) - Integer
   * [MaxDays](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#maxdays) - Short
 
