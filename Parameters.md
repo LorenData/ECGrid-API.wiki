@@ -239,6 +239,14 @@
 
 ***
 
+#### Name
+
+   _String_
+
+     A generic variable that is used to match any type of Name field (e.g. Network Name, FirstName, LastName, LoginName, etc.). 
+
+***
+
 #### NetworkID 
 
    _Integer_
