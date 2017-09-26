@@ -49,6 +49,23 @@
      If this AS2 Connection will compress the data.
 
 ***
+
+#### ContactName 
+
+   _String(3,48)_
+
+     The name of a contact person for the request. 
+
+***
+
+#### ContactEMail
+
+   _String(6,48)_
+
+     The Email address of a contact person for the request. 
+
+***
+
 #### ECGridID
 
    _Integer_
@@ -222,6 +239,15 @@
 
 ***
 
+#### NotifyContact 
+
+   _Boolean_
+
+     Indicates whether the Contact should be notified by e-mail when this Interconnect is added to the system.  
+
+***
+
+
 #### OldPassword
 
    _String(8,32)_
@@ -252,6 +278,14 @@
 
 ***
 
+#### Preconfirm 
+
+   _Boolean_
+
+     Indicates whether the interconnect should be preconfirmed.  
+
+***
+
 #### ReceiptType 
 
    _[ReceiptType](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#receipttype)_
@@ -267,6 +301,15 @@
      The Number of records to return per page.
 
 ***
+
+#### Reference
+
+   _String(0,16)_
+
+     A user-defined reference number to attach to a Interconnect request. 
+
+***
+
 
 #### SessionID
 
