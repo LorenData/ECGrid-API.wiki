@@ -443,7 +443,7 @@
 
    _[UseType](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#usetype)_
 
-     The type of Use this AS2 connection will be used for expressed as an Integer ENUM
+     The type of Use this entity will be used for expressed as an ENUM
 
 ***
 
