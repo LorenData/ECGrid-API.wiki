@@ -18,7 +18,7 @@ Update Specified Mailbox Contact.
   * [SessionID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#sessionid) - String - GUID
   * [MailboxID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#mailboxid) - Integer
   * [UserID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#userid) - Integer
-  * [ContactType](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#contacttype) - NetworkContactType
+  * [ContactType](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#contacttype) - Short ENUM
 
 ***
 
