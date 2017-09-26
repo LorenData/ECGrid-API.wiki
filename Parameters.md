@@ -66,6 +66,30 @@
 
 ***
 
+#### CellCarrier
+
+   _[CellCarrier](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#cellcarrier)_
+
+     The cell phone carrier used expressed as an ENUM. 
+
+***
+
+#### CellPhone
+
+   _String(0,20)_
+
+     A cell phone number.  
+
+***
+
+#### Company
+
+   _String(0,50)_
+
+     A company name.
+
+***
+
 #### CompressData
 
    _Boolean_
@@ -184,6 +208,14 @@
 
 ***
 
+#### Email
+
+   _String(0,50)_
+
+     A valid Email address.
+
+***
+
 #### EMailSystem
 
    _[EMailSystem](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#emailsystem)_
@@ -237,6 +269,14 @@
    _String(1,127)_
 
      The file name assigned to a Parcel. It will be stored on disk with this name. 
+
+***
+
+#### FirstName 
+
+   _String(1,50)_
+
+     A user's first name. 
 
 ***
 
@@ -304,6 +344,14 @@
 
 ***
 
+#### LastName 
+
+   _String(1,50)_
+
+     A user's last name.
+
+***
+
 #### Length
 
    _Short_
@@ -317,6 +365,14 @@
    _String_
 
      The location associated with this network.
+
+***
+
+#### LoginName
+
+   _String(8,16)_
+
+     A user's login name. 
 
 ***
 
@@ -504,7 +560,7 @@
 
 ***
 
-#### EMailPayload 
+#### PayloadPosition
 
    _[EMailPayload](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#emailpayload)_
 
@@ -519,6 +575,15 @@
      A numeric value representing the sampling interval. 
 
 ***
+
+#### Phone
+
+   _String(0,20)_
+
+     A phone number.  
+
+***
+
 
 #### Preconfirm 
 
@@ -549,6 +614,22 @@
    _Short_
 
      The Number of records to return per page.
+
+***
+
+#### RecoveryAnswer
+
+   _String(0,50)_
+
+     A user defined answer to the RecoveryQuestion, used to restore lost password or to activate an account with too many failed logins. 
+
+***
+
+#### RecoveryQuestion
+
+   _String(0,50)_
+
+     A user defined question used to restore lost password or to activate an account with too many failed logins. 
 
 ***
 
