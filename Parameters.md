@@ -247,6 +247,14 @@
 
 ***
 
+#### Managed 
+
+   _Boolean_
+
+     A flag to identify if the entity/mailbox is managed or not. 
+
+***
+
 #### Minutes 
 
    _Short_
