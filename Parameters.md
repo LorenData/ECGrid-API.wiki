@@ -327,6 +327,14 @@
 
 ***
 
+#### Month
+
+   _System.DateTime_
+
+     The month for the report. Must be the 1st of the month such as 09/01/2017. 
+
+***
+
 #### Name
 
    _String_
@@ -447,9 +455,17 @@
 
 ***
 
+#### Report 
+
+   _Short_
+
+     A numeric value representing the requested report. 
+
+***
+
 #### RoutingType
 
-_[NetworkRoutingType](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#networkroutingtype)_
+   _[NetworkRoutingType](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#networkroutingtype)_
 
      The type of network routing this entity is or is used for as an ENUM.
 
