@@ -10,6 +10,22 @@
  
 ***
 
+#### AttachmentContent
+
+   _byte[](Base64)_
+
+     The base 64 byte array for the attachment content.
+ 
+***
+
+#### AttachmentName
+
+   _String_
+
+     The name of an attachment or attachment filename.
+ 
+***
+
 #### AuthLevel
 
    _[AuthLevel](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#authlevel)_
