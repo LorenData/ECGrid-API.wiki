@@ -143,6 +143,14 @@
 
      The Trading Partner a Carbon Copy is to be sent from. The ECGridID representing the Original Receiving Trading Partner. User -1 to match any. See [ECGridIDs](https://github.com/LorenData/ECGridOS_API/wiki/Trading-Partners-&-ECGridIDs). 
 
+#### ElmSep  
+
+   _Byte (0-127) _
+
+     The decimal representation of an ASCII character an X12 Element Separator. The value of 0 is used to signify no translation. 
+
+***
+
 #### eMailTo
 
    _[eMailTo](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#emailto)_
@@ -374,6 +382,13 @@
 
 ***
 
+#### SegTerm 
+
+   _Byte (0-127) _
+
+     The decimal representation of an ASCII character an X12 Segment Terminator. The value of 0 is used to signify no translation. 
+
+***
 
 #### SessionID
 
@@ -406,6 +421,14 @@
    _[StatusInterconnect](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#statusinterconnect)_
 
      A numeric value representing the Interconnect's status expressed as an Short ENUM. 
+
+***
+
+#### SubElmSep  
+
+   _Byte (0-127) _
+
+     The decimal representation of an ASCII character an X12 Subelement Separator. The value of 0 is used to signify no translation. 
 
 ***
 
