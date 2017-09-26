@@ -13,7 +13,7 @@ A Summary List of Network Status.
 ## Parameters:
 
   * [SessionID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#sessionid) - String - GUID
-  * [ShowInactive](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#networkid) - Boolean
+  * [ShowInactive](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#showinactive) - Boolean
 
 ***
 
