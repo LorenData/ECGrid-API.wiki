@@ -28,6 +28,8 @@
 
 [ParcelNote](https://github.com/LorenData/ECGridOS_API/wiki/ParcelNote)
 
+[SessionLogInfo](https://github.com/LorenData/ECGridOS_API/wiki/SessionLogInfo)
+
 [UserIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo)
 
 ***
