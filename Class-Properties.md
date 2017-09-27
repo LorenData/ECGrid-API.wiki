@@ -232,6 +232,13 @@
      An Array of ECGridIDInfo entities. 
  
 ***
+#### Effective
+
+   _System.DateTime_
+
+     The date/time (UTC) the record becomes active.
+ 
+***
 #### Email
 
    _String(1,50)_
@@ -258,6 +265,13 @@
    [UserIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo)
 
      A UserIDInfo Object to represent the user of this entity for errors. 
+ 
+***
+#### Expires
+
+   _System.DateTime_
+
+     The date/time (UTC) the record terminates.
  
 ***
 #### FileDate
@@ -767,6 +781,13 @@
    [UserIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo)
 
      A UserIDInfo Object to represent the user of this entity for reports. 
+ 
+***
+#### RoutingGroup
+
+   [RoutingGroup](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#routinggroup)
+
+     An ENUM to represent the routing group an entity. 
  
 ***
 #### SignData
