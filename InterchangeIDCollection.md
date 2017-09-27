@@ -4,7 +4,7 @@
 
 ```C#
 public partial class InterchangeIDInfoCollection {
-        public short PageSize { get; set; }
+        public short PageSize {get; set;}
         public short PageNumber {get;set;}
         public short Count {get;set;}
         public int TotalRecords {get;set;}
