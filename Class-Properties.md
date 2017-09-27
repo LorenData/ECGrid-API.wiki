@@ -656,18 +656,11 @@
      A user defined question used to restore lost password or to activate an account with too many failed logins. 
  
 ***
-#### Reference1 
+#### Reference 
 
    _String(0,50)_
 
-     A user-defined reference number to attach to a Interconnect request for TP1. 
- 
-***
-#### Reference2 
-
-   _String(0,50)_
-
-     A user-defined reference number to attach to a Interconnect request for TP2. 
+     A user-defined reference number to attach to a Interconnect request for TP. 
  
 ***
 #### RequestorUser
@@ -760,14 +753,7 @@
      The the total number of records. 
  
 ***
-#### TP1
-
-   [ECGridIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/ECGridIDInfo)
-
-     An ECGridIDInfo Object for the requesting Trading Partner. 
- 
-***
-#### TP2
+#### TP
 
    [ECGridIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/ECGridIDInfo)
 
