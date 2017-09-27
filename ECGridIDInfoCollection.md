@@ -16,12 +16,12 @@ public partial class ECGridIDInfoCollection {
 ***
 ## Public Properties
 
-* [PageSize](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#PageSize)
-* [PageNumber](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#PageNumber)
-* [Count](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#Count)
-* [TotalRecords](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#TotalRecords)
-* [TotalPages](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#TotalPages)
-* [ECGridIDInfoList](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ECGridIDInfoList)
+* [PageSize](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#pagesize)
+* [PageNumber](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#pagenumber)
+* [Count](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#count)
+* [TotalRecords](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#totalrecords)
+* [TotalPages](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#totalpages)
+* [ECGridIDInfoList](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ecgrididinfolist)
 
 ***
 
