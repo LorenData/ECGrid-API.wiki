@@ -725,6 +725,13 @@
    [Parcel Status Message](https://github.com/LorenData/ECGridOS_API/wiki/Parcel-(Mailbag)-Status-Codes) for this entity. 
  
 ***
+#### SuspendPendingInterchanges
+
+   _Boolean_
+
+     Flag to suspend the pending interchanges for and interconnect or entity. 
+ 
+***
 #### TimeZoneOffset  
 
    _Short_
