@@ -1,7 +1,13 @@
 [Back To Appendix Home](https://github.com/LorenData/ECGridOS_API/wiki/Appendix)
 
 ***
+#### AccountingUserID
 
+   [UserIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo)
+
+     A UserIDInfo Object to represent the user of this entity for Accounting. 
+ 
+***
 #### Acknowledgment
 
    _String(0,511)_
@@ -114,6 +120,13 @@
      If an entity requires data to be compressed or not. 
  
 ***
+#### Config
+
+   [MailboxConfig](https://github.com/LorenData/ECGridOS_API/wiki/MailboxConfig)
+
+     The Mailbox configuration object. 
+ 
+***
 #### ContactEMail 
 
    _String(6,48)_
@@ -156,11 +169,25 @@
      The DateTime an entity was created. 
  
 ***
+#### CustomerServiceUserID
+
+   [UserIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo)
+
+     A UserIDInfo Object to represent the user of this entity for Customer Service. 
+ 
+***
 #### DataEMail 
 
    _String(0,511)_
 
      When the data is to be forwarded to an SMTP or X.400 system, the e-mail address is entered here. X.400 addresses are noted by using "X400:" to prefix the address as in "X400:c=us;a=ecgrid;p=testdata;" 
+ 
+***
+#### DefaultAS2ID
+
+   _String_
+
+     The Default AS2 ID used for an entity. 
  
 ***
 #### Description
@@ -182,6 +209,13 @@
    _String_
 
      The EDI document transaction try. 
+ 
+***
+#### ECGridAccount
+
+   _Boolean_
+
+     Flag to identify if this is an ECGrid Account.
  
 ***
 #### ECGridID
@@ -217,6 +251,13 @@
    _System.DateTime_
 
      If DateTime to end or stop using an entity. 
+ 
+***
+#### ErrorsUserID
+
+   [UserIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo)
+
+     A UserIDInfo Object to represent the user of this entity for errors. 
  
 ***
 #### FileDate
@@ -331,11 +372,19 @@
      The value assigned to a specific Interconnect request. 
  
 ***
+
 #### InterconnectNoteID
 
    _Integer_
 
      The serial/ID number assigned to the specific Interconnect Note.  
+ 
+***
+#### InterconnectsUserID
+
+   [UserIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo)
+
+     A UserIDInfo Object to represent the user of this entity for innerconnects. 
  
 ***
 #### LastName
@@ -421,6 +470,7 @@
 
      true if this mailbox is the default, False if it is not.
 
+***
 #### MailboxID
 
    _Integer_
@@ -469,6 +519,13 @@
 
      The list of e-mail addresses the note was sent to.  
  
+***
+#### Managed
+
+   _Boolean_
+
+     Flag to identify if the mailbox is managed
+
 ***
 #### MimeTypeOverride
 
@@ -554,6 +611,13 @@
    The date/time the Note was posted to the system (UTC). 
 
 ***
+#### NoticesUserID
+
+   [UserIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo)
+
+     A UserIDInfo Object to represent the user of this entity for notices. 
+ 
+***
 #### OpenSessions 
 
    _Short_
@@ -591,6 +655,13 @@
    [MailboxOwnerInfo](https://github.com/LorenData/ECGridOS_API/wiki/MailboxOwnerInfo)
 
      The OwnerInfo object is only returned if the current UserID has sufficient ownership rights to this entry; otherwise, a value of Nothing is returned for this object. Network-level users can see this information for any ECGridID in any Mailbox on the Network. Mailbox-level users only see this information within their own mailbox. 
+ 
+***
+#### OwnerUserID
+
+   [UserIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo)
+
+     A UserIDInfo Object to represent the user of this entity for an owner. 
  
 ***
 #### PageNumber
@@ -682,6 +753,13 @@
    [UserIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo)
 
      A UserIDInfo Object to represent the requestor of this entity. 
+ 
+***
+#### ReportsUserID
+
+   [UserIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo)
+
+     A UserIDInfo Object to represent the user of this entity for reports. 
  
 ***
 #### SignData
