@@ -484,6 +484,13 @@
      The DateTime an entity was last modified. 
  
 ***
+#### Name
+
+   _String_
+
+     An entity or object name. 
+ 
+***
 #### NetOps 
 
    [UserIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo)
