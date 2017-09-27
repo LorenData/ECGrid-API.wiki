@@ -10,6 +10,8 @@
 
 [InterchangeIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeIDInfo)
 
+[InterchangeIDInfoCollection](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeIDCollection)
+
 [ManifestInfo](https://github.com/LorenData/ECGridOS_API/wiki/ManifestInfo)
 
 [ParcelIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/ParcelIDInfo)
