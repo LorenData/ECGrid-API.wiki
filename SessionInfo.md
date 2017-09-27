@@ -16,7 +16,7 @@
         public string Phone {get;set;}
         public float TimeZoneOffset {get;set;}
         public AuthLevel AuthLevel {get;set;}
-        public System.DateTime LastLogin {get;set;}
+        public DateTime LastLogin {get;set;}
         public short OpenSessions {get;set;}
         public short TimeOut {get;set;}
         public int NetworkID {get;set;}
