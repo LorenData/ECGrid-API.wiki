@@ -14,6 +14,8 @@
 
 [InterconnectNote](https://github.com/LorenData/ECGridOS_API/wiki/InterconnectNote-Class)
 
+[MailboxIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/MailboxIDInfo)
+
 [ManifestInfo](https://github.com/LorenData/ECGridOS_API/wiki/ManifestInfo)
 
 [ParcelIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/ParcelIDInfo)
