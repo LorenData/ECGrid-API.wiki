@@ -5,7 +5,7 @@
 ```C#
 public partial class InterchangeIDInfo {
         public long InterchangeID {get;set;}
-        public System.DateTime InterchangeProcessDate {get;set;}
+        public DateTime InterchangeProcessDate {get;set;}
         public int NetworkIDFrom {get;set;}
         public string NetworkNameFrom {get;set;}
         public int MailboxIDFrom {get;set;}
@@ -15,8 +15,8 @@ public partial class InterchangeIDInfo {
         public EDIStandard Standard {get;set;}
         public int Bytes {get;set;}
         public string InterchangeControlID {get;set;}
-        public System.DateTime InterchangeDateTime {get;set;}
-        public System.DateTime StatusDate {get;set;}
+        public DateTime InterchangeDateTime {get;set;}
+        public DateTime StatusDate {get;set;}
         public string StatusCode {get;set;}
         public string StatusMessage {get;set;}
         public string DocumentType {get;set;}
