@@ -19,7 +19,7 @@ Get a list of Users for the Session Network/Mailbox.
 
 ## Returns
 
-   [UserIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo)
+   [UserIDInfo[]](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo)
 
 ***
 
