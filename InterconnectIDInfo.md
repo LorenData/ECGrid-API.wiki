@@ -45,12 +45,12 @@ public partial class InterconnectIDInfo {
 * [ContactEMail](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#contactemail)
 * [Status](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#status)
 * [SuspendPendingInterchanges](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#suspendpendinginterchanges)
-* [TP1](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#tp1)
-* [AS2ID1](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#as2id1)
-* [Reference1](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#reference1)
-* [TP2](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#tp2)
-* [AS2ID2](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#as2id2)
-* [Reference2](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#reference2)
+* [TP1](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#tp)
+* [AS2ID1](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#as2id)
+* [Reference1](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#reference)
+* [TP2](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#tp)
+* [AS2ID2](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#as2id)
+* [Reference2](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#reference)
 * [NetOps](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#netops)
 
 ***
