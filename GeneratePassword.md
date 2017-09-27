@@ -21,7 +21,7 @@ public string GeneratePassword (
 
 ## Returns
 
-   String
+   The Randomly Generated Password - String
 
 ***
 
