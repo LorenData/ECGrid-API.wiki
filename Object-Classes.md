@@ -2,8 +2,6 @@
 
 ***
 
-[as2CommInfo](https://github.com/LorenData/ECGridOS_API/wiki/as2CommInfo)
-
 [CarbonCopyIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/CarbonCopyIDInfo)
 
 [ECGridIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/ECGridIDInfo)
