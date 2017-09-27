@@ -19,15 +19,15 @@ public partial class InterconnectNote {
 ***
 ## Public Properties
 
-* [InterconnectID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#InterconnectID)
-* [InterconnectNoteID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#InterconnectNoteID)
-* [NoteDate](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#NoteDate)
-* [Status](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#Status)
-* [PostedBy](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#PostedBy)
-* [UserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#UserID)
-* [MailTo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#MailTo)
-* [Note](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#Note)
-* [Attachment](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#Attachment)
+* [InterconnectID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#interconnectid)
+* [InterconnectNoteID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#interconnectnoteid)
+* [NoteDate](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#notedate)
+* [Status](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#status)
+* [PostedBy](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#postedby)
+* [UserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#userid)
+* [MailTo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#mailto)
+* [Note](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#note)
+* [Attachment](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#attachment)
 
 ***
 
