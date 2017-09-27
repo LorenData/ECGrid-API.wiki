@@ -539,7 +539,9 @@
 #### OwnerInfo
 
    [ECGridOwnerInfo](https://github.com/LorenData/ECGridOS_API/wiki/ECGridOwnerInfo)
+
    [NetworkOwnerInfo](https://github.com/LorenData/ECGridOS_API/wiki/NetworkOwnerInfo)
+
    [MailboxOwnerInfo](https://github.com/LorenData/ECGridOS_API/wiki/MailboxOwnerInfo)
 
      The OwnerInfo object is only returned if the current UserID has sufficient ownership rights to this entry; otherwise, a value of Nothing is returned for this object. Network-level users can see this information for any ECGridID in any Mailbox on the Network. Mailbox-level users only see this information within their own mailbox. 
