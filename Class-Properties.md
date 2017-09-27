@@ -128,11 +128,18 @@
      A UserIDInfo Object to represent the contact user of this entity. 
  
 ***
+#### Content
+
+   _byte[]_
+
+     The base 64 byte array for the entity content. 
+ 
+***
 #### Count
 
    _Short_
 
-     The the number of records or entities. 
+     The number of records or entities. 
  
 ***
 #### Created
@@ -204,6 +211,13 @@
    _System.DateTime_
 
      If DateTime to end or stop using an entity. 
+ 
+***
+#### FileDate
+
+   _String_
+
+     The date of the file. 
  
 ***
 #### FileName
