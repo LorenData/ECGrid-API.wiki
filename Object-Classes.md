@@ -24,6 +24,8 @@
 
 [NetworkIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/NetworkIDInfo)
 
+[NoteAttachment](https://github.com/LorenData/ECGridOS_API/wiki/NoteAttachment)
+
 [ParcelIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/ParcelIDInfo)
 
 [ParcelIDInfoCollection](https://github.com/LorenData/ECGridOS_API/wiki/ParcelIDInfoCollection)
