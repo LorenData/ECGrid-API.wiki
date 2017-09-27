@@ -12,6 +12,8 @@
 
 [InterconnectIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/InterconnectIDInfo)
 
+[InterconnectNote](https://github.com/LorenData/ECGridOS_API/wiki/InterconnectNote-Class)
+
 [ManifestInfo](https://github.com/LorenData/ECGridOS_API/wiki/ManifestInfo)
 
 [ParcelIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/ParcelIDInfo)
