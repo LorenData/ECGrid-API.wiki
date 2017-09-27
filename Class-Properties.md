@@ -18,7 +18,7 @@
 ***
 #### AuthLevel 
 
-   [AuthLevel ](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#authlevel )
+   [AuthLevel](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#authlevel)
 
      An ENUM to represent the Authority Level for system access. 
  
@@ -74,7 +74,7 @@
 ***
 #### Certificates
 
-   [CertificateInfo](https://github.com/LorenData/ECGridOS_API/wiki/CertificateInfo)[]
+   [CertificateInfo[]](https://github.com/LorenData/ECGridOS_API/wiki/CertificateInfo)
 
      An array of CertificateInfo objects for the certificates of an entity. 
  
@@ -175,7 +175,7 @@
 
    _Integer_
 
-     A value representing a route-able address on ECGrid. See [ECGridIDs](https://github.com/LorenData/ECGridOS_API/wiki/Trading-Partners-&-ECGridIDs). 
+     A value representing a route-able address on ECGrid.
  
 ***
 #### ECGridIDInfoList
@@ -278,7 +278,7 @@
 ***
 #### InterchangeIDInfoList
 
-   [InterchangeIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeIDInfo)[]
+   [InterchangeIDInfo[]](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeIDInfo)
 
      A InterchangeIDInfo Object Collection of an entity. 
  
@@ -292,7 +292,7 @@
 ***
 #### Interchanges
 
-   [InterchangeIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeIDInfo)[]
+   [InterchangeIDInfo[]](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeIDInfo)
 
      A InterchangeIDInfo Object Collection of an entity. 
  
@@ -364,7 +364,7 @@
 ***
 #### Log
 
-   [ManifestInfo](https://github.com/LorenData/ECGridOS_API/wiki/ManifestInfo)[]
+   [ManifestInfo[]](https://github.com/LorenData/ECGridOS_API/wiki/ManifestInfo)
 
      A ManifestInfo Object Collection of an entity. 
  
@@ -591,7 +591,7 @@
 ***
 #### Parcels
 
-   [ParcelIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/ParcelIDInfo)[]
+   [ParcelIDInfo[]](https://github.com/LorenData/ECGridOS_API/wiki/ParcelIDInfo)
 
      An ParcelIDInfo Object collection for this interchange. 
  
@@ -677,7 +677,7 @@
 
    [Status](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#status)
 
-   [StatusECGridID](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#status)
+   [StatusECGridID](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#statusecgridid)
 
    [StatusInterconnect](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#statusinterconnect)
 
