@@ -178,6 +178,13 @@
      A value representing a route-able address on ECGrid. See [ECGridIDs](https://github.com/LorenData/ECGridOS_API/wiki/Trading-Partners-&-ECGridIDs). 
  
 ***
+#### ECGridIDInfoList
+
+   [ECGridIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/ECGridIDInfo)
+
+     An Array of ECGridIDInfo entities. 
+ 
+***
 #### Email
 
    _String(1,50)_
