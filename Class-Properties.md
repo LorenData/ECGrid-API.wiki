@@ -321,7 +321,7 @@
 
    _Integer_
 
-     The serial number assigned to the specific Interconnect Note.  
+     The serial/ID number assigned to the specific Interchange Note.  
  
 ***
 #### InterconnectID
@@ -329,6 +329,13 @@
    _Integer_
 
      The value assigned to a specific Interconnect request. 
+ 
+***
+#### InterconnectNoteID
+
+   _Integer_
+
+     The serial/ID number assigned to the specific Interconnect Note.  
  
 ***
 #### LastName
