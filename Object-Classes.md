@@ -24,6 +24,8 @@
 
 [ParcelIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/ParcelIDInfo)
 
+[ParcelIDInfoCollection](https://github.com/LorenData/ECGridOS_API/wiki/ParcelIDInfoCollection)
+
 [UserIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo)
 
 ***
