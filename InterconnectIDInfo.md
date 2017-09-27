@@ -6,12 +6,12 @@
 public partial class InterconnectIDInfo {
         public int InterconnectID {get;set;}
         public string UniqueID {{get;set;}
-        public System.DateTime Created {get;set;}
-        public System.DateTime Modified {get;set;}
-        public System.DateTime Completed {get;set;}
-        public System.DateTime LastTraffic {get;set;}
-        public System.DateTime LastTrafficInbound {get;set;}
-        public System.DateTime LastTrafficOutbound {get;set;}
+        public DateTime Created {get;set;}
+        public DateTime Modified {get;set;}
+        public DateTime Completed {get;set;}
+        public DateTime LastTraffic {get;set;}
+        public DateTime LastTrafficInbound {get;set;}
+        public DateTime LastTrafficOutbound {get;set;}
         public UserIDInfo RequestorUser {get;set;}
         public UserIDInfo ContactUser {get;set;}
         public string ContactName {get;set;}
