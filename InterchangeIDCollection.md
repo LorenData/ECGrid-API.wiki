@@ -21,7 +21,7 @@ public partial class InterchangeIDInfoCollection {
 * [Count](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#count)
 * [TotalRecords](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#totalrecords)
 * [TotalPages](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#totalpages)
-* [InterchangeIDInfo[]](https://github.com/LorenData/ECGridOS_API/wiki/interchangeidinfo)
+* [InterchangeIDInfoList](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeIDInfoList)
 ***
 
 [Back To Object Classes](https://github.com/LorenData/ECGridOS_API/wiki/Object-Classes)
