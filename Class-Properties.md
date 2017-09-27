@@ -170,7 +170,6 @@
     ENUM Indicating whether this was posted to an InBox or OutBox. 
  
 ***
-
 #### DocumentType
 
    _String_
@@ -311,7 +310,6 @@
      A InterchangeIDInfo Object Collection of an entity. 
  
 ***
-
 #### InterchangeNoteID
 
    _Integer_
@@ -319,7 +317,13 @@
      The serial number assigned to the specific Interconnect Note.  
  
 ***
+#### InterconnectID
 
+   _Integer_
+
+     The value assigned to a specific Interconnect request. 
+ 
+***
 #### LastName
 
    _String(1,50)_
