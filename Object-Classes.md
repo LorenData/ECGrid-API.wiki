@@ -6,6 +6,8 @@
 
 [ECGridIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/ECGridIDInfo)
 
+[ECGridIDInfoCollection](https://github.com/LorenData/ECGridOS_API/wiki/ECGridIDInfoCollection)
+
 [FileInfo](https://github.com/LorenData/ECGridOS_API/wiki/FileInfo)
 
 [InterchangeIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeIDInfo)
