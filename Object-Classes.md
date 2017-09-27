@@ -20,6 +20,8 @@
 
 [ParcelIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/ParcelIDInfo)
 
+[UserIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo)
+
 ***
 
 [Back To Appendix Home](https://github.com/LorenData/ECGridOS_API/wiki/Appendix)
