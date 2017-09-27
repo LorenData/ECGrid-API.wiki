@@ -16,12 +16,12 @@ public partial class FileInfo {
 ***
 ## Public Properties
 
-* [ParcelID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ParcelID)
-* [FileName](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#FileName)
-* [FileDate](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#FileDate)
-* [Bytes](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#Bytes)
-* [Standard](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#Standard)
-* [Content](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#Content)
+* [ParcelID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#parcelid)
+* [FileName](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#filename)
+* [FileDate](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#filedate)
+* [Bytes](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#bytes)
+* [Standard](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#standard)
+* [Content](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#content)
 
 ***
 
