@@ -7,8 +7,8 @@ public partial class CarbonCopyIDInfo {
         public int CarbonCopyID {get;set;}
         public int NetworkID {get;set;}      
         public int MailboxID {get;set;}       
-        public System.DateTime Created {get;set;}    
-        public System.DateTime Modified {get;set;}
+        public DateTime Created {get;set;}    
+        public DateTime Modified {get;set;}
         public Status Status {get;set;}
         public ECGridIDInfo OriginalFrom {get;set;}
         public ECGridIDInfo OriginalTo {get;set;}
