@@ -16,6 +16,13 @@
      The number of actual bytes. 
  
 ***
+#### AS2ID
+
+   _String_
+
+     An AS2 ID used for an entity. 
+ 
+***
 #### AuthLevel 
 
    [AuthLevel](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#authlevel)
