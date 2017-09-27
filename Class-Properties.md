@@ -668,6 +668,8 @@
 
    [Status](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#status)
 
+   [StatusECGridID](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#status)
+
    [StatusInterconnect](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#statusinterconnect)
 
      An ENUM to represent the status an entity. 
