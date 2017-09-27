@@ -555,6 +555,13 @@
      The ECGrid Network Operations technician assigned to the request. This is only partially implemented for v2.0 for backwards compatibility.
  
 ***
+#### NetOpsInfo
+
+   [NetOpsInfo](https://github.com/LorenData/ECGridOS_API/wiki/NetOpsInfo)
+
+     A NetOpsInfo Object to of this entity. 
+ 
+***
 #### NetworkID
 
    _Integer_
