@@ -69,6 +69,13 @@
      The alias NetworkID assigned on ECGrid. 
  
 ***
+#### APICall
+
+   [APICall](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#apicall)
+
+     An ENUM to represent the API Call for session event. 
+ 
+***
 #### Application
 
    _String_
@@ -230,6 +237,13 @@
      A Network Gateway Comm Channel ENUM of an entity. 
  
 ***
+#### Comment
+
+   _String_
+
+     Related comments logged in the system. 
+ 
+***
 #### CommID
 
    _Integer_
@@ -342,6 +356,13 @@
    _String(0,511)_
 
      When the data is to be forwarded to an SMTP or X.400 system, the e-mail address is entered here. X.400 addresses are noted by using "X400:" to prefix the address as in "X400:c=us;a=ecgrid;p=testdata;" 
+ 
+***
+#### Date
+
+   _System.DateTime_
+
+     The DateTime for the session event. 
  
 ***
 #### dbOpenMaxCycles
@@ -1047,6 +1068,13 @@
      The Maximum Threads for this entity. 
  
 ***
+#### Milliseconds
+
+   _Integer_
+
+    The execution time for the call.  
+ 
+***
 #### MimeTypeOverride
 
    _String_
@@ -1367,6 +1395,13 @@
    [UserIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo)
 
      A UserIDInfo Object to represent the requestor of this entity. 
+ 
+***
+#### ReturnCode
+
+   [RetCode](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#retcode)
+
+     An ENUM to indicate the return code result for the call. 
  
 ***
 #### Routing
