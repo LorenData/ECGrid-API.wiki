@@ -43,7 +43,7 @@ public partial class UserIDInfo {
 * [TimeZoneOffset](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#timezoneoffset)
 * [NetworkID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networkid)
 * [MailboxID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#mailboxid)
-* [AuthLevel](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#authLevel)
+* [AuthLevel](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#authlevel)
 * [Created](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#created)
 * [Modified](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#modified)
 * [LastLogin](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#lastlogin)
