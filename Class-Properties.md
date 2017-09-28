@@ -780,6 +780,7 @@
 ***
 #### IP
 
+   _String_
    _String[]_
 
     The Internet Protocol (IP) address for this entity.  
