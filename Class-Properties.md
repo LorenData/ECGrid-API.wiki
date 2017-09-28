@@ -162,6 +162,13 @@
      The base 64 byte array for the entity content. 
  
 ***
+#### ContractID
+
+   _Integer_
+
+     The value assigned to a specific Contract entity. 
+ 
+***
 #### Count
 
    _Short_
@@ -807,6 +814,13 @@
    _String_
 
      The name of the person or system that posted the note. 
+ 
+***
+#### PricelistID
+
+   _Integer_
+
+     The value assigned to a specific Pricelist entity. 
  
 ***
 #### Qualifier
