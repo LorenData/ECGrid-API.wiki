@@ -22,6 +22,30 @@
      The number of actual bytes. 
  
 ***
+#### AdminContact
+
+   _String(0,80)_
+
+    The name of the Network's administrative contact. 
+    This is a legacy configuration and to be deprecated in the next version and replaced with UserIDs.  
+ 
+***
+#### AdminEMail
+
+   _String(0,80)_
+
+    The email address of the Network's administrative contact.  
+    This is a legacy configuration and to be deprecated in the next version and replaced with UserIDs.  
+ 
+***
+#### AdminPhone
+
+   _String(0,80)_
+
+    The phone number for the Network's administrative contact. 
+    This is a legacy configuration and to be deprecated in the next version and replaced with UserIDs.  
+ 
+***
 #### AliasMailboxID
 
    _Integer_
@@ -467,6 +491,13 @@
      A UserIDInfo Object to represent the user of this entity for innerconnects. 
  
 ***
+#### LastContact 
+
+   _System.DateTime_
+
+     The last date/time there was activity on this Network or the channel process checked in. 
+ 
+***
 #### LastName
 
    _String(1,50)_
@@ -515,6 +546,13 @@
 
    The date/time of the local status.
 
+***
+#### Location 
+
+   _String(0,255)_
+
+     The address of the Network. 
+ 
 ***
 #### LockedOut 
 
@@ -707,6 +745,13 @@
      The name of the Network the entity is to. 
  
 ***
+#### NetworkStatus
+
+   [NetworkStatus](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#networkstatus)
+
+     An ENUM to indicates operational status and outage condition
+ 
+***
 #### Note
 
    _String(0,250)_
@@ -886,6 +931,13 @@
      An ENUM to represent the routing group an entity. 
  
 ***
+#### RunStatus
+
+   [NetworkRunStatus](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#networkrunstatus)
+
+     An ENUM to represent the entry's current running status. 
+ 
+***
 #### SegTerm
 
    _Byte (0-127)_
@@ -1030,6 +1082,8 @@
 #### Type
 
    [ManifestType](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#manifesttype)
+
+   [NetworkType](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#networktype)
 
      An ENUM to represent the type of this entity. 
  
