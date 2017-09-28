@@ -1247,6 +1247,13 @@
      An ParcelIDInfo Object array for this entity. 
  
 ***
+#### ParcelNoteID 
+
+   _Integer_
+
+     The value assigned to track a specific Parcel Note. 
+ 
+***
 #### Parcels
 
    [ParcelIDInfo[]](https://github.com/LorenData/ECGridOS_API/wiki/ParcelIDInfo)
