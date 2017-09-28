@@ -218,6 +218,14 @@
      The EDI document transaction try. 
  
 ***
+#### EBCDICFilter
+
+   _Boolean_
+
+    A flag indicating if EBCDIC Filtering is enabled for this Mailbox. 
+    Contact NetOps for more information if you require this filter. 
+ 
+***
 #### ECGridAccount
 
    _Boolean_
@@ -244,6 +252,14 @@
    _System.DateTime_
 
      The date/time (UTC) the record becomes active.
+ 
+***
+#### ElmSep 
+
+   _Byte (0-127)_
+
+    Allows the forced translation of the X12 Element Separator. 
+    A decimal representation of an ASCII character; the value of 0 is used to signify no translation. 
  
 ***
 #### Email
@@ -302,6 +318,14 @@
      A user's first name. 
  
 ***
+#### FTPasciiFilter 
+
+   _Boolean_
+
+    A flag indicating if FTP ASCII Filtering is enabled for this Mailbox. 
+    Contact NetOps for more information if you require this filter. 
+ 
+***
 #### Header
 
    _String_
@@ -335,6 +359,13 @@
    _String_
 
      The Unique AS2 Identifier to be used for an entity.
+ 
+***
+#### InBoxTimeout 
+
+   _Short_
+
+     The number of minutes the system should wait before sending out an e-mail notice of pending Parcels to download.
  
 ***
 #### InterchangeControlID
@@ -478,11 +509,27 @@
      A user's login name. 
  
 ***
+#### LowPassFilter 
+
+   _Boolean_
+
+    A flag indicating if Low Pass Filtering is enabled for this Mailbox. 
+    Contact NetOps for more information if you require this filter. 
+ 
+***
 #### MailbagControlID
 
    _String_
 
      The X12.56 Mailbag Number if applied to this Parcel. 
+ 
+***
+#### MailbagPassThrough 
+
+   _Boolean_
+
+    A flag indicating if ECGrid's exclusive X12.56 Mailbag Pass Through is enabled for this Mailbox. 
+    Contact NetOps for more information if you require this filter. 
  
 ***
 #### MailboxDefault
@@ -804,6 +851,14 @@
      An ENUM to represent the routing group an entity. 
  
 ***
+#### SegTerm
+
+   _Byte (0-127)_
+
+    Allows forced translation of the X12 Segment Terminator. 
+    A decimal representation of an ASCII character; the value of 0 is used to signify no translation. 
+ 
+***
 #### SignData
 
    _Boolean_
@@ -864,6 +919,14 @@
 
    [Interchange Status Message](https://github.com/LorenData/ECGridOS_API/wiki/Interchange-Status-Codes) for this entity. 
    [Parcel Status Message](https://github.com/LorenData/ECGridOS_API/wiki/Parcel-(Mailbag)-Status-Codes) for this entity. 
+ 
+***
+#### SubElmSep 
+
+   _Byte (0-127)_
+
+    Allows the forced translation of the X12 Subelement Separator. 
+    A decimal representation of an ASCII character; the value of 0 is used to signify no translation. 
  
 ***
 #### SuspendPendingInterchanges
