@@ -431,6 +431,13 @@
      An Array of ECGridIDInfo entities. 
  
 ***
+#### ECGridOSVersion
+
+   _String_
+
+    The version of the current ECGridOS API. 
+ 
+***
 #### Effective
 
    _System.DateTime_
@@ -1405,6 +1412,20 @@
    _String_
 
      The server assigned to this entity. 
+ 
+***
+#### SessionEventID
+
+   _Integer_
+
+     The session event identifier for this entity. 
+ 
+***
+#### SessionID
+
+   _String - GUID_
+
+     The current session's GUID in string format. 
  
 ***
 #### SharedSecret
