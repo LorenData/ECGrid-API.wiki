@@ -1238,6 +1238,15 @@
      The value assigned to track a specific Parcel on ECGrid. 
  
 ***
+#### ParcelIDInfoList
+
+   _Integer_
+
+   [ParcelIDInfo[]](https://github.com/LorenData/ECGridOS_API/wiki/ParcelIDInfo)
+
+     An ParcelIDInfo Object array for this entity. 
+ 
+***
 #### Parcels
 
    [ParcelIDInfo[]](https://github.com/LorenData/ECGridOS_API/wiki/ParcelIDInfo)
