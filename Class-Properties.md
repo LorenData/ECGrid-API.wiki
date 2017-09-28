@@ -3,6 +3,8 @@
 ***
 #### AccountingUserID
 
+   _Integer_
+
    [UserIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo)
 
      A UserIDInfo Object to represent the user of this entity for Accounting. 
@@ -223,6 +225,8 @@
 ***
 #### CustomerServiceUserID
 
+   _Integer_
+
    [UserIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo)
 
      A UserIDInfo Object to represent the user of this entity for Customer Service. 
@@ -337,6 +341,8 @@
 ***
 #### ErrorsUserID
 
+   _Integer_
+
    [UserIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo)
 
      A UserIDInfo Object to represent the user of this entity for errors. 
@@ -383,6 +389,13 @@
    _String_
 
      The EDI envelope header ISA or UNB.
+ 
+***
+#### HomeWebsite
+
+   _String_
+
+     Uniform Resource Locator: a specific web home page or file on the internet. 
  
 ***
 #### Hosted
@@ -486,6 +499,8 @@
 ***
 #### InterconnectsUserID
 
+   _Integer_
+
    [UserIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo)
 
      A UserIDInfo Object to represent the user of this entity for innerconnects. 
@@ -503,6 +518,13 @@
    _String(1,50)_
 
      A user's last name. 
+ 
+***
+#### LastLog
+
+   [NetworkLog](https://github.com/LorenData/ECGridOS_API/wiki/NetworkLog)
+
+     Latest log entry for this Network entity.
  
 ***
 #### LastLogin 
@@ -573,6 +595,13 @@
    _String(8,16)_
 
      A user's login name. 
+ 
+***
+#### LoginWebsite
+
+   _String_
+
+     Uniform Resource Locator: a specific web login page or file on the internet. 
  
 ***
 #### LowPassFilter 
@@ -768,6 +797,8 @@
 ***
 #### NoticesUserID
 
+   _Integer_
+
    [UserIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo)
 
      A UserIDInfo Object to represent the user of this entity for notices. 
@@ -813,6 +844,8 @@
  
 ***
 #### OwnerUserID
+
+   _Integer_
 
    [UserIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo)
 
@@ -919,6 +952,8 @@
 ***
 #### ReportsUserID
 
+   _Integer_
+
    [UserIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo)
 
      A UserIDInfo Object to represent the user of this entity for reports. 
@@ -929,6 +964,13 @@
    [RoutingGroup](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#routinggroup)
 
      An ENUM to represent the routing group an entity. 
+ 
+***
+#### RoutingUserID
+
+   _Integer_
+
+     A numeric value to represent the user of this entity for routing. 
  
 ***
 #### RunStatus
@@ -1021,6 +1063,13 @@
 
     Allows the forced translation of the X12 Subelement Separator. 
     A decimal representation of an ASCII character; the value of 0 is used to signify no translation. 
+ 
+***
+#### SupportWebsite
+
+   _String_
+
+     Uniform Resource Locator: a specific web support page or file on the internet. 
  
 ***
 #### SuspendPendingInterchanges
