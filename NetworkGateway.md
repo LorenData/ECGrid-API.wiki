@@ -4,14 +4,14 @@
 
 ```C#
 public partial class NetworkGateway {
-        public string Application {
-        public short ApplicationTimeOut {
-        public string ApplicationLogFile {
-        public short Frequency {
-        public short MinimumPolling {
-        public NetworkGatewayHandshake Handshake {
-        public NetworkGatewayCommChannel CommChannel {
-        public NetworkGatewayConnection Connection {
+        public string Application {get;set;}
+        public short ApplicationTimeOut {get;set;}
+        public string ApplicationLogFile {get;set;}
+        public short Frequency {get;set;}
+        public short MinimumPolling {get;set;}
+        public NetworkGatewayHandshake Handshake {get;set;}
+        public NetworkGatewayCommChannel CommChannel {get;set;}
+        public NetworkGatewayConnection Connection {get;set;}
     }
 ```
 
