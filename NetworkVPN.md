@@ -15,11 +15,11 @@ public partial class NetworkVPN {
 ***
 ## Public Properties
 
-* [LocalTunnel](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#LocalTunnel)
-* [RemoteTunnel](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#RemoteTunnel)
-* [EncryptionDomain](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#EncryptionDomain)
-* [SharedSecret](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#SharedSecret)
-* [EncryptionMethod](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#EncryptionMethod)
+* [LocalTunnel](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#localtunnel)
+* [RemoteTunnel](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#remotetunnel)
+* [EncryptionDomain](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#encryptiondomain)
+* [SharedSecret](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#sharedsecret)
+* [EncryptionMethod](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#encryptionmethod)
 
 ***
 
