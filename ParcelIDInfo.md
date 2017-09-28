@@ -6,7 +6,7 @@
 public partial class ParcelIDInfo {
         public long ParcelID {get;set;}
         public int ParcelBytes {get;set;}
-        public System.DateTime ParcelDate {get;set;}
+        public DateTime ParcelDate {get;set;}
         public int ActualBytes {get;set;}
         public int NetworkIDFrom {get;set;}
         public string NetworkNameFrom {get;set;}
@@ -22,7 +22,7 @@ public partial class ParcelIDInfo {
         public string StatusCode {get;set;}
         public string StatusMessage {get;set;}
         public short LocalStatus {get;set;}
-        public System.DateTime LocalStatusDate {get;set;}
+        public DateTime LocalStatusDate {get;set;}
         public ParcelValid Valid {get;set;}
         public string Acknowledgment {get;set;}
         public Direction Direction {get;set;}
