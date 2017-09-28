@@ -32,6 +32,8 @@
 
 [NetworkLog](https://github.com/LorenData/ECGridOS_API/wiki/NetworkLog)
 
+[NetworkNetOpsInfo](https://github.com/LorenData/ECGridOS_API/wiki/NetworkNetOpsInfo)
+
 [NetworkOwnerInfo](https://github.com/LorenData/ECGridOS_API/wiki/NetworkOwnerInfo)
 
 [NoteAttachment](https://github.com/LorenData/ECGridOS_API/wiki/NoteAttachment)
