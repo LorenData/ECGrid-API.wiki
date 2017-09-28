@@ -837,6 +837,13 @@
    [Parcel Status Code](https://github.com/LorenData/ECGridOS_API/wiki/Parcel-(Mailbag)-Status-Codes) for this entity. 
 
 ***
+#### StatusColor
+
+   _String_
+
+   Color representation for the status of this entity. 
+
+***
 #### StatusDate
 
    _System.DateTime_
