@@ -22,6 +22,8 @@
 
 [MailboxIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/MailboxIDInfo)
 
+[MailboxNetOpsInfo](https://github.com/LorenData/ECGridOS_API/wiki/MailboxNetOpsInfo)
+
 [MailboxOwnerInfo](https://github.com/LorenData/ECGridOS_API/wiki/MailboxOwnerInfo)
 
 [ManifestInfo](https://github.com/LorenData/ECGridOS_API/wiki/ManifestInfo)
