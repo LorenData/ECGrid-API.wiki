@@ -30,6 +30,8 @@
 
 [NetworkIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/NetworkIDInfo)
 
+[NetworkLog](https://github.com/LorenData/ECGridOS_API/wiki/NetworkLog)
+
 [NoteAttachment](https://github.com/LorenData/ECGridOS_API/wiki/NoteAttachment)
 
 [ParcelIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/ParcelIDInfo)
