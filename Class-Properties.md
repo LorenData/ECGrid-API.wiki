@@ -29,6 +29,13 @@
      An AS2 ID used for an entity. 
  
 ***
+#### Attachment
+
+   [NoteAttachment](https://github.com/LorenData/ECGridOS_API/wiki/NoteAttachment)
+
+     An attachment associated with a note. 
+ 
+***
 #### AuthLevel 
 
    [AuthLevel](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#authlevel)
