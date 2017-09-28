@@ -570,6 +570,20 @@
     Contact NetOps for more information if you require this filter. 
  
 ***
+#### FTPClient
+
+   [NetworkFTPInfo](https://github.com/LorenData/ECGridOS_API/wiki/NetworkFTPInfo)
+
+    The NetworkFTPInfo Client object for this entity. 
+ 
+***
+#### FTPServer
+
+   [NetworkFTPInfo](https://github.com/LorenData/ECGridOS_API/wiki/NetworkFTPInfo)
+
+    The NetworkFTPInfo Server object for this entity. 
+ 
+***
 #### Gateway
 
    [NetworkGateway](https://github.com/LorenData/ECGridOS_API/wiki/NetworkGateway)
