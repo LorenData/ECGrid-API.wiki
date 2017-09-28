@@ -20,16 +20,16 @@ public partial class SessionLogInfo {
 ***
 ## Public Properties
 
-* [SessionID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#SessionID)
-* [StartTime](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#StartTime)
-* [EndTime](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#EndTime)
-* [Expires](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#Expires)
-* [NetworkID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#NetworkID)
-* [MailboxID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#MailboxID)
-* [UserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#UserID)
-* [Status](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#Status)
-* [Version](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#Version)
-* [Events](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#Events)
+* [SessionID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#sessionid)
+* [StartTime](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#starttime)
+* [EndTime](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#endtime)
+* [Expires](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#expires)
+* [NetworkID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networkid)
+* [MailboxID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#mailboxid)
+* [UserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#userid)
+* [Status](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#status)
+* [Version](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#version)
+* [Events](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#events)
 
 ***
 
