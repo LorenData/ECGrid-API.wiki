@@ -1,6 +1,13 @@
 [Back To Appendix Home](https://github.com/LorenData/ECGridOS_API/wiki/Appendix)
 
 ***
+#### Account
+
+   _String_
+
+    The account for this entity.  
+ 
+***
 #### AccountingUserID
 
    _Integer_
@@ -764,6 +771,13 @@
      The email address of a contact person for an Invoice. 
  
 ***
+#### IP
+
+   _String[]_
+
+    The Internet Protocol (IP) address for this entity.  
+ 
+***
 #### LastContact 
 
    _System.DateTime_
@@ -820,6 +834,7 @@
      This is a legacy configuration for a Network Password and to be deprecated.
  
 ***
+***
 #### LocalStatus
 
    _Short_
@@ -869,6 +884,12 @@
    The timestamp for the log entry.
 
 ***
+#### LogicalDirectory
+
+   _String_
+
+     The logical directory for this entity. 
+ 
 #### LogID
 
    _Integer_
@@ -995,6 +1016,13 @@
    _Short_
 
      The Maximum Batches for this entity. 
+ 
+***
+#### MaxThreads
+
+   _Short_
+
+     The Maximum Threads for this entity. 
  
 ***
 #### MimeTypeOverride
@@ -1215,6 +1243,13 @@
    [ParcelIDInfo[]](https://github.com/LorenData/ECGridOS_API/wiki/ParcelIDInfo)
 
      An ParcelIDInfo Object collection for this interchange. 
+ 
+***
+#### Password
+
+   _String_
+
+    The password for this entity.  
  
 ***
 #### Phone
@@ -1584,6 +1619,20 @@
    [ParcelValid](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#parcelvalid)
 
     ENUM Indicating whether this Parcel was able to be processed completely. 
+ 
+***
+#### VirtualDirectoryIn
+
+   _String_
+
+     The virutal inbound directory for this entity. 
+ 
+***
+#### VirtualDirectoryOut
+
+   _String_
+
+     The virtual outbound directory for this entity. 
  
 ***
 #### VPN
