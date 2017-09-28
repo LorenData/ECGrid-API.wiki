@@ -488,6 +488,13 @@
      If DateTime to end or stop using an entity. 
  
 ***
+#### EndTime 
+
+   _System.DateTime_
+
+     If DateTime when the Session ended.
+ 
+***
 #### EnvPerMB
 
    _Short_
@@ -518,6 +525,13 @@
    [UserIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo)
 
      A UserIDInfo Object to represent the user of this entity for errors. 
+ 
+***
+#### Events
+
+   [SessionEvents[]](https://github.com/LorenData/ECGridOS_API/wiki/SessionEvents)
+
+     SessionEvents Object Array of this session entity. 
  
 ***
 #### Expires
@@ -1464,9 +1478,18 @@
      An ENUM to represent the EDI Standard of an entity. 
  
 ***
+#### StartTime 
+
+   _System.DateTime_
+
+     If DateTime when the Session started.
+ 
+***
 #### Status
 
    [NetworkLogStatus](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#networklogstatus)
+
+   [SessionStatus](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#sessionstatus)
 
    [Status](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#status)
 
@@ -1664,6 +1687,13 @@
    [ParcelValid](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#parcelvalid)
 
     ENUM Indicating whether this Parcel was able to be processed completely. 
+ 
+***
+#### Version
+
+   _String_
+
+     The Version of the session ECGridOS API. 
  
 ***
 #### VirtualDirectoryIn
