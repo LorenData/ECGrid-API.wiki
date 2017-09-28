@@ -1542,6 +1542,13 @@
      Flag to suspend the pending interchanges for and interconnect or entity. 
  
 ***
+#### TimeOut
+
+   _Short_
+
+     The Time Out value. 
+ 
+***
 #### TimeZoneOffset  
 
    _Short_
