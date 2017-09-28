@@ -38,6 +38,8 @@
 
 [NetworkOwnerInfo](https://github.com/LorenData/ECGridOS_API/wiki/NetworkOwnerInfo)
 
+[NetworkVPN](https://github.com/LorenData/ECGridOS_API/wiki/NetworkVPN)
+
 [NoteAttachment](https://github.com/LorenData/ECGridOS_API/wiki/NoteAttachment)
 
 [ParcelIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/ParcelIDInfo)
