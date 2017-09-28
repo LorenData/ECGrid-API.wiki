@@ -341,6 +341,22 @@
      If DateTime to end or stop using an entity. 
  
 ***
+#### ErrorContact 
+
+   _String(0,80)_
+
+    The name of the entity receiving error messages. 
+    This is a legacy configuration and to be deprecated in the next version and replaced with UserIDs.  
+ 
+***
+#### ErrorEMail 
+
+   _String(0,80)_
+
+    The email address of the entity receiving error messages. 
+    This is a legacy configuration and to be deprecated in the next version and replaced with UserIDs.  
+ 
+***
 #### ErrorsUserID
 
    _Integer_
@@ -484,6 +500,22 @@
      The serial/ID number assigned to the specific Interchange Note.  
  
 ***
+#### InterconnectContact 
+
+   _String(0,48)_
+
+    The name of the entity receiving Interconnect requests and related issues. 
+    This is a legacy configuration and to be deprecated in the next version and replaced with UserIDs. 
+ 
+***
+#### InterconnectEMail  
+
+   _String(0,48)_
+
+    The email address of the entity receiving Interconnect requests and related issues. 
+    This is a legacy configuration and to be deprecated in the next version and replaced with UserIDs. 
+ 
+***
 #### InterconnectID
 
    _Integer_
@@ -555,6 +587,13 @@
    _System.DateTime_
 
      The last DateTime the an entity had outbound traffic. 
+ 
+***
+#### LegacyPassword
+
+   _String(1,50)_
+
+     This is a legacy configuration for a Network Password and to be deprecated.
  
 ***
 #### LocalStatus
@@ -989,6 +1028,16 @@
      A numeric value to represent the user of this entity for routing. 
  
 ***
+#### RoutingType
+
+   _String_
+
+    Used for automating Interconnects. Represents the model that the Network uses to route between Trading Partners. 
+      A,B - Routing based on Receiver QID only. 
+      C - Routing based on Sender/Receiver QID pairs. 
+      E - ECGrid manages routing. 
+ 
+***
 #### RunStatus
 
    [NetworkRunStatus](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#networkrunstatus)
@@ -1157,6 +1206,11 @@
      An ENUM to represent the type of this entity. 
                 or
      A short string code to represent the internal Network Type within ECGrid. A few examples are below.
+       VAN - Value Added Network 
+       SVC - Electronic Commerce Service Provider 
+       NET - Special network service. 
+       INT - Internal routing service. 
+       MBX - Legacy direct connected mailbox. 
  
 ***
 #### UniqueID
