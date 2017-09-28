@@ -28,6 +28,8 @@
 
 [ManifestInfo](https://github.com/LorenData/ECGridOS_API/wiki/ManifestInfo)
 
+[NetworkGateway](https://github.com/LorenData/ECGridOS_API/wiki/NetworkGateway)
+
 [NetworkIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/NetworkIDInfo)
 
 [NetworkLog](https://github.com/LorenData/ECGridOS_API/wiki/NetworkLog)
