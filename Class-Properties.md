@@ -62,6 +62,27 @@
      The alias NetworkID assigned on ECGrid. 
  
 ***
+#### Application
+
+   _String_
+
+    The application for this entity.  
+ 
+***
+#### ApplicationLogFile
+
+   _String_
+
+    The application log file for this entity.  
+ 
+***
+#### ApplicationTimeOut
+
+   _Short_
+
+    The application timeout for this entity.  
+ 
+***
 #### ArchiveDays
 
    _Short_
@@ -506,6 +527,13 @@
      A user's first name. 
  
 ***
+#### Frequency
+
+   _Short_
+
+    The gateway frequency for this entity.  
+ 
+***
 #### FTPasciiFilter 
 
    _Boolean_
@@ -519,6 +547,13 @@
    [NetworkGateway](https://github.com/LorenData/ECGridOS_API/wiki/NetworkGateway)
 
      A Network Gateway Object to represent of this entity. 
+ 
+***
+#### Handshake
+
+   [NetworkGatewayHandshake](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#networkgatewayhandshake)
+
+     A Network Gateway Handshake ENUM of an entity. 
  
 ***
 #### Header
@@ -918,6 +953,13 @@
    _String_
 
      The Multipurpose Internet Mail Extension to convert to in order to supersede/override the original. 
+ 
+***
+#### MinimumPolling
+
+   _Short_
+
+    The Gateway Minimum Polling for this entity.  
  
 ***
 #### Modified
