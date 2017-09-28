@@ -18,7 +18,7 @@ public partial class ParcelIDInfo {
         public string MailboxNameTo {get;set;}
         public string FileName {get;set;}
         public string MailbagControlID {get;set;}
-        public System.DateTime StatusDate {get;set;}
+        public DateTime StatusDate {get;set;}
         public string StatusCode {get;set;}
         public string StatusMessage {get;set;}
         public short LocalStatus {get;set;}
