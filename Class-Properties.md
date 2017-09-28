@@ -908,6 +908,13 @@
      String to match the Transaction Set type, standard dependent. 
  
 ***
+#### Type
+
+   [ManifestType](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#manifesttype)
+
+     An ENUM to represent the type of this entity. 
+ 
+***
 #### UniqueID
 
    _String_
