@@ -257,7 +257,9 @@
 
    _String(3,35)_
 
-     The name associated with a Qualifier/ID pair.  
+     The name associated with a Qualifier/ID pair. 
+
+     A freeform value describing the log entry. 
  
 ***
 #### Direction 
