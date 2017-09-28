@@ -197,6 +197,13 @@
      The Default AS2 ID used for an entity. 
  
 ***
+#### DeleteOnDownload
+
+   _Boolean_
+
+    A flag indicating if the parcels are to be deleted on download is enabled for this Mailbox. 
+ 
+***
 #### Description
 
    _String(3,35)_
@@ -919,6 +926,13 @@
 
    [Interchange Status Message](https://github.com/LorenData/ECGridOS_API/wiki/Interchange-Status-Codes) for this entity. 
    [Parcel Status Message](https://github.com/LorenData/ECGridOS_API/wiki/Parcel-(Mailbag)-Status-Codes) for this entity. 
+ 
+***
+#### StripDirectedEnvelope
+
+   _Boolean_
+
+    A flag indicating if the non EDI file/parcel envelopes add are to be stripped for this Mailbox. 
  
 ***
 #### SubElmSep 
