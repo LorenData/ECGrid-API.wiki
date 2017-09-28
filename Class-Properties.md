@@ -784,6 +784,8 @@
 
    [MailboxNetOpsInfo](https://github.com/LorenData/ECGridOS_API/wiki/MailboxNetOpsInfo)
 
+   [NetworkNetOpsInfo](https://github.com/LorenData/ECGridOS_API/wiki/NetworkNetOpsInfo)
+
      A NetOpsInfo Object to of this entity. 
  
 ***
