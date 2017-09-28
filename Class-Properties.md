@@ -590,6 +590,20 @@
      A ManifestInfo Object Collection of an entity. 
  
 ***
+#### LogDate
+
+   _System.DateTime_
+
+   The timestamp for the log entry.
+
+***
+#### LogID
+
+   _Integer_
+
+     The log identifier. 
+ 
+***
 #### LoginName
 
    _String(8,16)_
@@ -1011,6 +1025,8 @@
 ***
 #### Status
 
+   [NetworkLogStatus](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#networklogstatus)
+
    [Status](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#status)
 
    [StatusECGridID](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#statusecgridid)
@@ -1134,6 +1150,8 @@
 
    [NetworkType](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#networktype)
 
+   [NetworkLogType](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#networklogtype)
+
      An ENUM to represent the type of this entity. 
  
 ***
@@ -1155,7 +1173,7 @@
 
    _Integer_
 
-     A numeric value used to represent a specific user on the system. 
+     A numeric value used to represent a specific user on the system. A value of zero indicates an internally generated entry.  
  
 ***
 #### UseType
