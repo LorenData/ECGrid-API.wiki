@@ -6,7 +6,7 @@
 
 [Asynchronous API Calls - Task\Async\Await](https://github.com/LorenData/ECGridOS_API/wiki/Asynchronous-API-Calls---Task-Async-Await)
 
-[Common API Calls](https://github.com/LorenData/ECGridOS_API/wiki/Common-API-Calls)
+[Common API Calls](https://github.com/LorenData/ECGridOS_API/wiki/Common-API-Calls) - Full Definitions Available
 
 [Deprecated API Calls](https://github.com/LorenData/ECGridOS_API/wiki/Deprecated-API-Calls)
 
