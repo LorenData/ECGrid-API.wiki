@@ -50,6 +50,8 @@
 
 [ParcelNote](https://github.com/LorenData/ECGridOS_API/wiki/ParcelNote)
 
+[SessionEvents](https://github.com/LorenData/ECGridOS_API/wiki/SessionEvents)
+
 [SessionInfo](https://github.com/LorenData/ECGridOS_API/wiki/SessionInfo)
 
 [SessionLogInfo](https://github.com/LorenData/ECGridOS_API/wiki/SessionLogInfo)
