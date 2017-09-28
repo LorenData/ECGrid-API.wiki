@@ -18,14 +18,14 @@
 ***
 ## Public Properties
 
-* [ParcelID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ParcelID)
-* [ParcelNoteID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ParcelNoteID)
-* [InterchangeID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#InterchangeID)
-* [NoteDate](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#NoteDate)
-* [StatusCode](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#StatusCode)
-* [PostedBy](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#PostedBy)
-* [UserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#UserID)
-* [Note](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#Note)
+* [ParcelID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#parcelid)
+* [ParcelNoteID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#parcelnoteid)
+* [InterchangeID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#interchangeid)
+* [NoteDate](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#notedate)
+* [StatusCode](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#statuscode)
+* [PostedBy](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#postedby)
+* [UserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#userid)
+* [Note](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#note)
 
 ***
 
