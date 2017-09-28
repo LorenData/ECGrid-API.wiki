@@ -62,6 +62,27 @@
      The alias NetworkID assigned on ECGrid. 
  
 ***
+#### ArchiveDays
+
+   _Short_
+
+     The number of archive days. 
+ 
+***
+#### ArchiveDaysExternal
+
+   _Short_
+
+     The number of external archive days. 
+ 
+***
+#### ArchiveDaysInternal
+
+   _Short_
+
+     The number of internal archive days. 
+ 
+***
 #### AS2ID
 
    _String_
@@ -88,6 +109,41 @@
    _System.DateTime_
 
      If DateTime to begin or start using an entity. 
+ 
+***
+#### BillingContact
+
+   _String_
+
+     The name of a contact person for billing. 
+ 
+***
+#### BillingEMail
+
+   _String_
+
+     The email address of a contact person for billing. 
+ 
+***
+#### BillingUserID
+
+   _Integer_
+
+     The value assigned to a specific Billing User entity. 
+ 
+***
+#### BillingType
+
+   _Short_
+
+     The value assigned to a specific Billing Type for the entity. 
+ 
+***
+#### BlockSize
+
+   _Short_
+
+     The value assigned to the Block Size for the entity. 
  
 ***
 #### Bytes
@@ -144,6 +200,13 @@
    _Integer_
 
      The CommID assigned to a AS2 Communication within a Mailbox within a Network on ECGrid.
+ 
+***
+#### Commissioned
+
+   _System.DateTime_
+
+     The DateTime an entity was commissioned. 
  
 ***
 #### Company 
@@ -237,6 +300,27 @@
    _String(0,511)_
 
      When the data is to be forwarded to an SMTP or X.400 system, the e-mail address is entered here. X.400 addresses are noted by using "X400:" to prefix the address as in "X400:c=us;a=ecgrid;p=testdata;" 
+ 
+***
+#### dbOpenMaxCycles
+
+   _Short_
+
+     The Database Maximum Open Cycles for this entity. 
+ 
+***
+#### dbOpenMaxSeconds
+
+   _Short_
+
+     The Database Maximum Open Seconds for this entity.
+ 
+***
+#### Decommissioned
+
+   _System.DateTime_
+
+     The DateTime an entity was decommissioned. 
  
 ***
 #### DefaultAS2ID
@@ -341,6 +425,13 @@
      If DateTime to end or stop using an entity. 
  
 ***
+#### EnvPerMB
+
+   _Short_
+
+     The value assigned to the MB per Environment for the entity. 
+ 
+***
 #### ErrorContact 
 
    _String(0,80)_
@@ -373,6 +464,27 @@
      The date/time (UTC) the record terminates.
  
 ***
+#### ExternalDirectoryIn
+
+   _String_
+
+     The external inbound directory for this entity. 
+ 
+***
+#### ExternalDirectoryOut
+
+   _String_
+
+     The external outbound directory for this entity. 
+ 
+***
+#### ExternalDirectoryRoot
+
+   _String_
+
+     The external root directory for this entity. 
+ 
+***
 #### FileDate
 
    _String_
@@ -400,6 +512,13 @@
 
     A flag indicating if FTP ASCII Filtering is enabled for this Mailbox. 
     Contact NetOps for more information if you require this filter. 
+ 
+***
+#### Gateway
+
+   [NetworkGateway](https://github.com/LorenData/ECGridOS_API/wiki/NetworkGateway)
+
+     A Network Gateway Object to represent of this entity. 
  
 ***
 #### Header
@@ -442,6 +561,13 @@
    _String_
 
      The Unique AS2 Identifier to be used for an entity.
+ 
+***
+#### InBoxPattern
+
+   _String_
+
+     The InBox Pattern assigned to this entity. 
  
 ***
 #### InBoxTimeout 
@@ -538,6 +664,27 @@
    [UserIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo)
 
      A UserIDInfo Object to represent the user of this entity for innerconnects. 
+ 
+***
+#### InternalDirectory
+
+   _String_
+
+     The internal directory for this entity. 
+ 
+***
+#### InvoiceContactContact
+
+   _String_
+
+     The name of a contact person for an Invoice. 
+ 
+***
+#### InvoiceContactEMail
+
+   _String_
+
+     The email address of a contact person for an Invoice. 
  
 ***
 #### LastContact 
@@ -752,6 +899,20 @@
      The date/time this transaction occurred (UTC). 
  
 ***
+#### MasterAccount
+
+   _String_
+
+     An MasterAccount for this entity. 
+ 
+***
+#### MaxBatch
+
+   _Short_
+
+     The Maximum Batches for this entity. 
+ 
+***
 #### MimeTypeOverride
 
    _String_
@@ -882,6 +1043,20 @@
      An ECGridIDInfo Object matching the Original interchange Receiver. 
  
 ***
+#### OutBoxPattern
+
+   _String_
+
+     The OutBox Pattern assigned to this entity. 
+ 
+***
+#### OutBoxTimeOut
+
+   _Short_
+
+     The value assigned to the outbox timeout for the entity. 
+ 
+***
 #### Owner
 
    [UserIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo)
@@ -972,6 +1147,13 @@
      The value assigned to a specific Pricelist entity. 
  
 ***
+#### ProcessID
+
+   _Integer_
+
+     he value assigned to a specific Process entity. 
+ 
+***
 #### Qualifier
 
    _String(0,3)_
@@ -1047,6 +1229,13 @@
       E - ECGrid manages routing. 
  
 ***
+#### RunDir
+
+   _String_
+
+     The run directory for this entity. 
+ 
+***
 #### RunStatus
 
    [NetworkRunStatus](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#networkrunstatus)
@@ -1062,11 +1251,25 @@
     A decimal representation of an ASCII character; the value of 0 is used to signify no translation. 
  
 ***
+#### Server
+
+   _String_
+
+     The server assigned to this entity. 
+ 
+***
 #### SignData
 
    _Boolean_
 
      If an entity requires data to have a digital signature or not. 
+ 
+***
+#### SoftwareVersion
+
+   _String_
+
+      The Software Version for this entity. 
  
 ***
 #### SSLClientAuthentication
@@ -1139,6 +1342,13 @@
 
     Allows the forced translation of the X12 Subelement Separator. 
     A decimal representation of an ASCII character; the value of 0 is used to signify no translation. 
+ 
+***
+#### SupportURL
+
+   _String_
+
+     Uniform Resource Locator: a specific web support page or file on the internet. 
  
 ***
 #### SupportWebsite
@@ -1236,11 +1446,25 @@
      Uniform Resource Locator: a specific web page or file on the internet. 
  
 ***
+#### UserDomain
+
+   _String_
+
+     The user domain assigned to this entity. 
+ 
+***
 #### UserID
 
    _Integer_
 
      A numeric value used to represent a specific user on the system. A value of zero indicates an internally generated entry.  
+ 
+***
+#### UserName
+
+   _String_
+
+     The username assigned to this entity. 
  
 ***
 #### UseType
@@ -1255,6 +1479,13 @@
    [ParcelValid](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#parcelvalid)
 
     ENUM Indicating whether this Parcel was able to be processed completely. 
+ 
+***
+#### X1256
+
+   _Boolean_
+
+     If an entity uses X1256 or not. 
  
 ***
 
