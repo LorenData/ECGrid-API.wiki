@@ -453,6 +453,20 @@
      If an entity requires data to be encrypted or not. 
  
 ***
+#### EncryptionDomain
+
+   _String[]_
+
+     The Encryption Domain array for this VPN entity. 
+ 
+***
+#### EncryptionMethod
+
+   [NetworkVPNEncryptionMethod](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#networkvpnencryptionmethod)
+
+     An ENUM to represent the Encryption Method. 
+ 
+***
 #### EndUsage
 
    _System.DateTime_
@@ -805,6 +819,13 @@
 
    The date/time of the local status.
 
+***
+#### LocalTunnel
+
+   _String_
+
+     The local tunnel for this VPN entity. 
+ 
 ***
 #### Location 
 
@@ -1238,11 +1259,11 @@
      A user-defined reference number to attach to a Interconnect request for TP. 
  
 ***
-#### RequestorUser
+#### RemoteTunnel
 
-   [UserIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo)
+   _String_
 
-     A UserIDInfo Object to represent the requestor of this entity. 
+     The remote tunnel for this VPN entity. 
  
 ***
 #### ReportsUserID
@@ -1252,6 +1273,13 @@
    [UserIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo)
 
      A UserIDInfo Object to represent the user of this entity for reports. 
+ 
+***
+#### RequestorUser
+
+   [UserIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo)
+
+     A UserIDInfo Object to represent the requestor of this entity. 
  
 ***
 #### Routing
@@ -1312,6 +1340,13 @@
    _String_
 
      The server assigned to this entity. 
+ 
+***
+#### SharedSecret
+
+   _String_
+
+     The Shared Secret for this VPN entity. 
  
 ***
 #### SignData
