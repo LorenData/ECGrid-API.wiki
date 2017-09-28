@@ -7,7 +7,7 @@
         public long ParcelID {get;set;}
         public int ParcelNoteID {get;set;}
         public long InterchangeID {get;set;}
-        public System.DateTime NoteDate {get;set;}
+        public DateTime NoteDate {get;set;}
         public string StatusCode {get;set;}
         public string PostedBy {get;set;}
         public int UserID {get;set;}
