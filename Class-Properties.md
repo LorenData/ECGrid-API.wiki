@@ -22,6 +22,20 @@
      The number of actual bytes. 
  
 ***
+#### AliasMailboxID
+
+   _Integer_
+
+     The alias MailboxID assigned to a within a Network on ECGrid. 
+ 
+***
+#### AliasNetworkID
+
+   _Integer_
+
+     The alias NetworkID assigned on ECGrid. 
+ 
+***
 #### AS2ID
 
    _String_
