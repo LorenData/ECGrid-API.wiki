@@ -4,7 +4,7 @@
 
 ```C#
 public partial class ManifestInfo {
-        public System.DateTime ManifestDate {get;set;}
+        public DateTime ManifestDate {get;set;}
         public int NetworkID {get;set;}
         public string NetworkName {get;set;}
         public ManifestType Type {{get;set;}
