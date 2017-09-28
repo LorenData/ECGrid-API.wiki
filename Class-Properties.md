@@ -541,6 +541,13 @@
      Flag to identify if the mailbox is managed
 
 ***
+#### ManifestDate 
+
+   _System.DateTime_
+
+     The date/time this transaction occurred (UTC). 
+ 
+***
 #### MimeTypeOverride
 
    _String_
