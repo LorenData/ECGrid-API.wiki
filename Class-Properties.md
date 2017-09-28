@@ -1014,6 +1014,13 @@
      A UserIDInfo Object to represent the user of this entity for reports. 
  
 ***
+#### Routing
+
+   [NetworkRoutingType](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#networkroutingtype)
+
+     An ENUM to represent the routing of an entity. 
+ 
+***
 #### RoutingGroup
 
    [RoutingGroup](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#routinggroup)
