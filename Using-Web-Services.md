@@ -113,10 +113,8 @@ Dim parcels() As net.ecgridos.ParcelIDInfo = ecgridos.ParcelInBoxArchiveEx(Sessi
 
 The basic philosophy of using ECGridOS is by discrete session. Which at the highest level consists of the following steps
 
-* get web service client
-* method-1() 
-* method-2() 
-* method-n() 
+* get web service client - authenticate with API/Session Key
+* method() 
 * close web service client
 
 A typical, complete session only last a few seconds. Sessions cannot be established and held open, but shall be opened and closed as needed.
