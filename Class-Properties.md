@@ -1155,6 +1155,8 @@
    [NetworkLogType](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#networklogtype)
 
      An ENUM to represent the type of this entity. 
+                or
+     A short string code to represent the internal Network Type within ECGrid. A few examples are below.
  
 ***
 #### UniqueID
