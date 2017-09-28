@@ -4,52 +4,52 @@
 
 ```C#
 public partial class UserIDInfo {
-        public int UserID {
-        public string LoginName {
-        public string RecoveryQuestion {
-        public string FirstName {
-        public string LastName {
-        public string Company {
-        public string EMail {
-        public string Phone {
-        public string CellPhone {
-        public CellCarrier CellCarrier {
-        public short TimeZoneOffset {
-        public int NetworkID {
-        public int MailboxID {
-        public AuthLevel AuthLevel {
-        public DateTime Created {
-        public DateTime Modified {
-        public DateTime LastLogin {
-        public Status Status {
-        public bool LockedOut {
-        public short OpenSessions {
+        public int UserID {get;set;}
+        public string LoginName {get;set;}
+        public string RecoveryQuestion {get;set;}
+        public string FirstName {get;set;}
+        public string LastName {get;set;}
+        public string Company {get;set;}
+        public string EMail {get;set;}
+        public string Phone {get;set;}
+        public string CellPhone {get;set;}
+        public CellCarrier CellCarrier {get;set;}
+        public short TimeZoneOffset {get;set;}
+        public int NetworkID {get;set;}
+        public int MailboxID {get;set;}
+        public AuthLevel AuthLevel {get;set;}
+        public DateTime Created {get;set;}
+        public DateTime Modified {get;set;}
+        public DateTime LastLogin {get;set;}
+        public Status Status {get;set;}
+        public bool LockedOut {get;set;}
+        public short OpenSessions {get;set;}
     }
 ```
 
 ***
 ## Public Properties
 
-* [UserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#UserID)
-* [LoginName](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#LoginName)
-* [RecoveryQuestion](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#RecoveryQuestion)
-* [FirstName](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#FirstName)
-* [LastName](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#LastName)
-* [Company](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#Company)
-* [EMail](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#EMail)
-* [Phone](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#Phone)
-* [CellPhone](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#CellPhone)
-* [CellCarrier](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#CellCarrier)
-* [TimeZoneOffset](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#TimeZoneOffset)
-* [NetworkID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#NetworkID)
-* [MailboxID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#MailboxID)
-* [AuthLevel](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#AuthLevel)
-* [Created](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#Created)
-* [Modified](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#Modified)
-* [LastLogin](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#LastLogin)
-* [Status](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#Status)
-* [LockedOut](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#LockedOut)
-* [OpenSessions](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#OpenSessions)
+* [UserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#userid)
+* [LoginName](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#loginname)
+* [RecoveryQuestion](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#recoveryquestion)
+* [FirstName](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#firstname)
+* [LastName](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#lastname)
+* [Company](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#company)
+* [EMail](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#email)
+* [Phone](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#phone)
+* [CellPhone](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#cellphone)
+* [CellCarrier](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#cellcarrier)
+* [TimeZoneOffset](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#timezoneoffset)
+* [NetworkID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networkid)
+* [MailboxID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#mailboxid)
+* [AuthLevel](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#authLevel)
+* [Created](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#created)
+* [Modified](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#modified)
+* [LastLogin](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#lastlogin)
+* [Status](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#status)
+* [LockedOut](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#lockedout)
+* [OpenSessions](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#opensessions)
 
 ***
 
