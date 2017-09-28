@@ -1537,6 +1537,13 @@
     ENUM Indicating whether this Parcel was able to be processed completely. 
  
 ***
+#### VPN
+
+   [NetworkVPN](https://github.com/LorenData/ECGridOS_API/wiki/NetworkVPN)
+
+    The VPN object for this entity. 
+ 
+***
 #### X1256
 
    _Boolean_
