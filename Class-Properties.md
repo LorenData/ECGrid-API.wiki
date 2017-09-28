@@ -216,6 +216,13 @@
      An array of CertificateInfo objects for the certificates of an entity. 
  
 ***
+#### CommChannel
+
+   [NetworkGatewayCommChannel](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#networkgatewaycommchannel)
+
+     A Network Gateway Comm Channel ENUM of an entity. 
+ 
+***
 #### CommID
 
    _Integer_
@@ -256,6 +263,13 @@
    [MailboxConfig](https://github.com/LorenData/ECGridOS_API/wiki/MailboxConfig)
 
      The Mailbox configuration object. 
+ 
+***
+#### Connection
+
+   [NetworkGatewayConnection](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#networkgatewayconnection)
+
+     A Network Gateway Connection ENUM of an entity. 
  
 ***
 #### ContactEMail 
