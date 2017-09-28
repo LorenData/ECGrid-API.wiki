@@ -17,13 +17,13 @@ public partial class NetworkLog {
 ***
 ## Public Properties
 
-* [LogID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#LogID)
-* [LogDate](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#LogDate)
-* [UserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#UserID)
-* [Type](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#Type)
-* [Status](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#Status)
-* [AuthLevel](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#AuthLevel)
-* [Description](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#Description)
+* [LogID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#logid)
+* [LogDate](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#logdate)
+* [UserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#userid)
+* [Type](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#type)
+* [Status](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#status)
+* [AuthLevel](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#authlevel)
+* [Description](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#description)
 
 ***
 
