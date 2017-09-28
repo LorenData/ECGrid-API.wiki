@@ -29,7 +29,7 @@ public partial class NetworkOwnerInfo {
 * [InterconnectEMail](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#interconnectemail)
 * [ErrorContact](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#errorcontact)
 * [ErrorEMail](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#erroremail)
-* [MailboxConfig](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#mailboxconfig)
+* [Config](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#config)
 * [PricelistID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#pricelistid)
 * [ContractID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#contractid)
 
