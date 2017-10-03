@@ -386,8 +386,57 @@ If you want to separate a customer’s data for reporting purpose, but route all
 **A:** NetworkIDs and MailboxIDs do not change. If a ISA ID (e.g. ZZ*TEST) is moved from one mailbox to another, it’s ECGridID will change as each ECGridID lives and dies in the mailbox it is originally assigned to.
 ***
 
+## Creating a New Customer Mailbox
+**Q:** When provisioning a new customer mailbox, the following is an example work-flow:
+
+**A:**     
+1. Login() as a NetworkUser or NetworkAdmin
+1. MailboxAdd() Since this is for a new client, first create the Mailbox using the current user's UserID which you can get from WhoAmI(), save the returned MailboxID
+1. UserAdd() using the new MailboxID, save the returned UserID. Repeat if you have more than one user assigned to the Mailbox.
+1. Optionally assign the new user(s) with MailboxOwnerContact(), MailboxErrorsContact(), MailboxInterconnectsContact() and MailboxNoticesContact().
 
 ***
+
+## Automatic trading partner setup 1
+**Q:** Why did it automatically add the sender in my file as a trading partner?
+
+**A:** The system receives "unknown" IDs from the VANs all the time, so it automatically registers them as "unknowns" but does register the ID. There is no name associated with them and they are suspect until confirmed.
+
+Also, there is no guarantee that the data will go through due to all sorts of Interconnect requirements by the VANs.
+
+Safer to always TPAdd() then InterconnectAdd() before sending data. However, we are working towards the day that this can all be automated by just sending data...
+***
+
+## Automatic trading partner setup 2
+**Q:** Do I not need to set up a trading partner as long as a new QID is encountered in a file?
+
+**A:** The problem is that this may generate an Interconnect Request to the other side, and if your ID is not labeled properly with your company name, there is a good chance that it will be rejected or delayed by the other side.
+
+Overall, it is an automation we would like to see, but getting cooperation on the other end will be the biggest challenge.
+***
+
+## Mailbox and Parcels 1
+**Q:** Does all in and outbound traffic happen in my mailbox, and I have to determine what is coming in to download?
+
+**A:** All inbound and outbound happen in the same mailbox, but it is subdivided into In and Out. You can use the various ParcelInBox() functions to see what is pending and use ParcelDownload() selectively choose files to process in specific ways. In the class objects you can find trading partner and transaction information.
+***
+
+## Mailbox and Parcels 2
+**Q:** Do I just have to push the response documents (855,865,810) to my mailbox via ParcelUpload? Do they delete automatically once they have been transferred?
+
+**A:** Yes, just push the response using ParcelUpload(), they are then processed and there is no delete function; however, with ParcelDownload() you do need to run ParcelDownloadConfirm() to remove them from the active queue.
+***
+
+## APIKey replaces SessionID
+**Q:** Starting with v3.1.113 - 3/11/2014, you no longer should use Login() to create a SessionID and Logout() to end your session.
+
+**A:** Now when a new User is created, an APIKey is generated which can be substituted for the SessionID in all API calls for that user.
+
+To expire that APIKey and create a new one, use the GenerateAPIKey() API.
+
+Keep your APIKeys safe as they have all access to ECGridOS for that user. 
+***
+
 
 [Back To ECGridOS Home](https://github.com/LorenData/ECGridOS_API/wiki)
 
