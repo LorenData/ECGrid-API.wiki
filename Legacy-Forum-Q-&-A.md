@@ -249,35 +249,143 @@ Is that right? If so, what function do I use to list out all items in the mailbo
 Both of these ParcelInBox() and ParcelInBoxArchive() will only look in the current user’s NetworkID/MailboxID. If you want to log in as a Network Admin (assigned to “Root” MailboxID := 0), then you need to use the ParcelInBoxEx() and ParcelInBoxArchiveEx() where you specify the NetworkID (you only have access to your own) and the MailboxID on your system you wish to check. By using MailboxID := –1 it will check across all your system mailboxes.
 ***
 
-##
-**Q:**
+## Mailbox Without Users?
+**Q:** Our current system is using separate Mailbox and User for Parcel Management and Trading Partner Management for each of our customers. We want to rewrite our app to use one master User (with MailboxID of 0) to perform both Parcel Management and Trading Partner Management.
 
-**A:**
+I understand that we need to create new Mailboxes for the new customers that come on-board with our company. My question is, do we need to create a new user for each of the Mailboxes? Can we have Mailboxes with no Users in them?
+
+When we try to add the new customer to ECGrid as a new trading partner (by calling TPAddEx()), I understand that we need to pass in the NetworkID of our company. What about the MailboxID? Can we use 0 or should we use the new MailBoxID that we created for our customer? What's the downside of using 0 as the MailboxID? Will it defeat the purpose of creating new mailboxes for our customers if we use 0 as the MailboxID in TPAddEx()?
+
+**A:** You do not need a separate user for each Mailbox. The NetworkAdmin or NetworkUser level user can access everything in every Mailbox, allowing you to do exactly what you want.
+
+You can either assign the Qualifier/IDs (QIDs) to the Root (MailboxID:=0) or to separate customer Mailboxes, the data will route fine either way. Routing only occurs at the Network level, and then is sorted at the Mailbox level (confusing, I know).
+
+However, I highly recommend that you assign customers their own Mailboxes and assign their QIDs to their mailboxes. This will allow you to produce all sorts of reports, alerts, etc. in the future with much less programming effort than if you were to just dump them all into MailboxID:=0.
+
+If you are going to dump them all into MailboxID:=0, then there is no real reason to set up Mailboxes for all your customers as they will not contain any data.
+
+A little history on this, that might help makes some sense of it. The original ECGrid did not have the concept of Mailboxes, it only had Networks (or Nodes as they were called at the time). All our customers routed all their data through the single Network connection and then did all their own parsing by customers/QIDs.
+
+When we created ECGridOS, we added the concept of Mailboxes. We needed to be backwards compatible with all our existing traffic, so we created this "Root" mailbox (MailboxID:=0) for every Network. This allowed current customers to tap into ECGridOS as their systems currently operated and new customers could use the power of Mailboxes.
+
+Then our current customers wanted to use Mailboxing for reporting, but continue to use their single connection to upload/download all data. We then came up with the concept of Managed and Unmanaged Mailboxes, which allows for this if they were using an alternative communications channel (e.g. FTP, AS2, etc.) rather than ParcelUpload/ParcelDownload.
+
+What we ended up with is a robust system that allows you to send/receive how you want and still retain the reporting aspects of Mailboxing.
 ***
 
-##
-**Q:**
+## Get List of Mailboxes for a given user
+**Q:** I'm trying to retrieve the list of mailboxes that a given user has access to. I'm logged into the API using a user with AuthLevel=MailboxAdmin.
+When I'm perform a WhoAmI call i get the user info and it only has MailBoxID associated with the response which I'm guessing is the default MailboxID.
 
-**A:**
+Now in the API documentation I saw the two calls MailBoxList and MailBoxListEx however every time I use them I get a permissions access denied error.
+
+Am i using the correct call to retrieve the list of mailboxes? and If yes why am i getting the access denied error.
+
+
+**A:** Depends on who your are logged in as and what the Authorization level is.
+
+To see other mailboxes other than the one you are assigned to, you must be NetworkAdmin or NetworkUser.
+
+With that said, if the current user is assigned to the Root Mailbox (0), then using MailboxList() with a Name:="" should work. You can also use MailboxListEx() with NetworkID:=[your NetworkID] and Name:="".
 ***
 
-##
-**Q:**
+## Getting Mailbag Number Sent to a VAN
+**Q:**    
+1. Call ParcelInfo() with the uploaded ParcelID from ParcelUpload()
+1. In that Object you will find an Interchanges property with a list of InterchangeIDInfo objects
+1. Call InterchangeInfo() with each of the InterchangeID value(s) from the InterchangeIDInfo object(s) above
+1. Within that structure you will find a Parcels property with a list of ParcelIDInfo objects
+1. One of these will be the original ParcelID you started with, the other is the Parcel sent to the VAN. It will have a Direction value of InBox (meaning it was sent to the VAN’s In Box).
+1. The Mailbag Number ECGrid sent to the VAN is in the MailbagControlID property.
 
-**A:**
+NOTE: You cannot do this immediately after upload as it may take several minutes till the Parcel has been processed and forwarded to the VAN. 
+
+**A:** Always report the MailbagControlNumber sent to the other VAN. That also is our internal ParcelID of the file sent to the VAN, which is exactly what we need.
 ***
 
-##
-**Q:**
+## Routing Groups - Meaning
+**Q:** I'm updating a code here about adding a trading partner, using TPAddEx. I would like to understand when I have to use each one of the Routing Groups.
+Example:
+Migration1 (This is used when there is a scenario like xyz, etc)..
+if possible, a short explanation for each one (Migration1, Migration2, NetOpsOnly1, NetOpsOnly2, ProductionA, ProductionB, SuperHub, Suspense1, Suspense2).
 
-**A:**
+Or, if I can get this information from somewhere else to set when calling TPAddEx, like if it is already set to a user and I should use from there.
+
+**A:** While we use Routing Groups for some internal functionality, for the most part they are a leftover from earlier functionality of ECGrid.
+
+I suggest using only the two following groups:
+
+1. For production IDs, use ProductionA
+1. For test IDs use Test
 ***
 
-##
-**Q:**
+## ECGridIDs
+**Q:** What's the difference Test/Production when we set the ID ? (So we can run tests with the TD until we are in production?) 
 
-**A:**
+**A:** The main purpose is if the Trading Partner has both a Test and Production AS2 configuration, but uses the same ID for both.
+
+If you set your customer’s flag to Test, it will route to your trading partner’s Test AS2 system
+
+If you set it to Production, it will route to your partner’s Production AS2 system.
+
+Otherwise, it is purely informational.
 ***
+
+## Parcel Management
+**Q:** Based on your vast experience, what are the best practice in managing the services - recommended API calls (parcel management)? 
+
+**A:** 
+_Inbound:_
+
+ParcelInBox() and ParcelInBoxEx() are used to check for incoming. The Ex commands with an APIKey assigned to a Network level user allows you to check through all your customer mailboxes with MailboxID:=-1 meaning “all” mailboxes. The non Ex only checks the mailbox assigned to the APIKey used.
+
+ParcelDownload() gets the data
+
+ParcelDownloadConfirm() clears it from the InBox
+
+_Outbound:_
+
+ParcelUpload() and ParcelUploadExA() post the data to the APIKey or specified MailboxID. With both of these, a ParcelID will be returned that you can use to track the data through the system. A unique feature is if you upload to MailboxID:=0 for a data that is in an Unmanaged mailbox, the system will ultimately figure out which MailboxID to assign it to for you based on Sender QID. (Note that ParcelUploadEx() was a different functionality and is deprecated.)
+
+All successful data goes through this process:
+
+    ParcelID for the uploaded data
+    InterchangeID(s) for the interchanges within the data (we highly recommend one interchange per file uploaded, but the system can handle multiple; however, by X12.56 rules if one interchange is corrupt/invalid in the file, we cancel them all).
+    ParcelID outbound for each InterchangeID for the file to be downloaded to the receiver’s system
+
+Tracking requires looking at the ParcelIDInfo object for the ParcelID, examining the InterchangeIDInfo object within and then calling InterchangeInfo() for that InterchangeID to get the information on the final outbound ParcelIDInfo object.
+
+All status codes are listed on forums.ecgrid.com
+
+For parcels/interchanges that fail, there is an e-mail message and they can also be tracked through ParcelOutBoxError() and ParcelOutBoxErrorEx() calls.
+
+The ParcelOutBoxArchive(), ParcelOutBoxArchiveEx(), ParcelInBoxArchive() and ParcelInBoxArchiveEx() are used to search for historical information.
+
+ParcelUploadDirected() is used to send non-EDI data and requires the Sender and Receiver ECGridIDs to be used.
+
+There are GZip variants that allow the data to be GZipped prior to uploading/downloading to reduce file size. I’m not sure anyone is using these, but they do work.
+***
+
+## Mailboxes 1
+**Q:** Do we need to set mailbox per customer and set the Qualifier/ID per TT with this customer? (My understanding that we can either create MB per customer per TT with single ID or one MB with multiple IDs.) 
+
+**A:** Correct. My suggestion is as said, one mailbox per customer. If the customer has multiple IDs, then put them all in the same mailbox. There is one special mailbox on your network called Root – is is MailboxID := 0.
+
+If you want to separate a customer’s data for reporting purpose, but route all the data to/from your Root mailbox (e.g. you are going to preprocess in the cloud, then forward to customer), then there is an API called MailboxManaged(). Setting Managed:=true means the data will go to the mailbox, setting Managed:=false means the data will go to Root. 
+***
+
+## Mailboxes 2
+**Q:** When we upload a document for a TT (810 in reply to 850)? do we need to create a mailbox for that or we load it to the same MB we created to get the 850 from the TT (issue not 100% clear for us) 
+
+**A:** Each Mailbox is for upload and download – so you would use the same mailbox for sending and receiving. So you would not set up a separate mailbox for each. One mailbox per ID, each ID is used to send and receive.
+***
+
+## System IDs - lifetime
+**Q:** Can we assumed that the MB/network ID are fixed after creation and will not changed? 
+
+**A:** NetworkIDs and MailboxIDs do not change. If a ISA ID (e.g. ZZ*TEST) is moved from one mailbox to another, it’s ECGridID will change as each ECGridID lives and dies in the mailbox it is originally assigned to.
+***
+
 
 ***
 
