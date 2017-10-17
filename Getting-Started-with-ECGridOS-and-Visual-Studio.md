@@ -14,19 +14,19 @@ The same or similar process for referencing the ECGridOS API should apply to oth
 
 ![Add Reference](https://github.com/LorenData/ECGridOS_API/blob/master/wiki_img/Reference_Add_1.png)
 
-1. On the Add Service Reference window, click the "Advanced" button.
+2. On the Add Service Reference window, click the "Advanced" button.
 
 ![Add Service Reference](https://github.com/LorenData/ECGridOS_API/blob/master/wiki_img/Service_Reference_1.png)
 
-1. On the Service Reference Setting window, click the "Add Web Reference" button.
+3. On the Service Reference Setting window, click the "Add Web Reference" button.
 
 ![Add Web Reference](https://github.com/LorenData/ECGridOS_API/blob/master/wiki_img/Service_Reference_Settings_1.png)
 
-1. On the Add Web Services, enter the URL:https://ecgridos.net/v3.2/prod/ECGridOS.asmx and click the "->" button. Once the API is found click the "Add Reference" button.
+4. On the Add Web Services, enter the URL:https://ecgridos.net/v3.2/prod/ECGridOS.asmx and click the "->" button. Once the API is found click the "Add Reference" button.
 
 ![Add Web Reference](https://github.com/LorenData/ECGridOS_API/blob/master/wiki_img/Web_Reference_1.png)
 
-1. Once the reference has been added you should be able to see it in the Solution Explorer and .
+5. Once the reference has been added you should be able to see it in the Solution Explorer and .
 
 ![ECGridOS Reference](https://github.com/LorenData/ECGridOS_API/blob/master/wiki_img/ECGridOS_Reference_1.png)
 
