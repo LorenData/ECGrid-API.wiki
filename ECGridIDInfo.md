@@ -24,20 +24,20 @@ public partial class ECGridIDInfo {
 ***
 ## Public Properties
 
-* [ECGridID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ecgridid)
-* [NetworkID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networkid)
-* [NetworkName](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networkname)
-* [MailboxID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#mailboxid)
-* [MailboxName](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#mailboxname)
-* [Qualifier](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#qualifier)
-* [ID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#id)
-* [Description](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#description)
-* [DataEMail](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#dataemail)
-* [MailboxDefault](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#mailboxdefault)
-* [Status](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#status)
-* [UseType](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#usetype)
-* [Owner](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#owner)
-* [OwnerInfo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ownerinfo)
+* [ECGridID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ecgridid) - **Integer**: 
+* [NetworkID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networkid) - **Integer**
+* [NetworkName](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networkname) - **String**
+* [MailboxID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#mailboxid) - **Integer**
+* [MailboxName](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#mailboxname) - **String**
+* [Qualifier](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#qualifier) - **String**
+* [ID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#id) - **String**
+* [Description](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#description) - **String**
+* [DataEMail](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#dataemail) - **String**
+* [MailboxDefault](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#mailboxdefault) - **Boolean**
+* [Status](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#status) - [**Enum StatusECGridID**](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#statusecgridid)
+* [UseType](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#usetype) - [**Enum UseType**](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#usetype)
+* [Owner](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#owner) -[**Object UserIDInfo**](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#usetype)
+* [OwnerInfo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ownerinfo) - [**Object ECGridOwnerInfo**](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#usetype)
 
 ***
 
