@@ -26,11 +26,11 @@ public partial class CarbonCopyIDInfo {
 * [MailboxID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#mailboxid) - Integer
 * [Created](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#created) - DateTime
 * [Modified](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#modified) - DateTime
-* [Status](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#status) - Status Enum
-* [OriginalFrom](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#originalfrom) - [ECGridIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/ECGridIDInfo) Object
-* [OriginalTo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#originalto) - [ECGridIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/ECGridIDInfo) Object
-* [CCFrom](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ccfrom) - [ECGridIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/ECGridIDInfo) Object
-* [CCTo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ccto) - [ECGridIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/ECGridIDInfo) Object
+* [Status](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#status) - Enum [Status](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#status) Enum
+* [OriginalFrom](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#originalfrom) - Object [ECGridIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/ECGridIDInfo) 
+* [OriginalTo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#originalto) - Object [ECGridIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/ECGridIDInfo) 
+* [CCFrom](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ccfrom) - Object [ECGridIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/ECGridIDInfo)
+* [CCTo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ccto) - Object [ECGridIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/ECGridIDInfo)
 * [TransactionSet](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#transactionset) - String
 
 ***
