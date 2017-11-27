@@ -16,12 +16,12 @@ public partial class FileInfo {
 ***
 ## Public Properties
 
-* [ParcelID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#parcelid)
-* [FileName](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#filename)
-* [FileDate](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#filedate)
-* [Bytes](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#bytes)
-* [Standard](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#standard)
-* [Content](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#content)
+* [ParcelID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#parcelid) - **Long**: The value assigned to track a specific Parcel on ECGrid.
+* [FileName](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#filename) - **String**: The file name assigned to a Parcel. It will be stored on disk with this name.
+* [FileDate](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#filedate) - **Datetime**: The date/time stamp of the file (UTC).
+* [Bytes](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#bytes) - **Integer**: The number of bytes in the Parcel.
+* [Standard](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#standard) - [**Enum EDIStandard**]:
+* [Content](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#content) - **Byte Array**: A byte array representing the data in the Parcel. 
 
 ***
 
