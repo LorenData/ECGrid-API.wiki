@@ -16,12 +16,12 @@ public partial class ECGridIDInfoCollection {
 ***
 ## Public Properties
 
-* [PageSize](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#pagesize) - **Short**
-* [PageNumber](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#pagenumber) - **Short**
-* [Count](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#count) - **Short**
-* [TotalRecords](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#totalrecords) - **Integer**
-* [TotalPages](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#totalpages) - **Short**
-* [ECGridIDInfoList](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ecgrididinfolist) - [**Array ECGridIDInfo**](https://github.com/LorenData/ECGridOS_API/wiki/ECGridIDInfo)
+* [PageSize](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#pagesize) - **Short**: The size of the page. 
+* [PageNumber](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#pagenumber) - **Short**: The page number. 
+* [Count](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#count) - **Short**: The number of records or entities. 
+* [TotalRecords](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#totalrecords) - **Integer**: The the total number of records or entities. 
+* [TotalPages](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#totalpages) - **Short**: The the total number of pages. 
+* [ECGridIDInfoList](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ecgrididinfolist) - [**Array ECGridIDInfo**](https://github.com/LorenData/ECGridOS_API/wiki/ECGridIDInfo):  An Array of ECGridIDInfo entities. 
 
 ***
 
