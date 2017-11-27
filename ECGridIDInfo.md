@@ -36,8 +36,8 @@ public partial class ECGridIDInfo {
 * [MailboxDefault](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#mailboxdefault) - **Boolean**: Indicator if this is the default mailbox.
 * [Status](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#status) - [**Enum StatusECGridID**](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#statusecgridid): A numeric value representing the entry's status.
 * [UseType](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#usetype) - [**Enum UseType**](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#usetype):  A numeric value representing the entry's type of use.
-* [Owner](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#owner) -[**Object UserIDInfo**](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo): 
-* [OwnerInfo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ownerinfo) - [**Object ECGridOwnerInfo**](https://github.com/LorenData/ECGridOS_API/wiki/ECGridOwnerInfo): 
+* [Owner](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#owner) -[**Object UserIDInfo**](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo): A UserIDInfo Object to represent entry's owner. 
+* [OwnerInfo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ownerinfo) - [**Object ECGridOwnerInfo**](https://github.com/LorenData/ECGridOS_API/wiki/ECGridOwnerInfo): The OwnerInfo object is only returned if the current UserID has sufficient ownership rights to this entry; otherwise, a value of Nothing is returned for this object. Network-level users can see this information for any ECGridID in any Mailbox on the Network. Mailbox-level users only see this information within their own mailbox. 
 
 ***
 
