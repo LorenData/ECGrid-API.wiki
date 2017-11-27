@@ -21,9 +21,9 @@ public partial class CarbonCopyIDInfo {
 ***
 ## Public Properties
 
-* [CarbonCopyID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#carboncopyid) - *Integer*: The value assigned to a specific Carbon Copy entry.
-* [NetworkID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networkid) - *Integer*: The NetworkID of the Network owning the Carbon Copy.
-* [MailboxID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#mailboxid) - *Integer*: The MailboxID assigned to a Mailbox owning the Carbon Copy.
+* [CarbonCopyID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#carboncopyid) - _Integer_: The value assigned to a specific Carbon Copy entry.
+* [NetworkID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networkid) - **Integer**: The NetworkID of the Network owning the Carbon Copy.
+* [MailboxID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#mailboxid) - **Integer**: The MailboxID assigned to a Mailbox owning the Carbon Copy.
 * [Created](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#created) - _DateTime_: The date/time (UTC) the record was created.
 * [Modified](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#modified) - _DateTime_: The date/time (UTC) the record was last modified.
 * [Status](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#status) - _[Enum Status]_-(https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#status)_: A numeric value representing the entry's status.
