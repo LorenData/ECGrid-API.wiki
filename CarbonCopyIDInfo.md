@@ -22,6 +22,7 @@ public partial class CarbonCopyIDInfo {
 ## Public Properties
 
 * [CarbonCopyID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#carboncopyid) - Integer
+   The value assigned to a specific Carbon Copy entry.
 * [NetworkID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networkid) - Integer
 * [MailboxID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#mailboxid) - Integer
 * [Created](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#created) - DateTime
