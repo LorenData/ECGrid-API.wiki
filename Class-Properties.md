@@ -1140,13 +1140,6 @@
      The NetworkID the entity is to. 
  
 ***
-#### NetworkLogStatus
-
-   _[NetworkLogStatus](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#networklogstatus)_
-
-     An ENUM to represent the status an Network entity. 
- 
-***
 #### NetworkName
 
    _String(0,40)_
@@ -1483,13 +1476,6 @@
      The current session's GUID in string format. 
  
 ***
-#### SessionStatus
-
-   _[SessionStatus](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#sessionstatus)_
-
-     An ENUM to represent the status a Session entity. 
- 
-***
 #### SharedSecret
 
    _String_
@@ -1534,7 +1520,15 @@
 ***
 #### Status
 
+   [NetworkLogStatus](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#networklogstatus)
+   
+   [SessionStatus](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#sessionstatus)
+
    [Status](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#status)
+
+   [StatusECGridID](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#statusecgridid)
+
+   [StatusInterconnect](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#statusinterconnect)
 
      An ENUM to represent the status an entity. 
  
@@ -1559,20 +1553,6 @@
    _System.DateTime_
 
      The date/time for this Status.
- 
-***
-#### StatusECGridID
-
-   [StatusECGridID](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#statusecgridid)
-
-     An ENUM to represent the status an ECGridID entity.
- 
-***
-#### StatusInterconnect
-
-   [StatusInterconnect](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#statusinterconnect)
-
-     An ENUM to represent the status an Interconnect entity.
  
 ***
 #### StatusMessage
