@@ -27,11 +27,11 @@ public partial class CarbonCopyIDInfo {
 * [Created](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#created) - DateTime
 * [Modified](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#modified) - DateTime
 * [Status](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#status) - Status Enum
-* [OriginalFrom](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#originalfrom)
-* [OriginalTo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#originalto)
-* [CCFrom](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ccfrom)
-* [CCTo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ccto)
-* [TransactionSet](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#transactionset)
+* [OriginalFrom](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#originalfrom) - [ECGridIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/ECGridIDInfo) Object
+* [OriginalTo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#originalto) - [ECGridIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/ECGridIDInfo) Object
+* [CCFrom](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ccfrom) - [ECGridIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/ECGridIDInfo) Object
+* [CCTo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ccto) - [ECGridIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/ECGridIDInfo) Object
+* [TransactionSet](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#transactionset) - String
 
 ***
 
