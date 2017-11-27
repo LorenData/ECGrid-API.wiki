@@ -34,7 +34,7 @@ public partial class ECGridIDInfo {
 * [Description](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#description) - **String**
 * [DataEMail](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#dataemail) - **String**
 * [MailboxDefault](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#mailboxdefault) - **Boolean**
-* [Status](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#status) - [**Enum StatusECGridID**](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#statusecgridid)
+* [Status](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#status) - [**Enum StatusECGridID**](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#statusecgridid)
 * [UseType](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#usetype) - [**Enum UseType**](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#usetype)
 * [Owner](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#owner) -[**Object UserIDInfo**](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#usetype)
 * [OwnerInfo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ownerinfo) - [**Object ECGridOwnerInfo**](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#usetype)
