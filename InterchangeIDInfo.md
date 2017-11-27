@@ -30,26 +30,26 @@ public partial class InterchangeIDInfo {
 ***
 ## Public Properties
 
-* [InterchangeID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#interchangeid)
-* [InterchangeProcessDate](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#interchangeprocessdate)
-* [NetworkIDFrom](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networkidfrom)
-* [NetworkNameFrom](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networknamefrom)
-* [MailboxIDFrom](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#mailboxidfrom)
-* [NetworkIDTo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networkidto)
-* [NetworkNameTo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networknameto)
-* [MailboxIDTo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#mailboxidto)
-* [Standard](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#standard)
-* [Bytes](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#bytes)
-* [InterchangeControlID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#interchangecontrolid)
-* [InterchangeDateTime](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#interchangedatetime)
-* [StatusDate](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#statusdate)
-* [StatusCode](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#statuscode)
-* [StatusMessage](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#statusmessage)
-* [DocumentType](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#documenttype)
-* [Header](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#header)
-* [TPFrom](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#tpfrom)
-* [TPTo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#tpto)
-* [Parcels](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#parcels)
+* [InterchangeID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#interchangeid) - **Long**: A value representing a specific Interchange within ECGrid.
+* [InterchangeProcessDate](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#interchangeprocessdate) - **DateTime**: The Date/Time an Interchange was processed into ECGrid. 
+* [NetworkIDFrom](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networkidfrom) - **Integer**: The NetworkID where the Parcel originated.
+* [NetworkNameFrom](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networknamefrom) - **String**:  The name of the Network where the Parcel originated.
+* [MailboxIDFrom](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#mailboxidfrom) - **Integer**: The MailboxID where the Parcel originated.
+* [NetworkIDTo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networkidto) - **Integer**: The Parcel destination NetworkID.
+* [NetworkNameTo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networknameto) - **String**: The name of the Network for the Parcel destination.
+* [MailboxIDTo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#mailboxidto) - **Integer**: The Parcel destination MailboxID.
+* [Standard](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#standard) - **Long**:
+* [Bytes](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#bytes) - **Long**:
+* [InterchangeControlID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#interchangecontrolid) - **Long**:
+* [InterchangeDateTime](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#interchangedatetime) - **Long**:
+* [StatusDate](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#statusdate) - **Long**:
+* [StatusCode](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#statuscode) - **Long**:
+* [StatusMessage](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#statusmessage) - **Long**:
+* [DocumentType](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#documenttype) - **Long**:
+* [Header](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#header) - **Long**:
+* [TPFrom](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#tpfrom) - **Long**:
+* [TPTo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#tpto) - **Long**:
+* [Parcels](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#parcels) - **Long**:
 
 ***
 
