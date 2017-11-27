@@ -26,7 +26,7 @@ public partial class CarbonCopyIDInfo {
 * [MailboxID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#mailboxid) - Integer
 * [Created](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#created) - DateTime
 * [Modified](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#modified) - DateTime
-* [Status](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#status) - Enum [Status](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#status) Enum
+* [Status](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#status) - Enum [Status](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#status)
 * [OriginalFrom](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#originalfrom) - Object [ECGridIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/ECGridIDInfo) 
 * [OriginalTo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#originalto) - Object [ECGridIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/ECGridIDInfo) 
 * [CCFrom](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ccfrom) - Object [ECGridIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/ECGridIDInfo)
