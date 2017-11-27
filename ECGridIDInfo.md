@@ -33,7 +33,7 @@ public partial class ECGridIDInfo {
 * [ID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#id) - **String**: The X12 or EDIFACT ID for the ISA and UNB segments. 
 * [Description](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#description) - **String**: The name associated with a Qualifier/ID pair. 
 * [DataEMail](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#dataemail) - **String**: When the data is to be forwarded to an SMTP or X.400 system, the e-mail address is entered here. X.400 addresses are noted by using "X400:" to prefix the address as in "X400:c=us;a=ecgrid;p=testdata;"
-* [MailboxDefault](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#mailboxdefault) - **Boolean**: 
+* [MailboxDefault](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#mailboxdefault) - **Boolean**: Indicator if this is the default mailbox.
 * [Status](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#status) - [**Enum StatusECGridID**](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#statusecgridid): A numeric value representing the entry's status.
 * [UseType](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#usetype) - [**Enum UseType**](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#usetype): 
 * [Owner](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#owner) -[**Object UserIDInfo**](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo): 
