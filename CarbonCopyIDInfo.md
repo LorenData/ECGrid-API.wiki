@@ -21,12 +21,12 @@ public partial class CarbonCopyIDInfo {
 ***
 ## Public Properties
 
-* [CarbonCopyID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#carboncopyid)
-* [NetworkID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networkid)
-* [MailboxID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#mailboxid)
-* [Created](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#created)
-* [Modified](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#modified)
-* [Status](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#status)
+* [CarbonCopyID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#carboncopyid) - Integer
+* [NetworkID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networkid) - Integer
+* [MailboxID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#mailboxid) - Integer
+* [Created](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#created) - DateTime
+* [Modified](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#modified) - DateTime
+* [Status](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#status) - Status Enum
 * [OriginalFrom](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#originalfrom)
 * [OriginalTo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#originalto)
 * [CCFrom](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ccfrom)
