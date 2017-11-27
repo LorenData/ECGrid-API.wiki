@@ -28,10 +28,10 @@ public partial class CarbonCopyIDInfo {
 * [Modified](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#modified) - **DateTime**: The date/time (UTC) the record was last modified.
 * [Status](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#status) - [**Enum Status**](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#status): A numeric value representing the entry's status.
 * [OriginalFrom](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#originalfrom) - [**Object ECGridIDInfo**](https://github.com/LorenData/ECGridOS_API/wiki/ECGridIDInfo): An ECGridIDInfo Object matching the Original interchange Sender.
-* [OriginalTo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#originalto) - Object [ECGridIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/ECGridIDInfo): An ECGridIDInfo Object matching the Original interchange Receiver. 
-* [CCFrom](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ccfrom) - Object [ECGridIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/ECGridIDInfo): An ECGridIDInfo Object matching the Carbon Copy interchange Sender.
-* [CCTo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ccto) - Object [ECGridIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/ECGridIDInfo): An ECGridIDInfo Object matching the Carbon Copy interchange Receiver.
-* [TransactionSet](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#transactionset) - String: String to match the Transaction Set type, standard dependant. 
+* [OriginalTo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#originalto) - [**Object ECGridIDInfo**](https://github.com/LorenData/ECGridOS_API/wiki/ECGridIDInfo): An ECGridIDInfo Object matching the Original interchange Receiver. 
+* [CCFrom](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ccfrom) - [**Object ECGridIDInfo**](https://github.com/LorenData/ECGridOS_API/wiki/ECGridIDInfo): An ECGridIDInfo Object matching the Carbon Copy interchange Sender.
+* [CCTo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ccto) - [**Object ECGridIDInfo**](https://github.com/LorenData/ECGridOS_API/wiki/ECGridIDInfo): An ECGridIDInfo Object matching the Carbon Copy interchange Receiver.
+* [TransactionSet](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#transactionset) - **String**: String to match the Transaction Set type, standard dependant. 
 
 ***
 
