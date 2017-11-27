@@ -21,7 +21,7 @@ public partial class InterconnectNote {
 
 * [InterconnectID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#interconnectid) - **Integer**: The value assigned to a specific Interconnect request.
 * [InterconnectNoteID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#interconnectnoteid) - **Integer**: The serial number assigned to the specific Interconnect Note.
-* [NoteDate](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#notedate) - ***DateTime*: The date/time the Note was posted to the system (UTC).
+* [NoteDate](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#notedate) - ***DateTime**: The date/time the Note was posted to the system (UTC).
 * [Status](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#status) - [**Enum StatusInterconnect**](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#statusinterconnect): A numeric value representing the Interconnect's status.
 * [PostedBy](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#postedby) - **String**: The name of the person or system that posted the note.
 * [UserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#userid) - **Integer**: The UserID for the user account that posted the note. If posted by the system, the UserID will equal zero (0).
