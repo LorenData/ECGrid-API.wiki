@@ -38,7 +38,7 @@ public partial class InterchangeIDInfo {
 * [NetworkIDTo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networkidto) - **Integer**: The Parcel destination NetworkID.
 * [NetworkNameTo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networknameto) - **String**: The name of the Network for the Parcel destination.
 * [MailboxIDTo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#mailboxidto) - **Integer**: The Parcel destination MailboxID.
-* [Standard](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#standard) - **Long**:
+* [Standard](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#standard) - [**Enum EDIStandard**](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#edistandard): The standard used for the outside envelope: X12 (ISA) or EDIFACT (UNB).
 * [Bytes](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#bytes) - **Long**:
 * [InterchangeControlID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#interchangecontrolid) - **Long**:
 * [InterchangeDateTime](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#interchangedatetime) - **Long**:
