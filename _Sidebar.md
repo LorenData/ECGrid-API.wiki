@@ -9,7 +9,7 @@
 
 * [Networks & Mailboxes](https://github.com/LorenData/ECGridOS_API/wiki/Networks-&-Mailboxes)
 
-*   * [Value Added Networks](https://github.com/LorenData/ECGridOS_API/wiki/Value-Added-Networks)
+   * [Value Added Networks](https://github.com/LorenData/ECGridOS_API/wiki/Value-Added-Networks)
 
 * [Users & Authorization Levels](https://github.com/LorenData/ECGridOS_API/wiki/Users-&-Authorization-Levels)
 
