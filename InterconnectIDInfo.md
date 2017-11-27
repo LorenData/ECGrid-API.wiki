@@ -43,16 +43,15 @@ public partial class InterconnectIDInfo {
 * [ContactUser](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#contactuser) - [**Object UserIDInfo**](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo):  The UserIDInfo of the contact user for this interconnect.
 * [ContactName](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#contactname) - **String**: The name of a contact person for the request.
 * [ContactEMail](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#contactemail) - **String**: The Email address of a contact person for the request.
-* [Status](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#status) - [**Enum UserIDInfo**](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo):  The UserIDInfo of the contact user for this interconnect.
-* [SuspendPendingInterchanges](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#suspendpendinginterchanges)
-* [TP1](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#tp)
-* [AS2ID1](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#as2id)
-* [Reference1](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#reference)
-* [TP2](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#tp)
-* [AS2ID2](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#as2id)
-* [Reference2](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#reference)
-* [NetOps](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#netops)
-
+* [Status](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#status) - [**Enum StatusInterconnect**](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#statusinterconnect): A numeric value representing the Interconnect's status.
+* [SuspendPendingInterchanges](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#suspendpendinginterchanges) - **Boolean**: Indicator to suspend pending interchanges or not.
+* [TP1](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#tp) - [**Object ECGridIDInfo**](https://github.com/LorenData/ECGridOS_API/wiki/ECGridIDInfo): An ECGridIDInfo Object for the requesting Trading Partner.
+* [AS2ID1](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#as2id) - **String**: The AS2 ID for the requesting Trading Partner.
+* [Reference1](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#reference) - **String**: A user-defined reference number to attach to a Interconnect request for TP1.
+* [TP2](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#tp)  - [**Object ECGridIDInfo**](https://github.com/LorenData/ECGridOS_API/wiki/ECGridIDInfo): An ECGridIDInfo Object for the Interconnect Trading Partner.
+* [AS2ID2](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#as2id) - **String**: The AS2 ID for the Interconnect Trading Partner.
+* [Reference2](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#reference) - **String**: A user-defined reference number to attach to a Interconnect request for TP2.
+* [NetOps](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#netops)  - [**Object UserIDInfo**](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo): An UserIDInfo Object for the ECGrid Network Operations technician assigned to the request.
 ***
 
 [Back To Object Classes](https://github.com/LorenData/ECGridOS_API/wiki/Object-Classes)
