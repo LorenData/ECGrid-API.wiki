@@ -65,30 +65,30 @@ public partial class NetworkNetOpsInfo {
 * [InternalDirectory](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#internaldirectory) - **String**: The internal directory for this entry. 
 * [ExternalDirectoryRoot](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#externaldirectoryroot) - **String**: The external root directory for this entry. 
 * [ExternalDirectoryOut](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#externaldirectoryout) - **String**:  The external outbound directory for this entry. 
-* [ArchiveDays](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#archivedays)
-* [SupportURL](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#supporturl)
-* [BlockSize](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#blocksize)
-* [EnvPerMB](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#envpermb)
-* [OutBoxTimeOut](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#outboxtimeout)
-* [MasterAccount](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#masteraccount)
-* [ProcessID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#processid)
-* [UserName](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#username)
-* [UserDomain](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#userdomain)
-* [Server](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#server)
-* [AliasNetworkID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#aliasnetworkid)
-* [AliasMailboxID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#aliasmailboxid)
-* [InBoxPattern](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#inboxpattern)
-* [OutBoxPattern](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#outboxpattern)
-* [X1256](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#x1256)
-* [ArchiveDaysInternal](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#archivedaysinternal)
-* [ArchiveDaysExternal](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#archivedaysexternal)
-* [MaxBatch](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#maxbatch)
-* [dbOpenMaxCycles](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#dbopenmaxcycles)
-* [dbOpenMaxSeconds](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#dbopenmaxseconds)
-* [Gateway](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#gateway)
-* [VPN](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#vpn)
-* [FTPServer](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ftpserver)
-* [FTPClient](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ftpclient)
+* [ArchiveDays](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#archivedays) - **Short**: 
+* [SupportURL](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#supporturl) - **String**: 
+* [BlockSize](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#blocksize) - **Short**: 
+* [EnvPerMB](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#envpermb) - **Short**: 
+* [OutBoxTimeOut](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#outboxtimeout) - **Short**: 
+* [MasterAccount](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#masteraccount) - **String**: 
+* [ProcessID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#processid) - **Integer**: 
+* [UserName](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#username) - **String**: 
+* [UserDomain](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#userdomain) - **String**: 
+* [Server](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#server) - **String**: 
+* [AliasNetworkID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#aliasnetworkid) - **Integer**: 
+* [AliasMailboxID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#aliasmailboxid) - **Integer**: 
+* [InBoxPattern](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#inboxpattern) - **String**: 
+* [OutBoxPattern](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#outboxpattern) - **String**: 
+* [X1256](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#x1256) - **Boolean**: 
+* [ArchiveDaysInternal](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#archivedaysinternal) - **Short**: 
+* [ArchiveDaysExternal](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#archivedaysexternal) - **Short**: 
+* [MaxBatch](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#maxbatch) - **Short**: 
+* [dbOpenMaxCycles](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#dbopenmaxcycles) - **Short**: 
+* [dbOpenMaxSeconds](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#dbopenmaxseconds) - **Short**: 
+* [Gateway](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#gateway) - [**Object NetworkGateway**](): 
+* [VPN](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#vpn) - [**Object NetworkVPN**](): 
+* [FTPServer](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ftpserver) - [**Object NetworkFTPInfo**](): 
+* [FTPClient](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ftpclient) - [**Object NetworkFTPInfo**](): 
 
 ***
 
