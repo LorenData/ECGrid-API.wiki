@@ -50,17 +50,17 @@ public partial class NetworkNetOpsInfo {
 ***
 ## Public Properties
 
-* [BillingUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#billinguserid)
-* [BillingContact](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#billingcontact)
-* [BillingEMail](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#billingemail)
-* [BillingType](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#billingtype)
-* [InvoiceContact](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#invoicecontact)
-* [InvoiceEMail](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#invoiceemail)
-* [SoftwareVersion](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#softwareversion)
-* [Created](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#created)
-* [Commissioned](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#commissioned)
-* [Decommissioned](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#decommissioned)
-* [Modified](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#modified)
+* [BillingUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#billinguserid) - **Integer**: The id assigned to a specific Billing User.
+* [BillingContact](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#billingcontact) - **String**: The name of a contact person for billing. 
+* [BillingEMail](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#billingemail) - **String**: The email address of a contact person for billing. 
+* [BillingType](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#billingtype) - **Short**:  The value assigned to a specific Billing Type for the entity. 
+* [InvoiceContact](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#invoicecontact) - **String**: The name of a contact person for an Invoice. 
+* [InvoiceEMail](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#invoiceemail) - **String**: The email address of a contact person for an Invoice. 
+* [SoftwareVersion](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#softwareversion) - **String**: 
+* [Created](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#created) - **DateTime**: 
+* [Commissioned](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#commissioned) - **DateTime**: 
+* [Decommissioned](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#decommissioned) - **DateTime**: 
+* [Modified](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#modified) - **DateTime**: 
 * [RunDir](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#rundir)
 * [InternalDirectory](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#internaldirectory)
 * [ExternalDirectoryRoot](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#externaldirectoryroot)
