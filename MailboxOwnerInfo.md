@@ -12,8 +12,8 @@ public partial class MailboxOwnerInfo {
 ***
 ## Public Properties
 
-* [PricelistID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#pricelistid)
-* [ContractID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#contractid)
+* [PricelistID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#pricelistid) - **Integer**: The value assigned to a specific Pricelist identifier. 
+* [ContractID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#contractid) - **Integer**:  The value assigned to a specific Contract identifier. 
 
 ***
 
