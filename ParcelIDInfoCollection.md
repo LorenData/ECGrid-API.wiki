@@ -16,11 +16,11 @@
 ***
 ## Public Properties
 
-* [PageSize](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#pagesize)
-* [PageNumber](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#pagenumber)
-* [Count](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#count)
-* [TotalRecords](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#totalrecords)
-* [TotalPages](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#totalpages)
+* [PageSize](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#pagesize) - **Short**: The size of the page.
+* [PageNumber](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#pagenumber) - **Short**: The page number. 
+* [Count](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#count) - **Short**: The number of records or entities. 
+* [TotalRecords](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#totalrecords) - **Integer**: The the total number of records or entities. 
+* [TotalPages](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#totalpages) - **Short**: The the total number of pages. 
 * [ParcelIDInfoList](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#parcelidinfolist)
 
 ***
