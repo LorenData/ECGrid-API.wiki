@@ -1537,7 +1537,7 @@
 
    _String_
 
-     [Interchange Status Code](https://github.com/LorenData/ECGridOS_API/wiki/Interchange-Status-Codes) for this entity. 
+   [Interchange Status Code](https://github.com/LorenData/ECGridOS_API/wiki/Interchange-Status-Codes) for this entity. 
    [Parcel Status Code](https://github.com/LorenData/ECGridOS_API/wiki/Parcel-(Mailbag)-Status-Codes) for this entity. 
 
 ***
