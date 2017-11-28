@@ -45,13 +45,13 @@ public partial class MailboxIDInfo {
 * [ReportsUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#reportsuserid) - [**Object UserIDInfo**](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo): A UserIDInfo Object for the user to receive report ECGrid messages.
 * [CustomerServiceUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#customerserviceuserid) - [**Object UserIDInfo**](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo): A UserIDInfo Object for the user to receive customer service ECGrid messages.
 * [AccountingUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#accountinguserid) - [**Object UserIDInfo**](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo): A UserIDInfo Object for the user to receive accounting ECGrid messages.
-* [Managed](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#managed) - **Boolean**: 
-* [UseType](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#usetype)
-* [Config](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#config)
-* [ECGridAccount](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ecgridaccount)
-* [DefaultAS2ID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#defaultas2id)
-* [OwnerInfo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ownerinfo)
-* [NetOpsInfo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#netopsinfo)
+* [Managed](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#managed) - **Boolean**: Whether or not ECGrid manages the Mailbox (default=true). 
+* [UseType](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#usetype) - [**Enum UseType**](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#usetype): A numeric value representing the Mailbox's current use type.
+* [Config](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#config) - [**Object MailboxConfig**](https://github.com/LorenData/ECGridOS_API/wiki/MailboxConfig): An object representing the configuration options for this mailbox.
+* [ECGridAccount](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ecgridaccount) - **Boolean**: Flag to identify if this is an ECGrid Account.
+* [DefaultAS2ID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#defaultas2id) - **String**: the Default As2 Identifier for this mailbox. 
+* [OwnerInfo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ownerinfo) - [**Object MailboxOwnerInfo**](https://github.com/LorenData/ECGridOS_API/wiki/MailboxOwnerInfo): The OwnerInfo object is only returned if the current UserID has sufficient ownership rights to this entry; otherwise, a value of Nothing is returned for this object. Network-level users can see this information for any ECGridID in any Mailbox on the Network. Mailbox-level users only see this information within their own mailbox. 
+* [NetOpsInfo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#netopsinfo) - [**Object MailboxNetOpsInfo**](https://github.com/LorenData/ECGridOS_API/wiki/MailboxNetOpsInfo):  A NetOpsInfo object of this mailbox. 
 
 ***
 
