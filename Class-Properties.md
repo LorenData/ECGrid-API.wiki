@@ -1051,7 +1051,7 @@
 
    _String_
 
-     An MasterAccount for this entity. 
+     A Master Account for this entity. 
  
 ***
 #### MaxBatch
@@ -1341,7 +1341,7 @@
 
    _Integer_
 
-     he value assigned to a specific Process entity. 
+     The value assigned to a specific Process entity. 
  
 ***
 #### Qualifier
