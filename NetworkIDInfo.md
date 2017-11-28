@@ -38,18 +38,18 @@ public partial class NetworkIDInfo {
 ***
 ## Public Properties
 
-* [NetworkID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networkid) - **Integer**: 
-* [Name](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#name) - **String**: 
-* [Location](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#location) - **String**: 
-* [AdminContact](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#admincontact) - **String**: 
-* [AdminPhone](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#adminphone) - **String**: 
-* [AdminEMail](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#adminemail) - **String**: 
-* [LastContact](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#lastcontact) - **DateTime**: 
-* [Type](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#type) - [**Enum NetworkType**](): 
-* [Status](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#status) - [**Enum Status**](): 
-* [RunStatus](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#runstatus) - [**Enum NetworkRunStatus**](): 
-* [NetworkStatus](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networkstatus) - [**Enum NetworkStatus**](): 
-* [ECGridAccount](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ecgridaccount) - **Boolean**: 
+* [NetworkID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networkid) - **Integer**: The NetworkID assigned to a Network on ECGrid.
+* [Name](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#name) - **String**: The descriptive name of the Network.
+* [Location](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#location) - **String**: The address of the Network.
+* [AdminContact](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#admincontact) - **String**: The name of the Network's administrative contact.
+* [AdminPhone](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#adminphone) - **String**: The phone number for the Network's administrative contact.
+* [AdminEMail](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#adminemail) - **String**: The email address of the Network's administrative contact.
+* [LastContact](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#lastcontact) - **DateTime**: The last date/time there was activity on this Network or the channel process checked in.
+* [Type](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#type) - [**Enum NetworkType**](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#networktype): A public descriptor of the Network type, (e.g. Network, Router). A more detailed value is available to owners in the OwnerInfo subclass.
+* [Status](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#status) - [**Enum Status**](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#status): A numeric value representing the entry's status.
+* [RunStatus](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#runstatus) - [**Enum NetworkRunStatus**](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#networkrunstatus): A numeric value representing the entry's current running status.
+* [NetworkStatus](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networkstatus) - [**Enum NetworkStatus**](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#networkstatus): Indicates operational status and outage condition.
+* [ECGridAccount](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ecgridaccount) - **Boolean**: Flag to identify if this is an ECGrid Account.
 * [OwnerUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#owneruserid) - **Integer**: 
 * [RoutingUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#routinguserid) - **Integer**: 
 * [ErrorsUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#errorsuserid) - **Integer**: 
