@@ -17,13 +17,13 @@ public partial class NetworkLog {
 ***
 ## Public Properties
 
-* [LogID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#logid)
-* [LogDate](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#logdate)
-* [UserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#userid)
-* [Type](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#type)
-* [Status](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#status)
-* [AuthLevel](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#authlevel)
-* [Description](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#description)
+* [LogID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#logid) - **Integer**: The log identifier. 
+* [LogDate](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#logdate) - **DateTime**: The timestamp for the log entry. 
+* [UserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#userid) - **Integer**: The UserID of the person responsible for the entry. A value of zero indicates an internally generated entry.
+* [Type](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#type) - [**Enum NetworkLogType**](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#networklogtype): Indicates whether the entry is system or user generated.
+* [Status](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#status) - [**Enum NetworkLogStatus**](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#networklogstatus): The action that generated this log entry.
+* [AuthLevel](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#authlevel) - [**Enum AuthLevel**](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#authlevel): Minimum authorization level to view this entry.
+* [Description](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#description) - **String**: A freeform value describing the log entry. 
 
 ***
 
