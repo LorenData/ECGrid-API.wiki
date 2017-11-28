@@ -29,7 +29,7 @@ public partial class NetworkOwnerInfo {
 * [InterconnectEMail](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#interconnectemail) - **String**: The email address of the entity receiving Interconnect requests and related issues.  
 * [ErrorContact](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#errorcontact) - **String**: The name of the entity receiving error messages. 
 * [ErrorEMail](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#erroremail) - **String**: The email address of the entity receiving error messages. 
-* [Config](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#config) - [**Object **](https://github.com/LorenData/ECGridOS_API/wiki/MailboxConfig):  The Mailbox configuration object. 
+* [Config](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#config) - [**Object MailboxConfig**](https://github.com/LorenData/ECGridOS_API/wiki/MailboxConfig):  The Mailbox configuration object. 
 * [PricelistID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#pricelistid) - **Integer**:  The value assigned to a specific Pricelist entity. 
 * [ContractID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#contractid) - **Integer**:  The value assigned to a specific Contract entity. 
 
