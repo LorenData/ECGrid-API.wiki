@@ -31,21 +31,21 @@ public partial class MailboxIDInfo {
 ***
 ## Public Properties
 
-* [MailboxID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#mailboxid)
-* [NetworkID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networkid)
-* [Name](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#name)
-* [Created](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#created)
-* [Modified](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#modified)
-* [Status](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#status)
-* [Description](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#description)
-* [OwnerUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#owneruserid)
-* [ErrorsUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#errorsuserid)
-* [InterconnectsUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#interconnectsuserid)
-* [NoticesUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#noticesuserid)
-* [ReportsUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#reportsuserid)
-* [CustomerServiceUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#customerserviceuserid)
-* [AccountingUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#accountinguserid)
-* [Managed](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#managed)
+* [MailboxID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#mailboxid) - **Integer**: 
+* [NetworkID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networkid) - **Integer**: 
+* [Name](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#name) - **String**: 
+* [Created](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#created) - **DateTime**: 
+* [Modified](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#modified) - **DateTime**: 
+* [Status](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#status) - [**Enum Status**](): 
+* [Description](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#description) - **String**: 
+* [OwnerUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#owneruserid) - [**Object UserIDInfo**](): 
+* [ErrorsUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#errorsuserid) - [**Object UserIDInfo**](): 
+* [InterconnectsUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#interconnectsuserid) - [**Object UserIDInfo**](): 
+* [NoticesUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#noticesuserid) - [**Object UserIDInfo**](): 
+* [ReportsUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#reportsuserid) - [**Object UserIDInfo**](): 
+* [CustomerServiceUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#customerserviceuserid) - [**Object UserIDInfo**](): 
+* [AccountingUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#accountinguserid) - [**Object UserIDInfo**](): 
+* [Managed](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#managed) - **Boolean**: 
 * [UseType](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#usetype)
 * [Config](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#config)
 * [ECGridAccount](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ecgridaccount)
