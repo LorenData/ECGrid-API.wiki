@@ -12,8 +12,8 @@ public partial class MailboxNetOpsInfo {
 ***
 ## Public Properties
 
-* [AliasNetworkID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#aliasnetworkid)
-* [AliasMailboxID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#aliasmailboxid)
+* [AliasNetworkID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#aliasnetworkid) - **Integer**: The alias NetworkID assigned on ECGrid. 
+* [AliasMailboxID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#aliasmailboxid) - **Integer**: The alias MailboxID assigned on ECGrid. 
 
 ***
 
