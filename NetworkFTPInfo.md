@@ -18,14 +18,14 @@ public partial class NetworkFTPInfo {
 ***
 ## Public Properties
 
-* [IP](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ip)
-* [UserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#userid)
-* [Password](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#password)
-* [Account](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#account)
-* [VirtualDirectoryIn](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#virtualdirectoryin)
-* [VirtualDirectoryOut](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#virtualdirectoryout)
-* [LogicalDirectory](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#logicaldirectory)
-* [MaxThreads](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#maxthreads)
+* [IP](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ip) - **Array String**: The Internet Protocol (IP) address for this entry.  
+* [UserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#userid) - **String**: The user ID used for this network FTP connection.
+* [Password](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#password) - **String**: The user ID used for this network FTP connection.
+* [Account](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#account) - **String**: The account name used for this network FTP connection.
+* [VirtualDirectoryIn](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#virtualdirectoryin) - **String**: The virtual inbound directory for this entry. 
+* [VirtualDirectoryOut](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#virtualdirectoryout) - **String**: The virtual outbound directory for this entry.  
+* [LogicalDirectory](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#logicaldirectory) - **String**: The logical directory for this entry.
+* [MaxThreads](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#maxthreads) - **Short**: The Maximum Threads to run for this entry. 
 
 ***
 
