@@ -53,11 +53,11 @@ public partial class ParcelIDInfo {
 * [StatusMessage](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#statusmessage) - **String**: The description of the Status Code.
 * [LocalStatus](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#localstatus) - **Short**: This is a status set by the developer to indicate local disposition of the Parcel. The default is 0. Values 0-31 are reserved for ECGridOS designated common values.
 * [LocalStatusDate](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#localstatusdate) - **DateTime**: The date/time for the last Parcel Status on ECGrid (UTC).
-* [Valid](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#valid) - [**Enum ParcelValid**](): 
-* [Acknowledgment](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#acknowledgment) - **String**: 
-* [Direction](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#direction) - [**Enum Direction**](): 
-* [Interchanges](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#interchanges) - [**Array Object InterchangeIDInfo**](): 
-* [Log](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#log) - [**Array Object ManifestInfo**](): 
+* [Valid](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#valid) - [**Enum ParcelValid**](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#parcelvalid): Indicating whether this Parcel was able to be processed completely.
+* [Acknowledgment](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#acknowledgment) - **String**: Acknowledgment for this entity.
+* [Direction](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#direction) - [**Enum Direction**](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#direction): Indicating whether this Parcel was posted to an InBox or OutBox.
+* [Interchanges](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#interchanges) - [**Array Object InterchangeIDInfo**](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeIDInfo): The list of Interchanges within the Parcel.
+* [Log](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#log) - [**Array Object ManifestInfo**](https://github.com/LorenData/ECGridOS_API/wiki/ManifestInfo): A ManifestInfo object collection of a parcel.
 
 ***
 
