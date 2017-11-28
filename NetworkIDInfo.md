@@ -38,34 +38,34 @@ public partial class NetworkIDInfo {
 ***
 ## Public Properties
 
-* [NetworkID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networkid)
-* [Name](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#name)
-* [Location](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#location)
-* [AdminContact](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#admincontact)
-* [AdminPhone](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#adminphone)
-* [AdminEMail](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#adminemail)
-* [LastContact](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#lastcontact)
-* [Type](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#type)
-* [Status](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#status)
-* [RunStatus](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#runstatus)
-* [NetworkStatus](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networkstatus)
-* [ECGridAccount](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ecgridaccount)
-* [OwnerUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#owneruserid)
-* [RoutingUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#routinguserid)
-* [ErrorsUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#errorsuserid)
-* [InterconnectsUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#interconnectsuserid)
-* [NoticesUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#noticesuserid)
-* [ReportsUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#reportsuserid)
-* [AccountingUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#accountinguserid)
-* [CustomerServiceUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#customerserviceuserid)
-* [HomeWebsite](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#homewebsite)
-* [SupportWebsite](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#supportwebsite)
-* [LoginWebsite](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#loginwebsite)
-* [Created](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#created)
-* [Modified](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#modified)
-* [LastLog](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#lastlog)
-* [OwnerInfo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ownerinfo)
-* [NetOpsInfo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#netopsinfo)
+* [NetworkID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networkid) - **Integer**: 
+* [Name](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#name) - **String**: 
+* [Location](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#location) - **String**: 
+* [AdminContact](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#admincontact) - **String**: 
+* [AdminPhone](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#adminphone) - **String**: 
+* [AdminEMail](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#adminemail) - **String**: 
+* [LastContact](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#lastcontact) - **DateTime**: 
+* [Type](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#type) - [**Enum NetworkType**](): 
+* [Status](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#status) - [**Enum Status**](): 
+* [RunStatus](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#runstatus) - [**Enum NetworkRunStatus**](): 
+* [NetworkStatus](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networkstatus) - [**Enum NetworkStatus**](): 
+* [ECGridAccount](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ecgridaccount) - **Boolean**: 
+* [OwnerUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#owneruserid) - **Integer**: 
+* [RoutingUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#routinguserid) - **Integer**: 
+* [ErrorsUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#errorsuserid) - **Integer**: 
+* [InterconnectsUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#interconnectsuserid) - **Integer**: 
+* [NoticesUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#noticesuserid) - **Integer**: 
+* [ReportsUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#reportsuserid) - **Integer**: 
+* [AccountingUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#accountinguserid) - **Integer**: 
+* [CustomerServiceUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#customerserviceuserid) - **Integer**: 
+* [HomeWebsite](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#homewebsite) - **String**: 
+* [SupportWebsite](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#supportwebsite) - **String**: 
+* [LoginWebsite](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#loginwebsite) - **String**: 
+* [Created](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#created) - **DateTime**: 
+* [Modified](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#modified) - **DateTime**: 
+* [LastLog](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#lastlog) - [**Object NetworkLog**](): 
+* [OwnerInfo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ownerinfo) - [**Object NetworkOwnerInfo**](): 
+* [NetOpsInfo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#netopsinfo) - [**Object NetworkNetOpsInfo**](): 
 
 ***
 
