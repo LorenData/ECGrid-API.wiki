@@ -12,7 +12,7 @@
 ***
 ## Public Properties
 
-* [FileName](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#filename) - **String**:The name of the file.
+* [FileName](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#filename) - **String**: The name of the file.
 * [Content](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#content) - **Array Byte**: The base 64 byte array for the file contents. 
 
 ***
