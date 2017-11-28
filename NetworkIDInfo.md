@@ -50,19 +50,19 @@ public partial class NetworkIDInfo {
 * [RunStatus](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#runstatus) - [**Enum NetworkRunStatus**](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#networkrunstatus): A numeric value representing the entry's current running status.
 * [NetworkStatus](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networkstatus) - [**Enum NetworkStatus**](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#networkstatus): Indicates operational status and outage condition.
 * [ECGridAccount](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ecgridaccount) - **Boolean**: Flag to identify if this is an ECGrid Account.
-* [OwnerUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#owneruserid) - **Integer**: 
-* [RoutingUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#routinguserid) - **Integer**: 
-* [ErrorsUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#errorsuserid) - **Integer**: 
-* [InterconnectsUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#interconnectsuserid) - **Integer**: 
-* [NoticesUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#noticesuserid) - **Integer**: 
-* [ReportsUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#reportsuserid) - **Integer**: 
-* [AccountingUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#accountinguserid) - **Integer**: 
-* [CustomerServiceUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#customerserviceuserid) - **Integer**: 
-* [HomeWebsite](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#homewebsite) - **String**: 
-* [SupportWebsite](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#supportwebsite) - **String**: 
-* [LoginWebsite](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#loginwebsite) - **String**: 
-* [Created](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#created) - **DateTime**: 
-* [Modified](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#modified) - **DateTime**: 
+* [OwnerUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#owneruserid) - **Integer**: A UserIDInfo ID to represent the owner user of this network. 
+* [RoutingUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#routinguserid) - **Integer**: A UserIDInfo ID to represent the routing user of this network. 
+* [ErrorsUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#errorsuserid) - **Integer**: A UserIDInfo ID to represent the error user of this network. 
+* [InterconnectsUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#interconnectsuserid) - **Integer**: A UserIDInfo ID to represent the interconnect user of this network. 
+* [NoticesUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#noticesuserid) - **Integer**: A UserIDInfo ID to represent the notice user of this network. 
+* [ReportsUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#reportsuserid) - **Integer**: A UserIDInfo ID to represent the report user of this network. 
+* [AccountingUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#accountinguserid) - **Integer**: A UserIDInfo ID to represent the accounting user of this network. 
+* [CustomerServiceUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#customerserviceuserid) - **Integer**: A UserIDInfo ID to represent the customer service user of this network. 
+* [HomeWebsite](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#homewebsite) - **String**: Uniform Resource Locator: a specific web home page or file on the internet for this network. 
+* [SupportWebsite](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#supportwebsite) - **String**: Uniform Resource Locator: a specific web support page or file on the internet for this network. 
+* [LoginWebsite](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#loginwebsite) - **String**: Uniform Resource Locator: a specific web login page or file on the internet for this network. 
+* [Created](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#created) - **DateTime**:  The DateTime this network was created in UTC. 
+* [Modified](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#modified) - **DateTime**: The DateTime this network was last modified in UTC. 
 * [LastLog](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#lastlog) - [**Object NetworkLog**](): 
 * [OwnerInfo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ownerinfo) - [**Object NetworkOwnerInfo**](): 
 * [NetOpsInfo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#netopsinfo) - [**Object NetworkNetOpsInfo**](): 
