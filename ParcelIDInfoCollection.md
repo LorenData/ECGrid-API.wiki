@@ -21,7 +21,8 @@
 * [Count](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#count) - **Short**: The number of records or entities. 
 * [TotalRecords](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#totalrecords) - **Integer**: The the total number of records or entities. 
 * [TotalPages](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#totalpages) - **Short**: The the total number of pages. 
-* [ParcelIDInfoList](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#parcelidinfolist)
+* [ParcelIDInfoList](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#parcelidinfolist) - [**Array Object 
+ ParcelIDInfo**](https://github.com/LorenData/ECGridOS_API/wiki/ParcelIDInfo): A ParcelIDInfo object array.
 
 ***
 
