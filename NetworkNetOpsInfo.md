@@ -56,15 +56,15 @@ public partial class NetworkNetOpsInfo {
 * [BillingType](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#billingtype) - **Short**:  The value assigned to a specific Billing Type for the entity. 
 * [InvoiceContact](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#invoicecontact) - **String**: The name of a contact person for an Invoice. 
 * [InvoiceEMail](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#invoiceemail) - **String**: The email address of a contact person for an Invoice. 
-* [SoftwareVersion](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#softwareversion) - **String**: 
-* [Created](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#created) - **DateTime**: 
-* [Commissioned](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#commissioned) - **DateTime**: 
-* [Decommissioned](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#decommissioned) - **DateTime**: 
-* [Modified](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#modified) - **DateTime**: 
-* [RunDir](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#rundir)
-* [InternalDirectory](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#internaldirectory)
-* [ExternalDirectoryRoot](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#externaldirectoryroot)
-* [ExternalDirectoryOut](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#externaldirectoryout)
+* [SoftwareVersion](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#softwareversion) - **String**: The Software Version for this entry. 
+* [Created](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#created) - **DateTime**: The DateTime an entry was created in UTC. 
+* [Commissioned](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#commissioned) - **DateTime**: The DateTime an entry was commissioned in UTC. 
+* [Decommissioned](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#decommissioned) - **DateTime**: The DateTime an entry was decommissioned in UTC. 
+* [Modified](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#modified) - **DateTime**: The DateTime an entry was last modified in UTC. 
+* [RunDir](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#rundir) - **String**: The run directory for this entry. 
+* [InternalDirectory](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#internaldirectory) - **String**: The internal directory for this entry. 
+* [ExternalDirectoryRoot](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#externaldirectoryroot) - **String**: The external root directory for this entry. 
+* [ExternalDirectoryOut](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#externaldirectoryout) - **String**:  The external outbound directory for this entry. 
 * [ArchiveDays](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#archivedays)
 * [SupportURL](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#supporturl)
 * [BlockSize](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#blocksize)
