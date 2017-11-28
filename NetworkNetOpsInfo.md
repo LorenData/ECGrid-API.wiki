@@ -85,10 +85,10 @@ public partial class NetworkNetOpsInfo {
 * [MaxBatch](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#maxbatch) - **Short**: The Maximum Batches for this entity. 
 * [dbOpenMaxCycles](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#dbopenmaxcycles) - **Short**:  The Database Maximum Open Cycles for this entity. 
 * [dbOpenMaxSeconds](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#dbopenmaxseconds) - **Short**:  The Database Maximum Open Seconds for this entity.
-* [Gateway](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#gateway) - [**Object NetworkGateway**](): 
-* [VPN](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#vpn) - [**Object NetworkVPN**](): 
-* [FTPServer](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ftpserver) - [**Object NetworkFTPInfo**](): 
-* [FTPClient](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ftpclient) - [**Object NetworkFTPInfo**](): 
+* [Gateway](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#gateway) - [**Object NetworkGateway**](https://github.com/LorenData/ECGridOS_API/wiki/NetworkGateway):  A Network Gateway Object to represent of this entity. 
+* [VPN](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#vpn) - [**Object NetworkVPN**](https://github.com/LorenData/ECGridOS_API/wiki/NetworkVPN): The VPN object for this entity. 
+* [FTPServer](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ftpserver) - [**Object NetworkFTPInfo**](https://github.com/LorenData/ECGridOS_API/wiki/NetworkFTPInfo): The NetworkFTPInfo Server object for this entity. 
+* [FTPClient](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ftpclient) - [**Object NetworkFTPInfo**](https://github.com/LorenData/ECGridOS_API/wiki/NetworkFTPInfo): The NetworkFTPInfo Client object for this entity. 
 
 ***
 
