@@ -34,30 +34,30 @@ public partial class ParcelIDInfo {
 ***
 ## Public Properties
 
-* [ParcelID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#parcelid)
-* [ParcelBytes](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#parcelbytes)
-* [ParcelDate](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#parceldate)
-* [ActualBytes](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#actualbytes)
-* [NetworkIDFrom](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networkidfrom)
-* [NetworkNameFrom](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networknamefrom)
-* [MailboxIDFrom](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#mailboxidfrom)
-* [MailboxNameFrom](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#mailboxnamefrom)
-* [NetworkIDTo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networkidto)
-* [NetworkNameTo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networknameto)
-* [MailboxIDTo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#mailboxidto)
-* [MailboxNameTo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#mailboxnameto)
-* [FileName](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#filename)
-* [MailbagControlID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#mailbagcontrolid)
-* [StatusDate](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#statusdate)
-* [StatusCode](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#statuscode)
-* [StatusMessage](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#statusmessage)
-* [LocalStatus](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#localstatus)
-* [LocalStatusDate](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#localstatusdate)
-* [Valid](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#valid)
-* [Acknowledgment](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#acknowledgment)
-* [Direction](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#direction)
-* [Interchanges](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#interchanges)
-* [Log](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#log)
+* [ParcelID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#parcelid) - **Long**: The value assigned to track a specific Parcel on ECGrid.
+* [ParcelBytes](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#parcelbytes) - **Integer**: The total number of bytes in the Parcel. This includes all interchanges and any X12.56 mailbag segments if present in the Parcel.
+* [ParcelDate](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#parceldate) - **DateTime**: The date/time the Parcel was uploaded or created on ECGrid (UTC).
+* [ActualBytes](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#actualbytes) - **Integer**: The number of actual bytes. 
+* [NetworkIDFrom](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networkidfrom) - **Integer**: The NetworkID where the Parcel originated.
+* [NetworkNameFrom](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networknamefrom) - **String**: The descriptive name of the Network.
+* [MailboxIDFrom](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#mailboxidfrom) - **Integer**: The MailboxID where theParcel originated.
+* [MailboxNameFrom](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#mailboxnamefrom) - **String**: The descriptive name of the Mailbox.
+* [NetworkIDTo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networkidto) - **Integer**: The Parcel destination NetworkID.
+* [NetworkNameTo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networknameto) - **String**: The descriptive name of the Network.
+* [MailboxIDTo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#mailboxidto) - **Integer**: The Parcel destination MailboxID.
+* [MailboxNameTo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#mailboxnameto) - **String**: The Parcel destination mailbox name.
+* [FileName](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#filename) - **String**: The file name assigned to a Parcel. It will be stored on disk with this name.
+* [MailbagControlID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#mailbagcontrolid) - **String**: The X12.56 Mailbag Number if applied to this Parcel.
+* [StatusDate](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#statusdate) - **DateTime**: The date/time this status was assigned (UTC).
+* [StatusCode](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#statuscode) - **String**: The current [status code](https://github.com/LorenData/ECGridOS_API/wiki/Parcel-(Mailbag)-Status-Codes) associated with this Parcel. The 'M' prefix refers to the Parcel (Mailbag). The suffix is a Short.
+* [StatusMessage](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#statusmessage) - **String**: The description of the Status Code.
+* [LocalStatus](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#localstatus) - **Short**: This is a status set by the developer to indicate local disposition of the Parcel. The default is 0. Values 0-31 are reserved for ECGridOS designated common values.
+* [LocalStatusDate](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#localstatusdate) - **DateTime**: The date/time for the last Parcel Status on ECGrid (UTC).
+* [Valid](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#valid) - [**Enum ParcelValid**](): 
+* [Acknowledgment](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#acknowledgment) - **String**: 
+* [Direction](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#direction) - [**Enum Direction**](): 
+* [Interchanges](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#interchanges) - [**Array Object InterchangeIDInfo**](): 
+* [Log](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#log) - [**Array Object ManifestInfo**](): 
 
 ***
 
