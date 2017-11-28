@@ -39,15 +39,15 @@ public partial class UserIDInfo {
 * [EMail](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#email) - **String**: A valid Email address.
 * [Phone](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#phone) - **String**: A phone number.
 * [CellPhone](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#cellphone) - **String**: A Cell Phone number.
-* [CellCarrier](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#cellcarrier) - [**Enum CellCarrier**](): A value to indicate the cell phone carrier in order to send SMS text messages.
+* [CellCarrier](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#cellcarrier) - [**Enum CellCarrier**](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#cellcarrier): A value to indicate the cell phone carrier in order to send SMS text messages.
 * [TimeZoneOffset](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#timezoneoffset) - **Short**: The number of minutes + or - the user local time is from UTC.
 * [NetworkID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networkid) - **Integer**: The NetworkID assigned to Network on ECGrid.
 * [MailboxID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#mailboxid) - **Integer**: The MailboxID assigned to a Mailbox within a Network on ECGrid.
-* [AuthLevel](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#authlevel) - [**Enum AuthLevel**](): The Authority Level for system access.
+* [AuthLevel](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#authlevel) - [**Enum AuthLevel**](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#authlevel): The Authority Level for system access.
 * [Created](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#created) - **DateTime**: The date/time (UTC) the record was created.
 * [Modified](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#modified) - **DateTime**: The date/time (UTC) the record was last modified.
 * [LastLogin](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#lastlogin) - **DateTime**: The last date/time this User logged in.
-* [Status](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#status) - [**Enum Status**](): A numeric value representing the entry's status.
+* [Status](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#status) - [**Enum Status**](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#status): A numeric value representing the entry's status.
 * [LockedOut](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#lockedout) - **Boolean**: Whether or not the User is currently locked out.
 * [OpenSessions](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#opensessions) - **Short**: Number of current open sessions for this User.
 
