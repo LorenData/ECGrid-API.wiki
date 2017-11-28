@@ -1733,7 +1733,7 @@
 
    _String_
 
-     The virutal inbound directory for this entity. 
+     The virtual inbound directory for this entity. 
  
 ***
 #### VirtualDirectoryOut
