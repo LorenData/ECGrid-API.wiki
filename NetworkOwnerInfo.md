@@ -21,17 +21,17 @@ public partial class NetworkOwnerInfo {
 ***
 ## Public Properties
 
-* [Type](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#type)
-* [RoutingType](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#routingtype)
-* [Routing](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#routing)
-* [LegacyPassword](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#legacypassword)
-* [InterconnectContact](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#interconnectcontact)
-* [InterconnectEMail](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#interconnectemail)
-* [ErrorContact](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#errorcontact)
-* [ErrorEMail](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#erroremail)
-* [Config](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#config)
-* [PricelistID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#pricelistid)
-* [ContractID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#contractid)
+* [Type](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#type) - **String**: A short string code to represent the internal Network Type within ECGrid.
+* [RoutingType](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#routingtype) - **String**: Used for automating Interconnects. Represents the model that the Network uses to route between Trading Partners. 
+* [Routing](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#routing) - [**Enum NetworkRoutingType**](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#networkroutingtype):  A numeric value representing the entry's routing. 
+* [LegacyPassword](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#legacypassword) - **String**:  This is a legacy configuration for a Network Password and to be deprecated.
+* [InterconnectContact](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#interconnectcontact) - **String**: The name of the entity receiving Interconnect requests and related issues.  
+* [InterconnectEMail](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#interconnectemail) - **String**: The email address of the entity receiving Interconnect requests and related issues.  
+* [ErrorContact](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#errorcontact) - **String**: The name of the entity receiving error messages. 
+* [ErrorEMail](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#erroremail) - **String**: The email address of the entity receiving error messages. 
+* [Config](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#config) - [**Object **](https://github.com/LorenData/ECGridOS_API/wiki/MailboxConfig):  The Mailbox configuration object. 
+* [PricelistID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#pricelistid) - **Integer**:  The value assigned to a specific Pricelist entity. 
+* [ContractID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#contractid) - **Integer**:  The value assigned to a specific Contract entity. 
 
 ***
 
