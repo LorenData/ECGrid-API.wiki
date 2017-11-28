@@ -63,9 +63,9 @@ public partial class NetworkIDInfo {
 * [LoginWebsite](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#loginwebsite) - **String**: Uniform Resource Locator: a specific web login page or file on the internet for this network. 
 * [Created](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#created) - **DateTime**:  The DateTime this network was created in UTC. 
 * [Modified](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#modified) - **DateTime**: The DateTime this network was last modified in UTC. 
-* [LastLog](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#lastlog) - [**Object NetworkLog**](): 
-* [OwnerInfo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ownerinfo) - [**Object NetworkOwnerInfo**](): 
-* [NetOpsInfo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#netopsinfo) - [**Object NetworkNetOpsInfo**](): 
+* [LastLog](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#lastlog) - [**Object NetworkLog**](https://github.com/LorenData/ECGridOS_API/wiki/NetworkLog): Latest log entry for this Network 
+* [OwnerInfo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#ownerinfo) - [**Object NetworkOwnerInfo**](https://github.com/LorenData/ECGridOS_API/wiki/NetworkOwnerInfo): The OwnerInfo object is only returned if the current UserID has sufficient ownership rights to this entry; otherwise, a value of Nothing is returned for this object.
+* [NetOpsInfo](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#netopsinfo) - [**Object NetworkNetOpsInfo**](https://github.com/LorenData/ECGridOS_API/wiki/NetworkNetOpsInfo):  A NetOpsInfo object to of this network. 
 
 ***
 
