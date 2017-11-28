@@ -19,15 +19,15 @@ public partial class ManifestInfo {
 ***
 ## Public Properties
 
-* [ManifestDate](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#manifestdate)
-* [NetworkID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networkid)
-* [NetworkName](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networkname)
-* [Type](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#type)
-* [ParcelID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#parcelid)
-* [InterchangeID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#interchangeid)
-* [StatusCode](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#statuscode)
-* [StatusMessage](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#statusmessage)
-* [StatusColor](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#statuscolor)
+* [ManifestDate](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#manifestdate) - **DateTime**: 
+* [NetworkID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networkid) - **Integer**: 
+* [NetworkName](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networkname) - **String**: 
+* [Type](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#type) - [**Enum ManifestType**](): 
+* [ParcelID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#parcelid) - **Long**: 
+* [InterchangeID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#interchangeid) - **Long**: 
+* [StatusCode](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#statuscode) - **String**: 
+* [StatusMessage](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#statusmessage) - **String**: 
+* [StatusColor](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#statuscolor) - **String**: 
 
 ***
 
