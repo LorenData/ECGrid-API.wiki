@@ -31,13 +31,13 @@ public partial class MailboxIDInfo {
 ***
 ## Public Properties
 
-* [MailboxID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#mailboxid) - **Integer**: 
-* [NetworkID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networkid) - **Integer**: 
-* [Name](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#name) - **String**: 
-* [Created](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#created) - **DateTime**: 
-* [Modified](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#modified) - **DateTime**: 
-* [Status](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#status) - [**Enum Status**](): 
-* [Description](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#description) - **String**: 
+* [MailboxID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#mailboxid) - **Integer**: The MailboxID assigned to this Mailbox. It is unique throughout ECGrid.
+* [NetworkID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#networkid) - **Integer**: The Network where this Mailbox exists.
+* [Name](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#name) - **String**: The descriptive name of the Mailbox.
+* [Created](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#created) - **DateTime**: The date/time (UTC) the record was created.
+* [Modified](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#modified) - **DateTime**: The date/time (UTC) the record was last modified.
+* [Status](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#status) - [**Enum Status**](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#status): A numeric value representing the Mailbox's current status.
+* [Description](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#description) - **String**: A description for this mailbox.
 * [OwnerUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#owneruserid) - [**Object UserIDInfo**](): 
 * [ErrorsUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#errorsuserid) - [**Object UserIDInfo**](): 
 * [InterconnectsUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#interconnectsuserid) - [**Object UserIDInfo**](): 
