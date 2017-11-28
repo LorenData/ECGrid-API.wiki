@@ -19,7 +19,8 @@ public partial class NetworkVPN {
 * [RemoteTunnel](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#remotetunnel) - **String**: The remote tunnel for this VPN.
 * [EncryptionDomain](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#encryptiondomain) - **Array String**: The Encryption Domain array for this VPN. 
 * [SharedSecret](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#sharedsecret) - **String**: The Shared Secret for this VPN.
-* [EncryptionMethod](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#encryptionmethod) - [**Enum NetworkVPNEncryptionMethod**](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#networkvpnencryptionmethod):  An ENUM to represent the Encryption Method. 
+* [EncryptionMethod](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#encryptionmethod) - [**Enum NetworkVPNEncryptionMethod**](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#networkvpnencryptionmethod):  A numeric 
+ value to represent the Encryption Method. 
 
 ***
 
