@@ -38,13 +38,13 @@ public partial class MailboxIDInfo {
 * [Modified](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#modified) - **DateTime**: The date/time (UTC) the record was last modified.
 * [Status](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#status) - [**Enum Status**](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#status): A numeric value representing the Mailbox's current status.
 * [Description](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#description) - **String**: A description for this mailbox.
-* [OwnerUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#owneruserid) - [**Object UserIDInfo**](): 
-* [ErrorsUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#errorsuserid) - [**Object UserIDInfo**](): 
-* [InterconnectsUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#interconnectsuserid) - [**Object UserIDInfo**](): 
-* [NoticesUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#noticesuserid) - [**Object UserIDInfo**](): 
-* [ReportsUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#reportsuserid) - [**Object UserIDInfo**](): 
-* [CustomerServiceUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#customerserviceuserid) - [**Object UserIDInfo**](): 
-* [AccountingUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#accountinguserid) - [**Object UserIDInfo**](): 
+* [OwnerUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#owneruserid) - [**Object UserIDInfo**](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo): A UserIDInfo Object for the user having ownership of this Mailbox.
+* [ErrorsUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#errorsuserid) - [**Object UserIDInfo**](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo): A UserIDInfo Object for the user to receive error messages.
+* [InterconnectsUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#interconnectsuserid) - [**Object UserIDInfo**](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo): A UserIDInfo Object for the user to receive Interconnect messages.
+* [NoticesUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#noticesuserid) - [**Object UserIDInfo**](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo): A UserIDInfo Object for the user to receive administrative ECGrid messages.
+* [ReportsUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#reportsuserid) - [**Object UserIDInfo**](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo): A UserIDInfo Object for the user to receive report ECGrid messages.
+* [CustomerServiceUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#customerserviceuserid) - [**Object UserIDInfo**](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo): A UserIDInfo Object for the user to receive customer service ECGrid messages.
+* [AccountingUserID](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#accountinguserid) - [**Object UserIDInfo**](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo): A UserIDInfo Object for the user to receive accounting ECGrid messages.
 * [Managed](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#managed) - **Boolean**: 
 * [UseType](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#usetype)
 * [Config](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#config)
