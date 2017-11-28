@@ -799,14 +799,14 @@
      The internal directory for this entity. 
  
 ***
-#### InvoiceContactContact
+#### InvoiceContact
 
    _String_
 
      The name of a contact person for an Invoice. 
  
 ***
-#### InvoiceContactEMail
+#### InvoiceEMail
 
    _String_
 
