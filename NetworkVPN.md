@@ -15,11 +15,11 @@ public partial class NetworkVPN {
 ***
 ## Public Properties
 
-* [LocalTunnel](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#localtunnel)
-* [RemoteTunnel](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#remotetunnel)
-* [EncryptionDomain](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#encryptiondomain)
-* [SharedSecret](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#sharedsecret)
-* [EncryptionMethod](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#encryptionmethod)
+* [LocalTunnel](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#localtunnel) - **String**: The local tunnel for this VPN.
+* [RemoteTunnel](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#remotetunnel) - **String**: The remote tunnel for this VPN.
+* [EncryptionDomain](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#encryptiondomain) - **Array String**: The Encryption Domain array for this VPN. 
+* [SharedSecret](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#sharedsecret) - **String**: The Shared Secret for this VPN.
+* [EncryptionMethod](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties#encryptionmethod) - [**Enum NetworkVPNEncryptionMethod**](https://github.com/LorenData/ECGridOS_API/wiki/ENUMs#networkvpnencryptionmethod):  An ENUM to represent the Encryption Method. 
 
 ***
 
