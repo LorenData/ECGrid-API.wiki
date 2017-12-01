@@ -8,7 +8,7 @@ This document provides all the basic information you need to start using the ECG
 
 The same or similar process for referencing the ECGridOS API should apply to other versions of Visual Studio. Please review your versions Visual Studio documentation on how to perform this. Here is a [MSDN page](https://msdn.microsoft.com/en-us/library/bb628649.aspx) for an additional instruction source.
 
-For .Net Core Apps please follow the steps for using the SrvUtil.exe from the [docs.microsoft.com page](https://docs.microsoft.com/en-us/dotnet/framework/wcf/servicemodel-metadata-utility-tool-svcutil-exe) or Get the required ServiceModel from the ECGridOS .Net Core Examples Project folder from this repo.
+For .Net Core Apps please follow the steps for using the SrvUtil.exe from the [docs.microsoft.com page](https://docs.microsoft.com/en-us/dotnet/framework/wcf/servicemodel-metadata-utility-tool-svcutil-exe) or get the ServiceModel and Client from the ECGridOS .Net Core Examples Project folder or ECGridOS .Net Standard Library Example.
 
 ***
 
