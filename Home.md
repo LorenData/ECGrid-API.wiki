@@ -23,4 +23,4 @@ ECGridOS uses SOAP protocol for its web services and the documentation contains 
 
 API Version 3.2 URL: [https://ecgridos.net/v3.2/prod/ECGridOS.asmx](https://ecgridos.net/v3.2/prod/ECGridOS.asmx)
 
-API Version 3.2 WSDL: [https://ecgridos.net/v3.2/prod/ECGridOS.asmx](https://ecgridos.net/v3.2/prod/ECGridOS.asmx?WSDL)
+API Version 3.2 WSDL: [https://ecgridos.net/v3.2/prod/ECGridOS.asmx?WSDL](https://ecgridos.net/v3.2/prod/ECGridOS.asmx?WSDL)
