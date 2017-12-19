@@ -17,4 +17,6 @@ ECGridOS uses SOAP protocol for its web services and the documentation contains 
 
 [Legacy Forum Q & A](https://github.com/LorenData/ECGridOS_API/wiki/Legacy-Forum-Q-&-A) - Questions and answer from the legacy forum: [http://forums.ecgrid.com](http://forums.ecgrid.com)
 
-[Version 2.3 Documentation](https://ecgridos.net/docs/) - Old API Version 2.3 Documentation - [https://ecgridos.net/docs](https://ecgridos.net/docs)
+[API Version 2.3 Documentation](https://ecgridos.net/docs/) - Old API Version 2.3 Documentation - [https://ecgridos.net/docs](https://ecgridos.net/docs)
+
+[API Version 3.2](https://ecgridos.net/v3.2/prod/ECGridOS.asmx) - API Version 3.2 URL - Available to make HTTPPost calls in the browser.
