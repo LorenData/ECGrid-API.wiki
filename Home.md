@@ -16,3 +16,5 @@ ECGridOS uses SOAP protocol for its web services and the documentation contains 
 [Appendix](https://github.com/LorenData/ECGridOS_API/wiki/Appendix) - Definitions of API Classes, Parameters, Return Values, ENUMs Etc..
 
 [Legacy Forum Q & A](https://github.com/LorenData/ECGridOS_API/wiki/Legacy-Forum-Q-&-A) - Questions and answer from the legacy forum: [http://forums.ecgrid.com](http://forums.ecgrid.com)
+
+[Version 2.3 Documentation](https://ecgridos.net/docs/) - Old API Version 2.3 Documentation - [https://ecgridos.net/docs]https://ecgridos.net/docs
