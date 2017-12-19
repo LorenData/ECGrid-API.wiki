@@ -19,7 +19,7 @@ ECGridOS uses SOAP protocol for its web services and the documentation contains 
 
 [API Version 2.3 Documentation](https://ecgridos.net/docs/) - Old API Version 2.3 Documentation - [https://ecgridos.net/docs](https://ecgridos.net/docs)
 
-[API Version 3.2 using the Browser](https://ecgridos.net/v3.2/prod/ECGridOS.asmx) - API Version 3.2 URL with the ability to make HTTPPost calls from the browser.
+[API Version 3.2](https://ecgridos.net/v3.2/prod/ECGridOS.asmx) - API Version 3.2 URL with the ability to make HTTPPost calls from the browser.
 
 API Version 3.2 URL: [https://ecgridos.net/v3.2/prod/ECGridOS.asmx](https://ecgridos.net/v3.2/prod/ECGridOS.asmx)
 
