@@ -4,17 +4,19 @@
 
 API Keys and Sessions form an integral part of ECGridOS. They are essential to authentication and security. Understanding them is key to creating robust, efficient ECGridOS applications.
 
-## API Key/SessionID
-
 The API Key or SessionID is a Globally Unique Identifier (GUID) presented in string format:
 
           XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX
+
+## SessionID
 
 A typical session will last only a few seconds. Applications should only be logged into a session long enough to perform a specific task.
 
 Login() can be used to create a limited use SessionID and Logout() should be used at the end of the session.
 
 Login() and Logout() are not used with the APIKey.
+
+## API Key
 
 The API Key is an additional way to authenticate to ECGridOS with out using Login() and Logout() for each call. Each user is assigned a unique API Key that acts as a persistent Session ID. The user is essentially preauthenticated for all of the API Calls. you can substitute your API Key for the the Session ID anywhere in the API. 
 
