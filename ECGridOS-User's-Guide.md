@@ -18,7 +18,7 @@
 
 [Users & Authorization Levels](https://github.com/LorenData/ECGridOS_API/wiki/Users-&-Authorization-Levels)
 
-[Sessions](https://github.com/LorenData/ECGridOS_API/wiki/Sessions)
+[API Keys and Sessions](https://github.com/LorenData/ECGridOS_API/wiki/APIKeys-and-Sessions)
 
 [Trading Partners & ECGridIDs](https://github.com/LorenData/ECGridOS_API/wiki/Trading-Partners-&-ECGridIDs)
 
