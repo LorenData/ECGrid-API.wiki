@@ -12,9 +12,9 @@ The API Key or SessionID is a Globally Unique Identifier (GUID) presented in str
 
 A typical session will last only a few seconds. Applications should only be logged into a session long enough to perform a specific task.
 
-Login() can be used to create a limited use SessionID and Logout() should be used at the end of the session.
+[Login()](https://github.com/LorenData/ECGridOS_API/wiki/Deprecated-API-Calls) can be used to create a limited use SessionID and [Logout()](https://github.com/LorenData/ECGridOS_API/wiki/Deprecated-API-Calls) should be used at the end of the session.
 
-Login() and Logout() are not used with the APIKey.
+[Login()](https://github.com/LorenData/ECGridOS_API/wiki/Deprecated-API-Calls) and [Logout()](https://github.com/LorenData/ECGridOS_API/wiki/Deprecated-API-Calls) are not used with the APIKey.
 
 ## API Key
 
