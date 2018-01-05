@@ -8,7 +8,7 @@ The API Key or SessionID is a Globally Unique Identifier (GUID) presented in str
 
           XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX
 
-## API Key
+## APIKey
 
 The API Key is the preferred way to authenticate to ECGridOS. Using an API Key allows you to make API calls without using Login() and Logout(). Each user is assigned a unique API Key at sign up that acts as a persistent Session ID, essentially pre-authenticating the user. In ECGridOS you can substitute your API Key for the the Session ID anywhere in the API. 
 
