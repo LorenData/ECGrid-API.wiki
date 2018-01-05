@@ -20,7 +20,7 @@ A typical session will last only a few seconds. Applications should only be logg
 
 The API Key is an additional way to authenticate to ECGridOS with out using Login() and Logout() for each call. Each user is assigned a unique API Key that acts as a persistent Session ID. The user is essentially pre-authenticated. In ECGridOS you can substitute your API Key for the the Session ID anywhere in the API. 
 
-GenerateAPIKey() is used to create a new API Key for a user.
+[GenerateAPIKey()](https://github.com/LorenData/ECGridOS_API/wiki/GenerateAPIKey) is used to create a new API Key for a user.
 
 ## Session Network/Mailbox
 
