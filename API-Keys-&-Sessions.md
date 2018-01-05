@@ -26,6 +26,8 @@ A typical session will last only a few seconds. Applications should only be logg
 
 Based on its Authorization Level the user may be restricted to the Session Network/Mailbox, may have access to all Mailboxes within the Session Network.
 
+Many ECGridOS functions have a standard and Ex format (e.g. ParcelInBox and ParcelInBoxEx). The standard version always applies the NetworkId and MailboxId belonging to the user of the current SessionId or APIKey. The Ex variant allows the NetworkId and MailboxId to be specified – and requires that the user have authorization to the specified NetworkId and MailboxId for that specific API call. Attempting to access a NetworkId or MailboxId without sufficient authorization will result in an Access Denied error.
+
 ***
 
 [Back To ECGridOS User's Guide Home](https://github.com/LorenData/ECGridOS_API/wiki/ECGridOS-User's-Guide)
