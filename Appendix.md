@@ -1,6 +1,7 @@
 [Back To ECGridOS Home](https://github.com/LorenData/ECGridOS_API/wiki)
 
-> ## Notice! - As of 2/1/2018 API versions previous to 3.2 will only have access to the last 30 days of data. Versions 3.2 and up will have data archives dating back to 3/1/2015.
+> ## Notice! - As of 2/1/2018 API versions previous to 3.2 will only have access to the last 30 days of data. API versions 3.2 and up will have data archives dating back to 3/1/2015.
+
 
 ***
 
