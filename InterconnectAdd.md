@@ -47,6 +47,9 @@ Any Interconnects that move to a Pending status will be monitored by ECGrid NetO
 
 If the requested Interconnect already exists on the system, a Duplicate SOAP Exception will be returned.
 
+Interconnects are bidirectional – there is only one for each pair. 
+You do not need to make this call twice for the same ECGridIDs in any order.
+
 ***
 
 ## Code Example
