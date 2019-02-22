@@ -8,7 +8,7 @@ ECGridOS uses SOAP protocol for its web services and the documentation contains 
 
 
 
-> ## Notice! - On 12/31/2018 API versions previous to 3.2 will no longer be supported.
+> ## Notice! - As of 12/31/2018 API versions previous to 3.2 will no longer be supported.
 
 ***
 
