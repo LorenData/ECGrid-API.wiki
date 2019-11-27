@@ -1,9 +1,6 @@
 [Back To API Calls](https://github.com/LorenData/ECGrid_TaaS/wiki/API-Calls)
 
 ***
-
-## Company
-
 The company or organization of the authorized user.
 
 * _Requires Authorization_
