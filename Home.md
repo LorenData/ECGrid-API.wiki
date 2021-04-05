@@ -1,16 +1,10 @@
+ECGrid's API version 4.X Production Change Log can be found here: 
 
 ## Welcome to the ECGridOS API documentation wiki!
 
 
 ECGridOS uses SOAP protocol for its web services and the documentation contains the following sections. The example code provided is there for your reference only to give you a starting point for using this API not as a complete solution. We encourage you to provide feedback, ask questions, and share your code/experiences using the ECGridOS API in our [issues](https://github.com/LorenData/ECGridOS_API/issues) section. As this is an active and evolving API this documentation may not be 100% inclusive.
 
-> ## Notice! - As of 2/1/2018 API versions previous to 3.2 will only have access to the last 30 days of data. API versions 3.2 and up will have data archives dating back to 3/1/2015.
-
-
-
-> ## Notice! - As of 12/31/2018 API versions previous to 3.2 will no longer be supported.
-
-***
 
 [ECGridOS User's Guide](https://github.com/LorenData/ECGridOS_API/wiki/ECGridOS-User's-Guide) - The basics on how to use the API. 
 
