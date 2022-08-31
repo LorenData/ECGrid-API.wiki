@@ -2,7 +2,7 @@
 
 ***
 
-Our goal is to make this documentation usable above all other goals. If you have any suggestions to improve this document, please forward them to NetOps@ECGrid.com.
+Our goal is to make this documentation usable above all other goals. If you have any suggestions to improve this document, please forward them to support@ecgrid.com.
 
 ## Data Types
 
