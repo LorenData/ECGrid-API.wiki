@@ -1,4 +1,4 @@
-ECGrid's API version 4.X Production Change Log can be found here: https://ecgrid.freshdesk.com/support/solutions/articles/6000247116-ecgrid-api-updates-4-x
+ECGrid's API version 4.X Production Change Log can be found here: [https://ecgrid.freshdesk.com/support/solutions/articles/6000247116-ecgrid-api-updates-4-x](https://ecgrid.freshdesk.com/support/solutions/articles/6000247116-ecgrid-api-updates-4-x)
 
 ## Welcome to the ECGridOS API documentation wiki!
 
@@ -16,6 +16,5 @@ ECGridOS uses SOAP protocol for its web services and the documentation contains 
 
 [Legacy Forum Q & A](https://github.com/LorenData/ECGridOS_API/wiki/Legacy-Forum-Q-&-A) - Questions and answer from the legacy forum: [http://forums.ecgrid.com](http://forums.ecgrid.com)
 
+API Version 4.1 URL: [https://os.ecgrid.io/v4.1/prod/ECGridOS.asmx] (https://os.ecgrid.io/v4.1/prod/ECGridOS.asmx)
 API Version 3.2 URL: [https://ecgridos.net/v3.2/prod/ECGridOS.asmx](https://ecgridos.net/v3.2/prod/ECGridOS.asmx)
-
-API Version 3.2 WSDL: [https://ecgridos.net/v3.2/prod/ECGridOS.asmx?WSDL](https://ecgridos.net/v3.2/prod/ECGridOS.asmx?WSDL)
