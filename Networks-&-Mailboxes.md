@@ -8,18 +8,18 @@ Directly attached to the infrastructure are Networks. Networks can be Value Adde
 
 Networks on ECGrid can be any electronic commerce system that supports one or more end users. This is important: End Users do not connect to ECGrid as a Network.
 
-Within ECGrid each Network is identified by an Integer value called the NetworkID. You can use NetworkSearch to find the NetworkID by name and NetworkInfo to find the name by NetworkID.
+Within ECGrid each Network is identified by an Integer value called the NetworkID. You can use NetworkList to find the Network by name and NetworkInfo to find the name by NetworkID.
 
 A traditional Network, such as a VAN, provides its own routing and mailboxing services to its end users. Many Electronic Commerce Service Providers (ECSPs) also provide their own internal mailbox services. Prior to ECGridOS, the ECGrid Infrastructure only provided Network connections without Mailboxes.
 
-With this release of ECGridOS, a complete set of APIs allows the ECGrid attached Network to create and maintain individual mailboxes within their Network connection.
+ECGridOS has a complete set of APIs that allows the ECGrid attached Network to create and maintain individual mailboxes within their Network connection.
 
 ![ECGrid Network](https://github.com/LorenData/ECGridOS_API/blob/master/wiki_img/ECGridNetworkLayout.gif)
 
-Each Mailbox on ECGrid is assigned a unique MailboxID. The default Mailbox for each Network is 0 (zero).
-Redirecton
+Each Mailbox on ECGrid is assigned a unique MailboxID. The default Mailbox for each Network is 0 (zero) called the Root.
+Traffic can be sent to the individual mailboxes or to the Root mailbox, data flow can be configured individually for each mailbox on a network.
 
-It is possible that one Network's traffic may be redirected to another network. ECGridOS allows all of this rerouting to be mapped internally. In the event of a redirection, the ECGridIDInfo class shows the intended network in the NetworkID property, and the redirection in the OwnerInfo class.
+It is also possible that one Network's traffic may be redirected to another network. ECGridOS allows all of this rerouting to be mapped internally. In the event of a redirection, the ECGridIDInfo class shows the intended network in the NetworkID property, and the redirection in the OwnerInfo class.
 
 ***
 
