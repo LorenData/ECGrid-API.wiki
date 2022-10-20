@@ -388,22 +388,6 @@
 
     Add a Migration List for specified network/mailbox.
 ***
-### [MigrationAddTP](https://github.com/LorenData/ECGridOS_API/wiki/MigrationAddTP)
-
-    Add TP to Migration List.
-***
-### [MigrationInfo](https://github.com/LorenData/ECGridOS_API/wiki/MigrationInfo)
-
-    Detail for an Migration.
-***
-### [MigrationList](https://github.com/LorenData/ECGridOS_API/wiki/MigrationList)
-
-    Migration List for session network/mailbox.
-***
-### [MigrationListEx](https://github.com/LorenData/ECGridOS_API/wiki/MigrationListEx)
-
-    Migration List for specified network/mailbox.
-***
 ### [NetworkGetContact](https://github.com/LorenData/ECGridOS_API/wiki/NetworkGetContact)
 
     Get Specified Network Contact Info.
