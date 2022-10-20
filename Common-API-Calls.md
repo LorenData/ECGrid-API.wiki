@@ -5,7 +5,7 @@
 > ## Notice! - As of 12/31/2018 API versions previous to 3.2 will no longer be supported.
 ***
 ### [CallBackAddEx](https://github.com/LorenData/ECGridOS_API/wiki/CallBackAddEx)
-
++
     Create a CallBack Event for a specified Network/Mailbox.
 ***
 ### [CallBackEventInfo](https://github.com/LorenData/ECGridOS_API/wiki/CallBackEventInfo)
@@ -168,10 +168,6 @@
 
     Get Date from EDI Envelope (ISA or UNB)
 ***
-### [InterchangeHeaderInfo](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeHeaderInfo)
-
-    Get Interchange Info from EDI Envelope (ISA or UNB).
-***
 ### [InterchangeHeaderInfoB](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeHeaderInfoB)
 
     Get Interchange Info from EDI Envelope (ISA or UNB)
@@ -319,14 +315,6 @@
 ### [KeySet](https://github.com/LorenData/ECGridOS_API/wiki/KeySet)
 
     Set a Persistent Key Value Attached to an Object.
-***
-### [Login](https://github.com/LorenData/ECGridOS_API/wiki/Login)
-
-    Required first call in order to establish a session.
-***
-### [Logout](https://github.com/LorenData/ECGridOS_API/wiki/Logout)
-
-    Required final call to close a session.
 ***
 ### [MailboxActivate](https://github.com/LorenData/ECGridOS_API/wiki/MailboxActivate)
 
@@ -612,10 +600,6 @@ Requires NetOps authorization.
 ### [ParcelUploadA](https://github.com/LorenData/ECGridOS_API/wiki/ParcelUploadA)
 
     Upload an X12, EDIFACT, Tradacoms or VDA Parcel to the OutBox with Base64String.
-***
-### [ParcelUploadEx](https://github.com/LorenData/ECGridOS_API/wiki/ParcelUploadEx)
-
-    Upload an X12, EDIFACT, Tradacoms or VDA Parcel to the Specified Network/Mailbox OutBox with Base64Array.
 ***
 ### [ParcelUploadExA](https://github.com/LorenData/ECGridOS_API/wiki/ParcelUploadExA)
 
