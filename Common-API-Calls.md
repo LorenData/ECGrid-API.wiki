@@ -4,49 +4,9 @@
 
 > ## Notice! - As of 12/31/2018 API versions previous to 3.2 will no longer be supported.
 ***
-### [CallBackAddEx](https://github.com/LorenData/ECGridOS_API/wiki/CallBackAddEx)
-+
-    Create a CallBack Event for a specified Network/Mailbox.
-***
-### [CallBackEventInfo](https://github.com/LorenData/ECGridOS_API/wiki/CallBackEventInfo)
-
-    List CallBack Event by CallBackEventID
-***
-### [CallBackEventListEx](https://github.com/LorenData/ECGridOS_API/wiki/CallBackEventListEx)
-
-    List CallBack Events for a specified Network/Mailbox
-***
-### [CallBackEventSetStatus](https://github.com/LorenData/ECGridOS_API/wiki/CallBackEventSetStatus)
-
-    Set the status of a CallBackEvent.
-***
-### [CallBackFailedList](https://github.com/LorenData/ECGridOS_API/wiki/CallBackFailedList)
-
-    List of Failed CallBackQueue records for session Network/Mailbox.
-***
-### [CallBackFailedListEx](https://github.com/LorenData/ECGridOS_API/wiki/CallBackFailedListEx)
-
-    List of Failed CallBackQueue records for Specified Network/Mailbox.
-***
-### [CallBackPendingList](https://github.com/LorenData/ECGridOS_API/wiki/CallBackPendingList)
-
-    List of all Pending CallBackQueue records for session Network/Mailbox.
-***
-### [CallBackPendingListEx](https://github.com/LorenData/ECGridOS_API/wiki/CallBackPendingListEx)
-
-    List of all Pending CallBackQueue records for Specified Network/Mailbox.
-***
 ### [CallBackPendingListExA](https://github.com/LorenData/ECGridOS_API/wiki/CallBackPendingListExA)
 
     List of all Pending CallBackQueue records for Specified Network/Mailbox.
-***
-### [CallBackQueueInfo](https://github.com/LorenData/ECGridOS_API/wiki/CallBackQueueInfo)
-
-    Information for a a specific CallBackQueueID.
-***
-### [CallBackTest](https://github.com/LorenData/ECGridOS_API/wiki/CallBackTest)
-
-    Create a test call for a specific CallBackEventID.
 ***
 ### [CarbonCopyActivate](https://github.com/LorenData/ECGridOS_API/wiki/CarbonCopyActivate)
 
@@ -88,10 +48,6 @@
 
     Add a new Private Comm Certificate.
 ***
-### [CertificateAddPublic](https://github.com/LorenData/ECGridOS_API/wiki/CertificateAddPublic)
-
-    Add a new Public Certificate.
-***
 ### [CertificateAddPublicA](https://github.com/LorenData/ECGridOS_API/wiki/CertificateAddPublicA)
 
     Add a new Public Certificate.
@@ -112,29 +68,9 @@
 
     Use to change password of current User Account. Effective immediately.
 ***
-### [CommAdd](https://github.com/LorenData/ECGridOS_API/wiki/CommAdd)
-
-    Add a new Communication Connection.
-***
 ### [CommDefaultMailbox](https://github.com/LorenData/ECGridOS_API/wiki/CommDefaultMailbox)
 
     Set CommID as Default for a Mailbox.
-***
-### [CommFind](https://github.com/LorenData/ECGridOS_API/wiki/CommFind)
-
-    Find Communication Profiles by Identifier.
-***
-### [CommInfo](https://github.com/LorenData/ECGridOS_API/wiki/CommInfo)
-
-    Get Comm Profile by CommID.
-***
-### [CommList](https://github.com/LorenData/ECGridOS_API/wiki/CommList)
-
-    List Communication Profiles for Session Network/Mailbox.
-***
-### [CommListEx](https://github.com/LorenData/ECGridOS_API/wiki/CommListEx)
-
-    List Communications Profiles for specified Network/Mailbox.
 ***
 ### [CommPair](https://github.com/LorenData/ECGridOS_API/wiki/CommPair)
 
@@ -299,22 +235,6 @@
 ### [InterconnectNoteList](https://github.com/LorenData/ECGridOS_API/wiki/InterconnectNoteList)
 
     Notes for an Interconnect.
-***
-### [KeyGet](https://github.com/LorenData/ECGridOS_API/wiki/KeyGet)
-
-    Get a Persistent Key Value Attached to an Object.
-***
-### [KeyList](https://github.com/LorenData/ECGridOS_API/wiki/KeyList)
-
-    Get a list of all Persistent Key Values Attached to an Object.
-***
-### [KeyRemove](https://github.com/LorenData/ECGridOS_API/wiki/KeyRemove)
-
-    Remove a Persistent Key Value Attached to an Object.
-***
-### [KeySet](https://github.com/LorenData/ECGridOS_API/wiki/KeySet)
-
-    Set a Persistent Key Value Attached to an Object.
 ***
 ### [MailboxActivate](https://github.com/LorenData/ECGridOS_API/wiki/MailboxActivate)
 
