@@ -28,7 +28,7 @@ Within EDI itself, data is considered a stream and is not tied to the concept of
 
 ## Archiving
 
-All Parcels, Mailbags & Interchanges are kept on-line for a minimum of 60 days, after which they are moved off-line to archives. To recover data from Archive, please contact netops@ecgrid.com.
+All Parcels, Mailbags & Interchanges are kept on-line. To recover data from Archive, please use the appropriate API call.
 
 ***
 
