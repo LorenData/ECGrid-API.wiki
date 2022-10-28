@@ -13,8 +13,120 @@ ECGridOS has endpoints for all API calls using the HTTP Get method. This is typi
 HTTP Post method calls are a common way to access our web service. They are made just like a form request from a browser using the application/x-www-form-urlencoded Content Type. Please note we do not allow multipart/form-data, files are uploaded using a byte array or base64 string. All API endpoints are accessed using HTTPS and all form data is encrypted during transport using industry standard SSL security/certificates. Accessing the ECGridOS web service allows you to customize your use of this web service only implementing the calls you need and providing the freedom to connect using any programming language you want.
 
 ***
+Please Note ECGridOS returns XML, which can be used directly or serialized/reserialized in to objects. Several example show this process in the Code section. Use the appropriate method required for the language you are using.
 
-If you are using .NET please see the example in the Code section. There are full class objects and HTTP Client examples for you to get started. The code examples provided are for reference only and intended to be used as a starting point and example of how you can build the HTTP connection yourself. Please follow your companies policies and practices for software development. Set your own values for request parameters and don't store you passwords/secrets in plain text directly in the code.
+If you are using .NET please see the examples in the Code section. There are full class objects and HTTP Client examples for you to get started. The code examples provided are for reference only and intended to be used as a starting point and example of how you can build the HTTP connection yourself. Please follow your companies policies and practices for software development. Set your own values for request parameters and don't store you passwords/secrets in plain text directly in the code.
+
+***
+
+C#
+```C#
+using System;
+using System.Net.Http;
+using System.Threading.Tasks;
+
+public async Task<SessionInfo> WhoAmI(string sessionID)
+{
+	try
+	{
+		// Post Form Parameters
+		var parameters = new Dictionary<string, string> {
+			{ "SessionID", sessionID }
+		};
+
+		var requestMessage = new HttpRequestMessage
+		{
+			Method = HttpMethod.Post,
+			RequestUri = new Uri($"{_client.BaseAddress}WhoAmI"),
+			Content = new FormUrlEncodedContent(parameters)
+		};
+
+		using HttpResponseMessage responseHeader = await _client.SendAsync(requestMessage, HttpCompletionOption.ResponseHeadersRead);
+		requestMessage.Dispose();
+		if (responseHeader.IsSuccessStatusCode)
+		{
+			using var responseStream = await responseHeader.Content.ReadAsStreamAsync();
+			using StreamReader stream_reader = new StreamReader(responseStream);
+			var serializer = new XmlSerializer(typeof(SessionInfo), domain_name);
+			return (SessionInfo)serializer.Deserialize(stream_reader);
+		}
+		else
+		{
+			using var responseStream = await responseHeader.Content.ReadAsStreamAsync();
+			using StreamReader stream_reader = new StreamReader(responseStream);
+			string error = await stream_reader.ReadToEndAsync();
+			return null;
+		}
+	}
+	catch (Exception ex)
+	{
+		Console.WriteLine.Error(ex, "Error getting ECGridOS Result.");
+		return null;
+	}
+}
+```
+
+***
+
+Python
+```Python
+import urllib.request
+import urllib.parse
+import xml.etree.ElementTree as ElementTree
+
+def WhoAmI(self, apiKey):
+	try:
+		# Encode and Format the Data Values
+		values = {'SessionID': apiKey}
+		data = urllib.parse.urlencode(values)
+		data = data.encode('utf8')
+
+		# Make Request to ECGrid
+		req = urllib.request.Request(self.ecgridi_url_base + "/WhoAmI", data)
+
+		# Get the Response from ECGrid
+		resp = urllib.request.urlopen(req)
+
+		# Make Element Tree and Root from Response
+		xml_data = ElementTree.ElementTree(ElementTree.fromstring(resp.read()))
+		root = xml_data.getroot()
+
+		# Parse the XMl Response to a dictionary
+		xml_as_dict = self.make_dict_from_tree(root)
+		return xml_as_dict
+
+	except urllib.error.HTTPError as e:
+		errorbody = e.read().decode('utf-8')
+		if "AccessDenied" in errorbody:
+			return {
+				'success': False,
+				'code': "403",
+				'error': {
+					'type': "ECGrid Exception",
+					'message': "AccessDenied",
+					'handler': 'ECGridOS API'
+				}
+			}
+
+	except Exception as ex:
+		return {
+				'success': False,
+				'code': "500",
+				'error': {
+					'type': "Unknown",
+					'message': ex,
+					'handler': 'ECGridOS API'
+				}
+			}
+
+	return None
+```
+
+***
+
+PHP
+```PHP
+
 
 ***
 
