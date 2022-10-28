@@ -17,6 +17,8 @@ Please Note ECGridOS returns XML, which can be used directly or serialized/reser
 
 If you are using .NET please see the examples in the Code section. There are full class objects and HTTP Client examples for you to get started. The code examples provided are for reference only and intended to be used as a starting point and example of how you can build the HTTP connection yourself. Please follow your companies policies and practices for software development. Set your own values for request parameters and don't store you passwords/secrets in plain text directly in the code.
 
+The examples below are not production code and not the only way to make the HTTP POST requests. There are many methods and libraries available that can perform this action. Use the appropriate one for your situation and for your companies development practice/policy.
+
 ***
 
 C#
@@ -126,7 +128,44 @@ def WhoAmI(self, apiKey):
 
 PHP
 ```PHP
+use \GuzzleHttp\Exception\RequestException;
+use \GuzzleHttp\Client;
 
+public static function WhoAmI()
+{
+	try
+	{
+		$client = new \GuzzleHttp\Client;
+		$promise = $client->requestAsync(
+			'POST',
+			ecgridos_baseURL.'WhoAmI',
+			[
+				'form_params' => [
+					'sessionID' => api_key
+				]
+			]
+		);
+		$response = $promise->wait();
+
+		if ($response->getStatusCode() == 200) 
+		{
+			$xml_string = $response->getBody()->getContents();
+			$xml = simplexml_load_string($xml_string);
+			$jsonStr = json_encode($xml);
+			$jsonObj = json_decode($jsonStr, true);
+			
+			return $jsonObj;
+		}
+
+		return null; 
+	}
+	catch(\Exception $e) 
+	{ 
+		Log::warning("Exception, ECGridClient::WhoAmI()\n$e");
+		return null; 
+	}
+}
+```
 
 ***
 
