@@ -18,9 +18,9 @@ The API Key is the preferred way to authenticate to ECGridOS. Using an API Key a
 
 A typical session will last only a few seconds. Applications should only be logged into a session long enough to perform a specific task.
 
-[Login()](https://github.com/LorenData/ECGridOS_API/wiki/Deprecated-API-Calls) can be used to create a limited use SessionID and [Logout()](https://github.com/LorenData/ECGridOS_API/wiki/Deprecated-API-Calls) should be used at the end of the session.
+[Login()](https://github.com/LorenData/ECGridOS_API/wiki/Login) can be used to create a limited use SessionID (Temporary API-Key) and [Logout()](https://github.com/LorenData/ECGridOS_API/wiki/Logout) should be used at the end of the session.
 
-[Login()](https://github.com/LorenData/ECGridOS_API/wiki/Deprecated-API-Calls) and [Logout()](https://github.com/LorenData/ECGridOS_API/wiki/Deprecated-API-Calls) are not used with the APIKey.
+[Login()](https://github.com/LorenData/ECGridOS_API/wiki/Login) and [Logout()](https://github.com/LorenData/ECGridOS_API/wiki/Logout) are not used with the APIKey.
 
 ## Session NetworkID/MailboxID:
 
