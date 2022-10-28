@@ -126,6 +126,50 @@ def WhoAmI(self, apiKey):
 
 ***
 
+Java
+```Java
+import okhttp3.*;
+
+import java.io.IOException;
+
+public class OkHttpExample {
+
+    // one instance, reuse
+    private final OkHttpClient httpClient = new OkHttpClient();
+
+    public static void main(String[] args) throws Exception {
+        OkHttpExample obj = new OkHttpExample();
+
+        System.out.println("Testing 2 - Send Http POST request");
+        obj.sendPost();
+    }
+
+
+	private void sendPost() throws Exception {
+
+		// form parameters
+		RequestBody formBody = new FormBody.Builder()
+				.add("SessionID", UserAPIKey)
+				.build();
+
+		Request request = new Request.Builder()
+				.url(ecgridOS_BaseURL.Concat("WhoAmI"))
+				.addHeader("User-Agent", "OkHttp Bot")
+				.post(formBody)
+				.build();
+
+		try (Response response = httpClient.newCall(request).execute()) {
+			if (!response.isSuccessful()) throw new IOException("Unexpected code " + response);
+			// Get response body
+			System.out.println(response.body().string());
+		}
+
+	}
+}
+```
+
+***
+
 PHP
 ```PHP
 use \GuzzleHttp\Exception\RequestException;
