@@ -1,0 +1,20 @@
+[Back To ECGridOS Home](https://github.com/LorenData/ECGridOS_API/wiki)
+
+***
+
+## HTTP Get 
+
+ECGridOS has endpoints for all API calls using the HTTP Get method. This is typically not use very often as most API calls require you to pass an API-Key or Session ID as a parameter. Since HTTP Get calls have the parameters in the URL we do not recommend this for getting your data. However this can be a beneficial for calls that don't require parameter like the Version() call. This can be used to verify the availability of our service with very little overhead.
+
+***
+
+## HTTP POST
+
+HTTP Post method calls are a common way to access our web service. They are made just like a form request from a browser using the application/x-www-form-urlencoded Content Type. Please note we do not allow multipart/form-data, files are uploaded using a byte array or base64 string. All API endpoints are accessed using HTTPS and all form data is encrypted during transport using industry standard SSL security/certificates. Accessing the ECGridOS web service allows you to customize your use of this web service only implementing the calls you need and providing the freedom to connect using any programming language you want.
+
+***
+
+
+***
+
+[Back To ECGridOS Home](https://github.com/LorenData/ECGridOS_API/wiki)
