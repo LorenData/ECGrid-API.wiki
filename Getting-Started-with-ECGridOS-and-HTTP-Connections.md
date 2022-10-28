@@ -14,6 +14,7 @@ HTTP Post method calls are a common way to access our web service. They are made
 
 ***
 
+If you are using .NET please see the example in the Code section. There are full class objects and HTTP Client examples for you to get started. The examples are intended as templates only.
 
 ***
 
