@@ -4,17 +4,23 @@
 
 **Users**
 
-All access to ECGridOS requires a User account and API Key. All system access is monitored and logged to the UserID. Any problems or malicious activity can be quickly identified and attributed to the specific account.
+All access to ECGridOS requires a User account and API-Key. All system access is monitored and logged to the UserID. Any problems or malicious activity can be quickly identified and attributed to the specific account. The user API-Key should be used in the parameter for Session ID in all of the calls, it is treated as a persistent Session ID.
 
 There is an extensive list of User methods within the APIs.
 
 **Sessions**
 
-By default, any one UserID may have 5 simultaneous sessions open. As sessions should only be open for the length of a specific request, this does not substantially limit how systems access ECGridOS.
+Sessions require you to login/logout with a username and password and provide a short lived Session ID that can be used to authenticate for the calls.
+
+By default, any one UserID may only have a few simultaneous sessions open. As sessions should only be open for the length of a specific request, this does not substantially limit how systems access ECGridOS.
 
 A housekeeping process will regularly clear out expired sessions, but this should not be considered a dependable process. You may also use the UserReset method to reset the open session count.
 
 To see the number of currently open sessions, use the WhoAmI method. 
+
+**Authentication in API Calls**
+
+Each API call requires you to send either the user API-Key or Login and use the Session ID returned. Regardless of which method you choose the values are placed in the SessionID Parameter of each call. There is no Authentication Header used in the requests.
 
 **Email Addresses**
 
