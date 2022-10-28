@@ -24,55 +24,7 @@ ECGrid has also developed a powerful extension of this protocol which allows X12
 
 ## ECGrid Connected Networks
 
-As of the publication of this document, ECGrid provides full interconnect capability to the following 1G and 2G Value Added Networks.
-
-Those listed in plain text maintain traditional 1G interconnects with ECGrid. Those listed in italics are maintaining 2G or 3G connectivity with ECGrid. Those in bold are using the X12.56 Mailbag Protocol.
-
-NetworkID|Name
----------|----
-**201**|**Advanced Communications Systems**
-250|BCE Emergis (Bell Canada)
-243|Commport Communications
-_430_|_CovalentWorks Corporation_
-106|Department of VA - Financial Services
-**257**|**Descartes (GLN)**
-256|DINET UK
-**228**|**Easylink (AT&T)**
-**253**|**EC/EDI, Inc. (Promethean Software)**
-**231**|**EDS**
-_302_|_Energy Services Group_
-246|Fountainhead Communications
-212|GXS - Global eXchange Services
-**215**|**GXS (IBM Advantis)**
-_600_|_GXS (IBM DEBX)_
-**255**|**I-Connect**
-**214**|**Inovis (Peregrine/Harbinger)**
-239|Internet Commerce Corporation
-305|Internet Operations Center/Netlink
-247|InterTrade Systems Corp.
-**233**|**Kleinschmidt**
-**235**|**Nubridges (MCI/Worldcom)**
-**224**|**Softshare**
-_602_|_Sole Technology, Inc._
-_401_|_SPS Commerce - CERTLD_
-_409_|_SPS Commerce - SPSCLD2_
-_403_|_SPS Commerce - SPSLDCAT_
-_406_|_SPS Commerce - SPSLDHRTH_
-_402_|_SPS Commerce - SPSLDHUB_
-_411_|_SPS Commerce - SPSLDNGI_
-_301|_SPS Commerce - SPSLDSAC__
-_407_|_SPS Commerce - SPSLDVAN_
-_405_|_SPS Commerce - SPSLDVND_
-**237**|**Sterling Commerce**
-225|Technology Management Programs
-251|Transentric
-_440_|_Trubiquity (Trinary Systems)_
-258|True Commerce, Inc.
-104|U.S. DoD DAASC Hub (DTDN)
-101|U.S. Federal GEX Ogden
-241|Vantree Systems Inc.
-_490_|_Winrep Software_
-**249**|**York Worldwide - Foundation**
+ECGrid provides full interconnect capability to multiple Value Added Networks and Service Providers and can route data to were it needs to go.
 
 ***
 
