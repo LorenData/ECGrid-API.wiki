@@ -5,13 +5,13 @@
 Detail for a specified User.
 
 ```C#
- public UserIDInfo UserInfo(string SessionID, int UserID)
+  public int UserInfo(string SessionID,
+                      int UserID)
 ```
 
 ***
 
-## Parameters:
-
+## Parameters
   * [SessionID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#sessionid) - String - GUID
   * [UserID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#userid) - Integer
 
@@ -19,7 +19,7 @@ Detail for a specified User.
 
 ## Returns
 
-   [UserIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/UserIDInfo)
+   int
 
 ***
 
@@ -62,21 +62,21 @@ catch (Exception ex){ Console.WriteLine("Unhandled Exception: " + ex.ToString())
 
 ***
 
-## SOAP 1.1 
+## SOAP 1.1
 
-The following is a sample SOAP 1.1 request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample SOAP 1.1 request and response.  The placeholders shown need to be replaced with actual values.
 
 ```XML
-POST /v3.2/prod/ecgridos.asmx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: text/xml; charset=utf-8
 Content-Length: length
-SOAPAction: "http://ecgridos.net/UserInfo"
+SOAPAction: "https://os.ecgrid.io/UserInfo"
 
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <UserInfo xmlns="http://ecgridos.net/">
+    <UserInfo xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
       <UserID>int</UserID>
     </UserInfo>
@@ -92,7 +92,7 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <UserInfoResponse xmlns="http://ecgridos.net/">
+    <UserInfoResponse xmlns="https://os.ecgrid.io/">
       <UserInfoResult>
         <UserID>int</UserID>
         <LoginName>string</LoginName>
@@ -119,23 +119,22 @@ Content-Length: length
   </soap:Body>
 </soap:Envelope>
 ```
-
 ***
 
 ## SOAP 1.2
 
-The following is a sample SOAP 1.2 request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample SOAP 1.2 request and response.  The placeholders shown need to be replaced with actual values.
 
 ```XML
-POST /v3.2/prod/ecgridos.asmx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: application/soap+xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <UserInfo xmlns="http://ecgridos.net/">
+    <UserInfo xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
       <UserID>int</UserID>
     </UserInfo>
@@ -151,7 +150,7 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <UserInfoResponse xmlns="http://ecgridos.net/">
+    <UserInfoResponse xmlns="https://os.ecgrid.io/">
       <UserInfoResult>
         <UserID>int</UserID>
         <LoginName>string</LoginName>
@@ -178,16 +177,16 @@ Content-Length: length
   </soap12:Body>
 </soap12:Envelope>
 ```
-
 ***
 
 ## HTTP GET
 
-The following is a sample HTTP GET request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample HTTP GET request and response.  The placeholders shown need to be replaced with actual values.
 
 ```HTTP
-GET /v3.2/prod/ecgridos.asmx/UserInfo?SessionID=string&UserID=string HTTP/1.1
-Host: ecgridos.net
+GET /v4.1/prod/ECGridOS.asmx/UserInfo?SessionID=string&UserID=string HTTP/1.1
+Host: os.ecgrid.io
+
 ```
 
 ```XML
@@ -196,7 +195,7 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<UserIDInfo xmlns="http://ecgridos.net/">
+<UserIDInfo xmlns="https://os.ecgrid.io/">
   <UserID>int</UserID>
   <LoginName>string</LoginName>
   <RecoveryQuestion>string</RecoveryQuestion>
@@ -219,16 +218,15 @@ Content-Length: length
   <OpenSessions>short</OpenSessions>
 </UserIDInfo>
 ```
-
 ***
 
 ## HTTP POST
 
-The following is a sample HTTP POST request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample HTTP POST request and response.  The placeholders shown need to be replaced with actual values.
 
 ```HTTP
-POST /v3.2/prod/ecgridos.asmx/UserInfo HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx/UserInfo HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: application/x-www-form-urlencoded
 Content-Length: length
 
@@ -241,7 +239,7 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<UserIDInfo xmlns="http://ecgridos.net/">
+<UserIDInfo xmlns="https://os.ecgrid.io/">
   <UserID>int</UserID>
   <LoginName>string</LoginName>
   <RecoveryQuestion>string</RecoveryQuestion>

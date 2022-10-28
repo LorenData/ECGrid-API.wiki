@@ -5,13 +5,14 @@
 Gets the default ECGridID for a mailbox.
 
 ```C#
- public ECGridIDInfo TPGetMailboxDefault(string SessionID, int NetworkID, int MailboxID)
+  public int TPGetMailboxDefault(string SessionID,
+                                 int NetworkID,
+                                 int MailboxID)
 ```
 
 ***
 
-## Parameters:
-
+## Parameters
   * [SessionID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#sessionid) - String - GUID
   * [NetworkID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#networkid) - Integer
   * [MailboxID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#mailboxid) - Integer
@@ -20,11 +21,7 @@ Gets the default ECGridID for a mailbox.
 
 ## Returns
 
-   [ECGridIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/ECGridIDInfo)
-
-***
-
-## Remarks
+   int
 
 ***
 
@@ -67,21 +64,21 @@ catch (Exception ex){ Console.WriteLine("Unhandled Exception: " + ex.ToString())
 
 ***
 
-## SOAP 1.1 
+## SOAP 1.1
 
-The following is a sample SOAP 1.1 request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample SOAP 1.1 request and response.  The placeholders shown need to be replaced with actual values.
 
 ```XML
-POST /v3.2/prod/ecgridos.asmx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: text/xml; charset=utf-8
 Content-Length: length
-SOAPAction: "http://ecgridos.net/TPGetMailboxDefault"
+SOAPAction: "https://os.ecgrid.io/TPGetMailboxDefault"
 
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <TPGetMailboxDefault xmlns="http://ecgridos.net/">
+    <TPGetMailboxDefault xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
       <NetworkID>int</NetworkID>
       <MailboxID>int</MailboxID>
@@ -98,7 +95,7 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <TPGetMailboxDefaultResponse xmlns="http://ecgridos.net/">
+    <TPGetMailboxDefaultResponse xmlns="https://os.ecgrid.io/">
       <TPGetMailboxDefaultResult>
         <ECGridID>int</ECGridID>
         <NetworkID>int</NetworkID>
@@ -146,28 +143,39 @@ Content-Length: length
           <LastTraffic>dateTime</LastTraffic>
           <RoutingGroup>ProductionA or ProductionB or Migration1 or Migration2 or NetOpsOnly1 or NetOpsOnly2 or ManagedFileTransfer or SuperHub or Test or Suspense1 or Suspense2 or Suspense3</RoutingGroup>
         </OwnerInfo>
+        <Config>
+          <InBoxTimeout>short</InBoxTimeout>
+          <SegTerm>unsignedByte</SegTerm>
+          <ElmSep>unsignedByte</ElmSep>
+          <SubElmSep>unsignedByte</SubElmSep>
+          <EBCDICFilter>short</EBCDICFilter>
+          <FTPasciiFilter>boolean</FTPasciiFilter>
+          <LowPassFilter>boolean</LowPassFilter>
+          <MailbagPassThrough>boolean</MailbagPassThrough>
+          <DeleteOnDownload>boolean</DeleteOnDownload>
+          <StripDirectedEnvelope>boolean</StripDirectedEnvelope>
+        </Config>
       </TPGetMailboxDefaultResult>
     </TPGetMailboxDefaultResponse>
   </soap:Body>
 </soap:Envelope>
 ```
-
 ***
 
 ## SOAP 1.2
 
-The following is a sample SOAP 1.2 request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample SOAP 1.2 request and response.  The placeholders shown need to be replaced with actual values.
 
 ```XML
-POST /v3.2/prod/ecgridos.asmx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: application/soap+xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <TPGetMailboxDefault xmlns="http://ecgridos.net/">
+    <TPGetMailboxDefault xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
       <NetworkID>int</NetworkID>
       <MailboxID>int</MailboxID>
@@ -184,7 +192,7 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <TPGetMailboxDefaultResponse xmlns="http://ecgridos.net/">
+    <TPGetMailboxDefaultResponse xmlns="https://os.ecgrid.io/">
       <TPGetMailboxDefaultResult>
         <ECGridID>int</ECGridID>
         <NetworkID>int</NetworkID>
@@ -232,21 +240,33 @@ Content-Length: length
           <LastTraffic>dateTime</LastTraffic>
           <RoutingGroup>ProductionA or ProductionB or Migration1 or Migration2 or NetOpsOnly1 or NetOpsOnly2 or ManagedFileTransfer or SuperHub or Test or Suspense1 or Suspense2 or Suspense3</RoutingGroup>
         </OwnerInfo>
+        <Config>
+          <InBoxTimeout>short</InBoxTimeout>
+          <SegTerm>unsignedByte</SegTerm>
+          <ElmSep>unsignedByte</ElmSep>
+          <SubElmSep>unsignedByte</SubElmSep>
+          <EBCDICFilter>short</EBCDICFilter>
+          <FTPasciiFilter>boolean</FTPasciiFilter>
+          <LowPassFilter>boolean</LowPassFilter>
+          <MailbagPassThrough>boolean</MailbagPassThrough>
+          <DeleteOnDownload>boolean</DeleteOnDownload>
+          <StripDirectedEnvelope>boolean</StripDirectedEnvelope>
+        </Config>
       </TPGetMailboxDefaultResult>
     </TPGetMailboxDefaultResponse>
   </soap12:Body>
 </soap12:Envelope>
 ```
-
 ***
 
 ## HTTP GET
 
-The following is a sample HTTP GET request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample HTTP GET request and response.  The placeholders shown need to be replaced with actual values.
 
 ```HTTP
-GET /v3.2/prod/ecgridos.asmx/TPGetMailboxDefault?SessionID=string&NetworkID=string&MailboxID=string HTTP/1.1
-Host: ecgridos.net
+GET /v4.1/prod/ECGridOS.asmx/TPGetMailboxDefault?SessionID=string&NetworkID=string&MailboxID=string HTTP/1.1
+Host: os.ecgrid.io
+
 ```
 
 ```XML
@@ -255,7 +275,7 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<ECGridIDInfo xmlns="http://ecgridos.net/">
+<ECGridIDInfo xmlns="https://os.ecgrid.io/">
   <ECGridID>int</ECGridID>
   <NetworkID>int</NetworkID>
   <NetworkName>string</NetworkName>
@@ -302,18 +322,29 @@ Content-Length: length
     <LastTraffic>dateTime</LastTraffic>
     <RoutingGroup>ProductionA or ProductionB or Migration1 or Migration2 or NetOpsOnly1 or NetOpsOnly2 or ManagedFileTransfer or SuperHub or Test or Suspense1 or Suspense2 or Suspense3</RoutingGroup>
   </OwnerInfo>
+  <Config>
+    <InBoxTimeout>short</InBoxTimeout>
+    <SegTerm>unsignedByte</SegTerm>
+    <ElmSep>unsignedByte</ElmSep>
+    <SubElmSep>unsignedByte</SubElmSep>
+    <EBCDICFilter>short</EBCDICFilter>
+    <FTPasciiFilter>boolean</FTPasciiFilter>
+    <LowPassFilter>boolean</LowPassFilter>
+    <MailbagPassThrough>boolean</MailbagPassThrough>
+    <DeleteOnDownload>boolean</DeleteOnDownload>
+    <StripDirectedEnvelope>boolean</StripDirectedEnvelope>
+  </Config>
 </ECGridIDInfo>
 ```
-
 ***
 
 ## HTTP POST
 
-The following is a sample HTTP POST request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample HTTP POST request and response.  The placeholders shown need to be replaced with actual values.
 
 ```HTTP
-POST /v3.2/prod/ecgridos.asmx/TPGetMailboxDefault HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx/TPGetMailboxDefault HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: application/x-www-form-urlencoded
 Content-Length: length
 
@@ -326,7 +357,7 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<ECGridIDInfo xmlns="http://ecgridos.net/">
+<ECGridIDInfo xmlns="https://os.ecgrid.io/">
   <ECGridID>int</ECGridID>
   <NetworkID>int</NetworkID>
   <NetworkName>string</NetworkName>
@@ -373,6 +404,18 @@ Content-Length: length
     <LastTraffic>dateTime</LastTraffic>
     <RoutingGroup>ProductionA or ProductionB or Migration1 or Migration2 or NetOpsOnly1 or NetOpsOnly2 or ManagedFileTransfer or SuperHub or Test or Suspense1 or Suspense2 or Suspense3</RoutingGroup>
   </OwnerInfo>
+  <Config>
+    <InBoxTimeout>short</InBoxTimeout>
+    <SegTerm>unsignedByte</SegTerm>
+    <ElmSep>unsignedByte</ElmSep>
+    <SubElmSep>unsignedByte</SubElmSep>
+    <EBCDICFilter>short</EBCDICFilter>
+    <FTPasciiFilter>boolean</FTPasciiFilter>
+    <LowPassFilter>boolean</LowPassFilter>
+    <MailbagPassThrough>boolean</MailbagPassThrough>
+    <DeleteOnDownload>boolean</DeleteOnDownload>
+    <StripDirectedEnvelope>boolean</StripDirectedEnvelope>
+  </Config>
 </ECGridIDInfo>
 ```
 

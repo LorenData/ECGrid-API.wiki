@@ -5,32 +5,27 @@
 Update an ECGridID entry's EMail Address for Data.
 
 ```C#
- public bool TPUpdateDataEMail(string SessionID, 
-                               int ECGridID, 
-                               EMailSystem EMailSystem, 
-                               string DataEMail, 
-                               EMailPayload PayloadPosition)
+  public boolean TPUpdateDataEMail(string SessionID,
+                                   int ECGridID,
+                                   EMailSystem EMailSystem,
+                                   string DataEMail,
+                                   EMailPayload PayloadPosition)
 ```
 
 ***
 
-## Parameters:
-
+## Parameters
   * [SessionID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#sessionid) - String - GUID
   * [ECGridID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#ecgridid) - Integer
-  * [EMailSystem](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#emailsystem) - Short ENUM
+  * [EMailSystem](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#emailsystem) - EMailSystem
   * [DataEMail](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#dataemail) - String
-  * [PayloadPosition](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#payloadposition) - Short ENUM
+  * [PayloadPosition](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#payloadposition) - EMailPayload
 
 ***
 
 ## Returns
 
-   True if successful, false on failure. - Boolean
-
-***
-
-## Remarks
+   boolean
 
 ***
 
@@ -68,21 +63,21 @@ catch (Exception ex){ Console.WriteLine("Unhandled Exception: " + ex.ToString())
 
 ***
 
-## SOAP 1.1 
+## SOAP 1.1
 
-The following is a sample SOAP 1.1 request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample SOAP 1.1 request and response.  The placeholders shown need to be replaced with actual values.
 
 ```XML
-POST /v3.2/prod/ecgridos.asmx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: text/xml; charset=utf-8
 Content-Length: length
-SOAPAction: "http://ecgridos.net/TPUpdateDataEMail"
+SOAPAction: "https://os.ecgrid.io/TPUpdateDataEMail"
 
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <TPUpdateDataEMail xmlns="http://ecgridos.net/">
+    <TPUpdateDataEMail xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
       <ECGridID>int</ECGridID>
       <EMailSystem>smtp or x400</EMailSystem>
@@ -101,29 +96,28 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <TPUpdateDataEMailResponse xmlns="http://ecgridos.net/">
+    <TPUpdateDataEMailResponse xmlns="https://os.ecgrid.io/">
       <TPUpdateDataEMailResult>boolean</TPUpdateDataEMailResult>
     </TPUpdateDataEMailResponse>
   </soap:Body>
 </soap:Envelope>
 ```
-
 ***
 
 ## SOAP 1.2
 
-The following is a sample SOAP 1.2 request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample SOAP 1.2 request and response.  The placeholders shown need to be replaced with actual values.
 
 ```XML
-POST /v3.2/prod/ecgridos.asmx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: application/soap+xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <TPUpdateDataEMail xmlns="http://ecgridos.net/">
+    <TPUpdateDataEMail xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
       <ECGridID>int</ECGridID>
       <EMailSystem>smtp or x400</EMailSystem>
@@ -142,22 +136,22 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <TPUpdateDataEMailResponse xmlns="http://ecgridos.net/">
+    <TPUpdateDataEMailResponse xmlns="https://os.ecgrid.io/">
       <TPUpdateDataEMailResult>boolean</TPUpdateDataEMailResult>
     </TPUpdateDataEMailResponse>
   </soap12:Body>
 </soap12:Envelope>
 ```
-
 ***
 
 ## HTTP GET
 
-The following is a sample HTTP GET request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample HTTP GET request and response.  The placeholders shown need to be replaced with actual values.
 
 ```HTTP
-GET /v3.2/prod/ecgridos.asmx/TPUpdateDataEMail?SessionID=string&ECGridID=string&EMailSystem=string&DataEMail=string&PayloadPosition=string HTTP/1.1
-Host: ecgridos.net
+GET /v4.1/prod/ECGridOS.asmx/TPUpdateDataEMail?SessionID=string&ECGridID=string&EMailSystem=string&DataEMail=string&PayloadPosition=string HTTP/1.1
+Host: os.ecgrid.io
+
 ```
 
 ```XML
@@ -166,18 +160,17 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<boolean xmlns="http://ecgridos.net/">boolean</boolean>
+<boolean xmlns="https://os.ecgrid.io/">boolean</boolean>
 ```
-
 ***
 
 ## HTTP POST
 
-The following is a sample HTTP POST request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample HTTP POST request and response.  The placeholders shown need to be replaced with actual values.
 
 ```HTTP
-POST /v3.2/prod/ecgridos.asmx/TPUpdateDataEMail HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx/TPUpdateDataEMail HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: application/x-www-form-urlencoded
 Content-Length: length
 
@@ -190,7 +183,7 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<boolean xmlns="http://ecgridos.net/">boolean</boolean>
+<boolean xmlns="https://os.ecgrid.io/">boolean</boolean>
 ```
 
 ***

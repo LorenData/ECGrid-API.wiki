@@ -5,22 +5,23 @@
 Move a single Trading Partner ID from a Network/Mailbox to the Session Network/Mailbox.
 
 ```C#
- public int TPMove(string SessionID, int ECGridID, DateTime MoveDateTime)
+  public int TPMove(string SessionID,
+                    int ECGridID,
+                    dateTime MoveDateTime)
 ```
 
 ***
 
-## Parameters:
-
+## Parameters
   * [SessionID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#sessionid) - String - GUID
   * [ECGridID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#ecgridid) - Integer
-  * [MoveDateTime](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#movedatetime) - DateTime
+  * [MoveDateTime](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#movedatetime) - System.DateTime
 
 ***
 
 ## Returns
 
-   ECGrid ID on the Session Network/Mailbox - Integer
+   int
 
 ***
 
@@ -70,21 +71,21 @@ catch (Exception ex){ Console.WriteLine("Unhandled Exception: " + ex.ToString())
 
 ***
 
-## SOAP 1.1 
+## SOAP 1.1
 
-The following is a sample SOAP 1.1 request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample SOAP 1.1 request and response.  The placeholders shown need to be replaced with actual values.
 
 ```XML
-POST /v3.2/prod/ecgridos.asmx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: text/xml; charset=utf-8
 Content-Length: length
-SOAPAction: "http://ecgridos.net/TPMove"
+SOAPAction: "https://os.ecgrid.io/TPMove"
 
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <TPMove xmlns="http://ecgridos.net/">
+    <TPMove xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
       <ECGridID>int</ECGridID>
       <MoveDateTime>dateTime</MoveDateTime>
@@ -101,29 +102,28 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <TPMoveResponse xmlns="http://ecgridos.net/">
+    <TPMoveResponse xmlns="https://os.ecgrid.io/">
       <TPMoveResult>int</TPMoveResult>
     </TPMoveResponse>
   </soap:Body>
 </soap:Envelope>
 ```
-
 ***
 
 ## SOAP 1.2
 
-The following is a sample SOAP 1.2 request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample SOAP 1.2 request and response.  The placeholders shown need to be replaced with actual values.
 
 ```XML
-POST /v3.2/prod/ecgridos.asmx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: application/soap+xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <TPMove xmlns="http://ecgridos.net/">
+    <TPMove xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
       <ECGridID>int</ECGridID>
       <MoveDateTime>dateTime</MoveDateTime>
@@ -140,22 +140,22 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <TPMoveResponse xmlns="http://ecgridos.net/">
+    <TPMoveResponse xmlns="https://os.ecgrid.io/">
       <TPMoveResult>int</TPMoveResult>
     </TPMoveResponse>
   </soap12:Body>
 </soap12:Envelope>
 ```
-
 ***
 
 ## HTTP GET
 
-The following is a sample HTTP GET request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample HTTP GET request and response.  The placeholders shown need to be replaced with actual values.
 
 ```HTTP
-GET /v3.2/prod/ecgridos.asmx/TPMove?SessionID=string&ECGridID=string&MoveDateTime=string HTTP/1.1
-Host: ecgridos.net
+GET /v4.1/prod/ECGridOS.asmx/TPMove?SessionID=string&ECGridID=string&MoveDateTime=string HTTP/1.1
+Host: os.ecgrid.io
+
 ```
 
 ```XML
@@ -164,18 +164,17 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<int xmlns="http://ecgridos.net/">int</int>
+<int xmlns="https://os.ecgrid.io/">int</int>
 ```
-
 ***
 
 ## HTTP POST
 
-The following is a sample HTTP POST request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample HTTP POST request and response.  The placeholders shown need to be replaced with actual values.
 
 ```HTTP
-POST /v3.2/prod/ecgridos.asmx/TPMove HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx/TPMove HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: application/x-www-form-urlencoded
 Content-Length: length
 
@@ -188,7 +187,7 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<int xmlns="http://ecgridos.net/">int</int>
+<int xmlns="https://os.ecgrid.io/">int</int>
 ```
 
 ***

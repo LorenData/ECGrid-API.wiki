@@ -2,17 +2,16 @@
 
 ***
 
-Details for a specific Network with Log.
-
+Details for a specific Network wtih Log.
 
 ```C#
- public NetworkIDInfo NetworkInfoWithLog(string SessionID, int NetworkID)
+  public int NetworkInfoWithLog(string SessionID,
+                                int NetworkID)
 ```
 
 ***
 
-## Parameters:
-
+## Parameters
   * [SessionID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#sessionid) - String - GUID
   * [NetworkID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#networkid) - Integer
 
@@ -20,7 +19,7 @@ Details for a specific Network with Log.
 
 ## Returns
 
-   [NetworkIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/NetworkIDInfo)
+   int
 
 ***
 
@@ -68,21 +67,21 @@ catch (Exception ex){ Console.WriteLine("Unhandled Exception: " + ex.ToString())
 
 ***
 
-## SOAP 1.1 
+## SOAP 1.1
 
-The following is a sample SOAP 1.1 request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample SOAP 1.1 request and response.  The placeholders shown need to be replaced with actual values.
 
 ```XML
-POST /v3.2/prod/ecgridos.asmx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: text/xml; charset=utf-8
 Content-Length: length
-SOAPAction: "http://ecgridos.net/NetworkInfoWithLog"
+SOAPAction: "https://os.ecgrid.io/NetworkInfoWithLog"
 
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <NetworkInfoWithLog xmlns="http://ecgridos.net/">
+    <NetworkInfoWithLog xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
       <NetworkID>int</NetworkID>
     </NetworkInfoWithLog>
@@ -98,7 +97,7 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <NetworkInfoWithLogResponse xmlns="http://ecgridos.net/">
+    <NetworkInfoWithLogResponse xmlns="https://os.ecgrid.io/">
       <NetworkInfoWithLogResult>
         <NetworkID>int</NetworkID>
         <Name>string</Name>
@@ -148,7 +147,7 @@ Content-Length: length
             <SegTerm>unsignedByte</SegTerm>
             <ElmSep>unsignedByte</ElmSep>
             <SubElmSep>unsignedByte</SubElmSep>
-            <EBCDICFilter>boolean</EBCDICFilter>
+            <EBCDICFilter>short</EBCDICFilter>
             <FTPasciiFilter>boolean</FTPasciiFilter>
             <LowPassFilter>boolean</LowPassFilter>
             <MailbagPassThrough>boolean</MailbagPassThrough>
@@ -189,7 +188,16 @@ Content-Length: length
           <AliasMailboxID>int</AliasMailboxID>
           <InBoxPattern>string</InBoxPattern>
           <OutBoxPattern>string</OutBoxPattern>
-          <X1256>boolean</X1256>
+          <x1256>
+            <passwordFrom>string</passwordFrom>
+            <passwordTo>string</passwordTo>
+            <qualifierFrom>string</qualifierFrom>
+            <idFrom>string</idFrom>
+            <qualifierTo>string</qualifierTo>
+            <idTo>string</idTo>
+            <version>string</version>
+            <production>boolean</production>
+          </x1256>
           <ArchiveDaysInternal>short</ArchiveDaysInternal>
           <ArchiveDaysExternal>short</ArchiveDaysExternal>
           <MaxBatch>short</MaxBatch>
@@ -202,7 +210,7 @@ Content-Length: length
             <Frequency>short</Frequency>
             <MinimumPolling>short</MinimumPolling>
             <Handshake>Push or Pull or PushPull</Handshake>
-            <CommChannel>none or ftp or sftp or as2 or http or oftp or x400 or gisb or rnif or undefined</CommChannel>
+            <CommChannel>none or ftp or sftp or as2 or http or oftp or x400 or gisb or rnif or cxml or undefined</CommChannel>
             <Connection>Internet or VPN or Dial or Other</Connection>
           </Gateway>
           <VPN>
@@ -238,23 +246,22 @@ Content-Length: length
   </soap:Body>
 </soap:Envelope>
 ```
-
 ***
 
 ## SOAP 1.2
 
-The following is a sample SOAP 1.2 request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample SOAP 1.2 request and response.  The placeholders shown need to be replaced with actual values.
 
 ```XML
-POST /v3.2/prod/ecgridos.asmx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: application/soap+xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <NetworkInfoWithLog xmlns="http://ecgridos.net/">
+    <NetworkInfoWithLog xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
       <NetworkID>int</NetworkID>
     </NetworkInfoWithLog>
@@ -270,7 +277,7 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <NetworkInfoWithLogResponse xmlns="http://ecgridos.net/">
+    <NetworkInfoWithLogResponse xmlns="https://os.ecgrid.io/">
       <NetworkInfoWithLogResult>
         <NetworkID>int</NetworkID>
         <Name>string</Name>
@@ -320,7 +327,7 @@ Content-Length: length
             <SegTerm>unsignedByte</SegTerm>
             <ElmSep>unsignedByte</ElmSep>
             <SubElmSep>unsignedByte</SubElmSep>
-            <EBCDICFilter>boolean</EBCDICFilter>
+            <EBCDICFilter>short</EBCDICFilter>
             <FTPasciiFilter>boolean</FTPasciiFilter>
             <LowPassFilter>boolean</LowPassFilter>
             <MailbagPassThrough>boolean</MailbagPassThrough>
@@ -361,7 +368,16 @@ Content-Length: length
           <AliasMailboxID>int</AliasMailboxID>
           <InBoxPattern>string</InBoxPattern>
           <OutBoxPattern>string</OutBoxPattern>
-          <X1256>boolean</X1256>
+          <x1256>
+            <passwordFrom>string</passwordFrom>
+            <passwordTo>string</passwordTo>
+            <qualifierFrom>string</qualifierFrom>
+            <idFrom>string</idFrom>
+            <qualifierTo>string</qualifierTo>
+            <idTo>string</idTo>
+            <version>string</version>
+            <production>boolean</production>
+          </x1256>
           <ArchiveDaysInternal>short</ArchiveDaysInternal>
           <ArchiveDaysExternal>short</ArchiveDaysExternal>
           <MaxBatch>short</MaxBatch>
@@ -374,7 +390,7 @@ Content-Length: length
             <Frequency>short</Frequency>
             <MinimumPolling>short</MinimumPolling>
             <Handshake>Push or Pull or PushPull</Handshake>
-            <CommChannel>none or ftp or sftp or as2 or http or oftp or x400 or gisb or rnif or undefined</CommChannel>
+            <CommChannel>none or ftp or sftp or as2 or http or oftp or x400 or gisb or rnif or cxml or undefined</CommChannel>
             <Connection>Internet or VPN or Dial or Other</Connection>
           </Gateway>
           <VPN>
@@ -410,16 +426,16 @@ Content-Length: length
   </soap12:Body>
 </soap12:Envelope>
 ```
-
 ***
 
 ## HTTP GET
 
-The following is a sample HTTP GET request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample HTTP GET request and response.  The placeholders shown need to be replaced with actual values.
 
 ```HTTP
-GET /v3.2/prod/ecgridos.asmx/NetworkInfoWithLog?SessionID=string&NetworkID=string HTTP/1.1
-Host: ecgridos.net
+GET /v4.1/prod/ECGridOS.asmx/NetworkInfoWithLog?SessionID=string&NetworkID=string HTTP/1.1
+Host: os.ecgrid.io
+
 ```
 
 ```XML
@@ -428,7 +444,7 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<NetworkIDInfo xmlns="http://ecgridos.net/">
+<NetworkIDInfo xmlns="https://os.ecgrid.io/">
   <NetworkID>int</NetworkID>
   <Name>string</Name>
   <Location>string</Location>
@@ -477,7 +493,7 @@ Content-Length: length
       <SegTerm>unsignedByte</SegTerm>
       <ElmSep>unsignedByte</ElmSep>
       <SubElmSep>unsignedByte</SubElmSep>
-      <EBCDICFilter>boolean</EBCDICFilter>
+      <EBCDICFilter>short</EBCDICFilter>
       <FTPasciiFilter>boolean</FTPasciiFilter>
       <LowPassFilter>boolean</LowPassFilter>
       <MailbagPassThrough>boolean</MailbagPassThrough>
@@ -518,7 +534,16 @@ Content-Length: length
     <AliasMailboxID>int</AliasMailboxID>
     <InBoxPattern>string</InBoxPattern>
     <OutBoxPattern>string</OutBoxPattern>
-    <X1256>boolean</X1256>
+    <x1256>
+      <passwordFrom>string</passwordFrom>
+      <passwordTo>string</passwordTo>
+      <qualifierFrom>string</qualifierFrom>
+      <idFrom>string</idFrom>
+      <qualifierTo>string</qualifierTo>
+      <idTo>string</idTo>
+      <version>string</version>
+      <production>boolean</production>
+    </x1256>
     <ArchiveDaysInternal>short</ArchiveDaysInternal>
     <ArchiveDaysExternal>short</ArchiveDaysExternal>
     <MaxBatch>short</MaxBatch>
@@ -531,7 +556,7 @@ Content-Length: length
       <Frequency>short</Frequency>
       <MinimumPolling>short</MinimumPolling>
       <Handshake>Push or Pull or PushPull</Handshake>
-      <CommChannel>none or ftp or sftp or as2 or http or oftp or x400 or gisb or rnif or undefined</CommChannel>
+      <CommChannel>none or ftp or sftp or as2 or http or oftp or x400 or gisb or rnif or cxml or undefined</CommChannel>
       <Connection>Internet or VPN or Dial or Other</Connection>
     </Gateway>
     <VPN>
@@ -573,16 +598,15 @@ Content-Length: length
   </NetOpsInfo>
 </NetworkIDInfo>
 ```
-
 ***
 
 ## HTTP POST
 
-The following is a sample HTTP POST request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample HTTP POST request and response.  The placeholders shown need to be replaced with actual values.
 
 ```HTTP
-POST /v3.2/prod/ecgridos.asmx/NetworkInfoWithLog HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx/NetworkInfoWithLog HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: application/x-www-form-urlencoded
 Content-Length: length
 
@@ -595,7 +619,7 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<NetworkIDInfo xmlns="http://ecgridos.net/">
+<NetworkIDInfo xmlns="https://os.ecgrid.io/">
   <NetworkID>int</NetworkID>
   <Name>string</Name>
   <Location>string</Location>
@@ -644,7 +668,7 @@ Content-Length: length
       <SegTerm>unsignedByte</SegTerm>
       <ElmSep>unsignedByte</ElmSep>
       <SubElmSep>unsignedByte</SubElmSep>
-      <EBCDICFilter>boolean</EBCDICFilter>
+      <EBCDICFilter>short</EBCDICFilter>
       <FTPasciiFilter>boolean</FTPasciiFilter>
       <LowPassFilter>boolean</LowPassFilter>
       <MailbagPassThrough>boolean</MailbagPassThrough>
@@ -685,7 +709,16 @@ Content-Length: length
     <AliasMailboxID>int</AliasMailboxID>
     <InBoxPattern>string</InBoxPattern>
     <OutBoxPattern>string</OutBoxPattern>
-    <X1256>boolean</X1256>
+    <x1256>
+      <passwordFrom>string</passwordFrom>
+      <passwordTo>string</passwordTo>
+      <qualifierFrom>string</qualifierFrom>
+      <idFrom>string</idFrom>
+      <qualifierTo>string</qualifierTo>
+      <idTo>string</idTo>
+      <version>string</version>
+      <production>boolean</production>
+    </x1256>
     <ArchiveDaysInternal>short</ArchiveDaysInternal>
     <ArchiveDaysExternal>short</ArchiveDaysExternal>
     <MaxBatch>short</MaxBatch>
@@ -698,7 +731,7 @@ Content-Length: length
       <Frequency>short</Frequency>
       <MinimumPolling>short</MinimumPolling>
       <Handshake>Push or Pull or PushPull</Handshake>
-      <CommChannel>none or ftp or sftp or as2 or http or oftp or x400 or gisb or rnif or undefined</CommChannel>
+      <CommChannel>none or ftp or sftp or as2 or http or oftp or x400 or gisb or rnif or cxml or undefined</CommChannel>
       <Connection>Internet or VPN or Dial or Other</Connection>
     </Gateway>
     <VPN>

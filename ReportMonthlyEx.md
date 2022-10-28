@@ -5,28 +5,27 @@
 Selected Monthly Report for a specified Network/Mailbox.
 
 ```C#
- public DataSet ReportMonthlyEx(string SessionID, 
-                                int NetworkID, 
-                                int MailboxID, 
-                                short Report, 
-                                System.DateTime Month)
+  public DataSet ReportMonthlyEx(string SessionID,
+                                 int NetworkID,
+                                 int MailboxID,
+                                 short Report,
+                                 dateTime Month)
 ```
 
 ***
 
-## Parameters:
-
+## Parameters
   * [SessionID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#sessionid) - String - GUID
   * [NetworkID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#networkid) - Integer
   * [MailboxID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#mailboxid) - Integer
   * [Report](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#report) - Short
-  * [Month](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#month) - DateTime
+  * [Month](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#month) - System.DateTime
 
 ***
 
 ## Returns
 
-   Report Stats - DataSet
+   [DataSet](https://github.com/LorenData/ECGridOS_API/wiki/DataSet)
 
 ***
 
@@ -93,21 +92,21 @@ catch (Exception ex){ Console.WriteLine("Unhandled Exception: " + ex.ToString())
 
 ***
 
-## SOAP 1.1 
+## SOAP 1.1
 
-The following is a sample SOAP 1.1 request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample SOAP 1.1 request and response.  The placeholders shown need to be replaced with actual values.
 
 ```XML
-POST /v3.2/prod/ecgridos.asmx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: text/xml; charset=utf-8
 Content-Length: length
-SOAPAction: "http://ecgridos.net/ReportMonthlyEx"
+SOAPAction: "https://os.ecgrid.io/ReportMonthlyEx"
 
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <ReportMonthlyEx xmlns="http://ecgridos.net/">
+    <ReportMonthlyEx xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
       <NetworkID>int</NetworkID>
       <MailboxID>int</MailboxID>
@@ -126,30 +125,29 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <ReportMonthlyExResponse xmlns="http://ecgridos.net/">
+    <ReportMonthlyExResponse xmlns="https://os.ecgrid.io/">
       <ReportMonthlyExResult>
         <xsd:schema>schema</xsd:schema>xml</ReportMonthlyExResult>
     </ReportMonthlyExResponse>
   </soap:Body>
 </soap:Envelope>
 ```
-
 ***
 
 ## SOAP 1.2
 
-The following is a sample SOAP 1.2 request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample SOAP 1.2 request and response.  The placeholders shown need to be replaced with actual values.
 
 ```XML
-POST /v3.2/prod/ecgridos.asmx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: application/soap+xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <ReportMonthlyEx xmlns="http://ecgridos.net/">
+    <ReportMonthlyEx xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
       <NetworkID>int</NetworkID>
       <MailboxID>int</MailboxID>
@@ -168,23 +166,23 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <ReportMonthlyExResponse xmlns="http://ecgridos.net/">
+    <ReportMonthlyExResponse xmlns="https://os.ecgrid.io/">
       <ReportMonthlyExResult>
         <xsd:schema>schema</xsd:schema>xml</ReportMonthlyExResult>
     </ReportMonthlyExResponse>
   </soap12:Body>
 </soap12:Envelope>
 ```
-
 ***
 
 ## HTTP GET
 
-The following is a sample HTTP GET request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample HTTP GET request and response.  The placeholders shown need to be replaced with actual values.
 
 ```HTTP
-GET /v3.2/prod/ecgridos.asmx/ReportMonthlyEx?SessionID=string&NetworkID=string&MailboxID=string&Report=string&Month=string HTTP/1.1
-Host: ecgridos.net
+GET /v4.1/prod/ECGridOS.asmx/ReportMonthlyEx?SessionID=string&NetworkID=string&MailboxID=string&Report=string&Month=string HTTP/1.1
+Host: os.ecgrid.io
+
 ```
 
 ```XML
@@ -193,19 +191,18 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<DataSet xmlns="http://ecgridos.net/">
+<DataSet xmlns="https://os.ecgrid.io/">
   <schema xmlns="http://www.w3.org/2001/XMLSchema">schema</schema>xml</DataSet>
 ```
-
 ***
 
 ## HTTP POST
 
-The following is a sample HTTP POST request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample HTTP POST request and response.  The placeholders shown need to be replaced with actual values.
 
 ```HTTP
-POST /v3.2/prod/ecgridos.asmx/ReportMonthlyEx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx/ReportMonthlyEx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: application/x-www-form-urlencoded
 Content-Length: length
 
@@ -218,7 +215,7 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<DataSet xmlns="http://ecgridos.net/">
+<DataSet xmlns="https://os.ecgrid.io/">
   <schema xmlns="http://www.w3.org/2001/XMLSchema">schema</schema>xml</DataSet>
 ```
 

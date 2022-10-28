@@ -2,22 +2,20 @@
 
 ***
 
-List of Carbon Copy configurations for the Session Network/Mailbox.
+List of Carbon Copy configurations for a specified Network/Mailbox.
 
 ```C#
-public CarbonCopyIDInfo[] CarbonCopyListEx(
-                               string SessionID, 
-                               int NetworkID,
-                               int MailboxID,
-                               int ECGridIDFrom, 
-                               int ECGridIDTo, 
-                               bool ShowInactive)
+  public CarbonCopyIDInfo[] CarbonCopyListEx(string SessionID,
+                                             int NetworkID,
+                                             int MailboxID,
+                                             int ECGridIDFrom,
+                                             int ECGridIDTo,
+                                             boolean ShowInactive)
 ```
 
 ***
 
-## Parameters:
-
+## Parameters
   * [SessionID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#sessionid) - String - GUID
   * [NetworkID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#networkid) - Integer
   * [MailboxID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#mailboxid) - Integer
@@ -29,7 +27,7 @@ public CarbonCopyIDInfo[] CarbonCopyListEx(
 
 ## Returns
 
-   [CarbonCopyIDInfo[]](https://github.com/LorenData/ECGridOS_API/wiki/CarbonCopyIDInfo) Collection
+   [CarbonCopyIDInfo[]](https://github.com/LorenData/ECGridOS_API/wiki/CarbonCopyIDInfo)
 
 ***
 
@@ -87,21 +85,21 @@ catch (Exception ex){ Console.WriteLine("Unhandled Exception: " + ex.ToString())
 
 ***
 
-## SOAP 1.1 
+## SOAP 1.1
 
-The following is a sample SOAP 1.1 request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample SOAP 1.1 request and response.  The placeholders shown need to be replaced with actual values.
 
 ```XML
-POST /v3.2/prod/ecgridos.asmx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: text/xml; charset=utf-8
 Content-Length: length
-SOAPAction: "http://ecgridos.net/CarbonCopyListEx"
+SOAPAction: "https://os.ecgrid.io/CarbonCopyListEx"
 
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <CarbonCopyListEx xmlns="http://ecgridos.net/">
+    <CarbonCopyListEx xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
       <NetworkID>int</NetworkID>
       <MailboxID>int</MailboxID>
@@ -121,7 +119,7 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <CarbonCopyListExResponse xmlns="http://ecgridos.net/">
+    <CarbonCopyListExResponse xmlns="https://os.ecgrid.io/">
       <CarbonCopyListExResult>
         <CarbonCopyIDInfo>
           <CarbonCopyID>int</CarbonCopyID>
@@ -145,6 +143,7 @@ Content-Length: length
             <UseType>Undefined or Test or Production or TestAndProduction</UseType>
             <Owner xsi:nil="true" />
             <OwnerInfo xsi:nil="true" />
+            <Config xsi:nil="true" />
           </OriginalFrom>
           <OriginalTo>
             <ECGridID>int</ECGridID>
@@ -161,6 +160,7 @@ Content-Length: length
             <UseType>Undefined or Test or Production or TestAndProduction</UseType>
             <Owner xsi:nil="true" />
             <OwnerInfo xsi:nil="true" />
+            <Config xsi:nil="true" />
           </OriginalTo>
           <CCFrom>
             <ECGridID>int</ECGridID>
@@ -177,6 +177,7 @@ Content-Length: length
             <UseType>Undefined or Test or Production or TestAndProduction</UseType>
             <Owner xsi:nil="true" />
             <OwnerInfo xsi:nil="true" />
+            <Config xsi:nil="true" />
           </CCFrom>
           <CCTo>
             <ECGridID>int</ECGridID>
@@ -193,7 +194,10 @@ Content-Length: length
             <UseType>Undefined or Test or Production or TestAndProduction</UseType>
             <Owner xsi:nil="true" />
             <OwnerInfo xsi:nil="true" />
+            <Config xsi:nil="true" />
           </CCTo>
+          <GSFrom>string</GSFrom>
+          <GSTo>string</GSTo>
           <TransactionSet>string</TransactionSet>
         </CarbonCopyIDInfo>
         <CarbonCopyIDInfo>
@@ -218,6 +222,7 @@ Content-Length: length
             <UseType>Undefined or Test or Production or TestAndProduction</UseType>
             <Owner xsi:nil="true" />
             <OwnerInfo xsi:nil="true" />
+            <Config xsi:nil="true" />
           </OriginalFrom>
           <OriginalTo>
             <ECGridID>int</ECGridID>
@@ -234,6 +239,7 @@ Content-Length: length
             <UseType>Undefined or Test or Production or TestAndProduction</UseType>
             <Owner xsi:nil="true" />
             <OwnerInfo xsi:nil="true" />
+            <Config xsi:nil="true" />
           </OriginalTo>
           <CCFrom>
             <ECGridID>int</ECGridID>
@@ -250,6 +256,7 @@ Content-Length: length
             <UseType>Undefined or Test or Production or TestAndProduction</UseType>
             <Owner xsi:nil="true" />
             <OwnerInfo xsi:nil="true" />
+            <Config xsi:nil="true" />
           </CCFrom>
           <CCTo>
             <ECGridID>int</ECGridID>
@@ -266,7 +273,10 @@ Content-Length: length
             <UseType>Undefined or Test or Production or TestAndProduction</UseType>
             <Owner xsi:nil="true" />
             <OwnerInfo xsi:nil="true" />
+            <Config xsi:nil="true" />
           </CCTo>
+          <GSFrom>string</GSFrom>
+          <GSTo>string</GSTo>
           <TransactionSet>string</TransactionSet>
         </CarbonCopyIDInfo>
       </CarbonCopyListExResult>
@@ -274,23 +284,22 @@ Content-Length: length
   </soap:Body>
 </soap:Envelope>
 ```
-
 ***
 
 ## SOAP 1.2
 
-The following is a sample SOAP 1.2 request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample SOAP 1.2 request and response.  The placeholders shown need to be replaced with actual values.
 
 ```XML
-POST /v3.2/prod/ecgridos.asmx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: application/soap+xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <CarbonCopyListEx xmlns="http://ecgridos.net/">
+    <CarbonCopyListEx xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
       <NetworkID>int</NetworkID>
       <MailboxID>int</MailboxID>
@@ -310,7 +319,7 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <CarbonCopyListExResponse xmlns="http://ecgridos.net/">
+    <CarbonCopyListExResponse xmlns="https://os.ecgrid.io/">
       <CarbonCopyListExResult>
         <CarbonCopyIDInfo>
           <CarbonCopyID>int</CarbonCopyID>
@@ -334,6 +343,7 @@ Content-Length: length
             <UseType>Undefined or Test or Production or TestAndProduction</UseType>
             <Owner xsi:nil="true" />
             <OwnerInfo xsi:nil="true" />
+            <Config xsi:nil="true" />
           </OriginalFrom>
           <OriginalTo>
             <ECGridID>int</ECGridID>
@@ -350,6 +360,7 @@ Content-Length: length
             <UseType>Undefined or Test or Production or TestAndProduction</UseType>
             <Owner xsi:nil="true" />
             <OwnerInfo xsi:nil="true" />
+            <Config xsi:nil="true" />
           </OriginalTo>
           <CCFrom>
             <ECGridID>int</ECGridID>
@@ -366,6 +377,7 @@ Content-Length: length
             <UseType>Undefined or Test or Production or TestAndProduction</UseType>
             <Owner xsi:nil="true" />
             <OwnerInfo xsi:nil="true" />
+            <Config xsi:nil="true" />
           </CCFrom>
           <CCTo>
             <ECGridID>int</ECGridID>
@@ -382,7 +394,10 @@ Content-Length: length
             <UseType>Undefined or Test or Production or TestAndProduction</UseType>
             <Owner xsi:nil="true" />
             <OwnerInfo xsi:nil="true" />
+            <Config xsi:nil="true" />
           </CCTo>
+          <GSFrom>string</GSFrom>
+          <GSTo>string</GSTo>
           <TransactionSet>string</TransactionSet>
         </CarbonCopyIDInfo>
         <CarbonCopyIDInfo>
@@ -407,6 +422,7 @@ Content-Length: length
             <UseType>Undefined or Test or Production or TestAndProduction</UseType>
             <Owner xsi:nil="true" />
             <OwnerInfo xsi:nil="true" />
+            <Config xsi:nil="true" />
           </OriginalFrom>
           <OriginalTo>
             <ECGridID>int</ECGridID>
@@ -423,6 +439,7 @@ Content-Length: length
             <UseType>Undefined or Test or Production or TestAndProduction</UseType>
             <Owner xsi:nil="true" />
             <OwnerInfo xsi:nil="true" />
+            <Config xsi:nil="true" />
           </OriginalTo>
           <CCFrom>
             <ECGridID>int</ECGridID>
@@ -439,6 +456,7 @@ Content-Length: length
             <UseType>Undefined or Test or Production or TestAndProduction</UseType>
             <Owner xsi:nil="true" />
             <OwnerInfo xsi:nil="true" />
+            <Config xsi:nil="true" />
           </CCFrom>
           <CCTo>
             <ECGridID>int</ECGridID>
@@ -455,7 +473,10 @@ Content-Length: length
             <UseType>Undefined or Test or Production or TestAndProduction</UseType>
             <Owner xsi:nil="true" />
             <OwnerInfo xsi:nil="true" />
+            <Config xsi:nil="true" />
           </CCTo>
+          <GSFrom>string</GSFrom>
+          <GSTo>string</GSTo>
           <TransactionSet>string</TransactionSet>
         </CarbonCopyIDInfo>
       </CarbonCopyListExResult>
@@ -463,16 +484,16 @@ Content-Length: length
   </soap12:Body>
 </soap12:Envelope>
 ```
-
 ***
 
 ## HTTP GET
 
-The following is a sample HTTP GET request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample HTTP GET request and response.  The placeholders shown need to be replaced with actual values.
 
 ```HTTP
-GET /v3.2/prod/ecgridos.asmx/CarbonCopyListEx?SessionID=string&NetworkID=string&MailboxID=string&ECGridIDFrom=string&ECGridIDTo=string&ShowInactive=string HTTP/1.1
-Host: ecgridos.net
+GET /v4.1/prod/ECGridOS.asmx/CarbonCopyListEx?SessionID=string&NetworkID=string&MailboxID=string&ECGridIDFrom=string&ECGridIDTo=string&ShowInactive=string HTTP/1.1
+Host: os.ecgrid.io
+
 ```
 
 ```XML
@@ -481,7 +502,7 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<ArrayOfCarbonCopyIDInfo xmlns="http://ecgridos.net/">
+<ArrayOfCarbonCopyIDInfo xmlns="https://os.ecgrid.io/">
   <CarbonCopyIDInfo>
     <CarbonCopyID>int</CarbonCopyID>
     <NetworkID>int</NetworkID>
@@ -536,6 +557,18 @@ Content-Length: length
         <LastTraffic>dateTime</LastTraffic>
         <RoutingGroup>ProductionA or ProductionB or Migration1 or Migration2 or NetOpsOnly1 or NetOpsOnly2 or ManagedFileTransfer or SuperHub or Test or Suspense1 or Suspense2 or Suspense3</RoutingGroup>
       </OwnerInfo>
+      <Config>
+        <InBoxTimeout>short</InBoxTimeout>
+        <SegTerm>unsignedByte</SegTerm>
+        <ElmSep>unsignedByte</ElmSep>
+        <SubElmSep>unsignedByte</SubElmSep>
+        <EBCDICFilter>short</EBCDICFilter>
+        <FTPasciiFilter>boolean</FTPasciiFilter>
+        <LowPassFilter>boolean</LowPassFilter>
+        <MailbagPassThrough>boolean</MailbagPassThrough>
+        <DeleteOnDownload>boolean</DeleteOnDownload>
+        <StripDirectedEnvelope>boolean</StripDirectedEnvelope>
+      </Config>
     </OriginalFrom>
     <OriginalTo>
       <ECGridID>int</ECGridID>
@@ -584,6 +617,18 @@ Content-Length: length
         <LastTraffic>dateTime</LastTraffic>
         <RoutingGroup>ProductionA or ProductionB or Migration1 or Migration2 or NetOpsOnly1 or NetOpsOnly2 or ManagedFileTransfer or SuperHub or Test or Suspense1 or Suspense2 or Suspense3</RoutingGroup>
       </OwnerInfo>
+      <Config>
+        <InBoxTimeout>short</InBoxTimeout>
+        <SegTerm>unsignedByte</SegTerm>
+        <ElmSep>unsignedByte</ElmSep>
+        <SubElmSep>unsignedByte</SubElmSep>
+        <EBCDICFilter>short</EBCDICFilter>
+        <FTPasciiFilter>boolean</FTPasciiFilter>
+        <LowPassFilter>boolean</LowPassFilter>
+        <MailbagPassThrough>boolean</MailbagPassThrough>
+        <DeleteOnDownload>boolean</DeleteOnDownload>
+        <StripDirectedEnvelope>boolean</StripDirectedEnvelope>
+      </Config>
     </OriginalTo>
     <CCFrom>
       <ECGridID>int</ECGridID>
@@ -632,6 +677,18 @@ Content-Length: length
         <LastTraffic>dateTime</LastTraffic>
         <RoutingGroup>ProductionA or ProductionB or Migration1 or Migration2 or NetOpsOnly1 or NetOpsOnly2 or ManagedFileTransfer or SuperHub or Test or Suspense1 or Suspense2 or Suspense3</RoutingGroup>
       </OwnerInfo>
+      <Config>
+        <InBoxTimeout>short</InBoxTimeout>
+        <SegTerm>unsignedByte</SegTerm>
+        <ElmSep>unsignedByte</ElmSep>
+        <SubElmSep>unsignedByte</SubElmSep>
+        <EBCDICFilter>short</EBCDICFilter>
+        <FTPasciiFilter>boolean</FTPasciiFilter>
+        <LowPassFilter>boolean</LowPassFilter>
+        <MailbagPassThrough>boolean</MailbagPassThrough>
+        <DeleteOnDownload>boolean</DeleteOnDownload>
+        <StripDirectedEnvelope>boolean</StripDirectedEnvelope>
+      </Config>
     </CCFrom>
     <CCTo>
       <ECGridID>int</ECGridID>
@@ -680,7 +737,21 @@ Content-Length: length
         <LastTraffic>dateTime</LastTraffic>
         <RoutingGroup>ProductionA or ProductionB or Migration1 or Migration2 or NetOpsOnly1 or NetOpsOnly2 or ManagedFileTransfer or SuperHub or Test or Suspense1 or Suspense2 or Suspense3</RoutingGroup>
       </OwnerInfo>
+      <Config>
+        <InBoxTimeout>short</InBoxTimeout>
+        <SegTerm>unsignedByte</SegTerm>
+        <ElmSep>unsignedByte</ElmSep>
+        <SubElmSep>unsignedByte</SubElmSep>
+        <EBCDICFilter>short</EBCDICFilter>
+        <FTPasciiFilter>boolean</FTPasciiFilter>
+        <LowPassFilter>boolean</LowPassFilter>
+        <MailbagPassThrough>boolean</MailbagPassThrough>
+        <DeleteOnDownload>boolean</DeleteOnDownload>
+        <StripDirectedEnvelope>boolean</StripDirectedEnvelope>
+      </Config>
     </CCTo>
+    <GSFrom>string</GSFrom>
+    <GSTo>string</GSTo>
     <TransactionSet>string</TransactionSet>
   </CarbonCopyIDInfo>
   <CarbonCopyIDInfo>
@@ -737,6 +808,18 @@ Content-Length: length
         <LastTraffic>dateTime</LastTraffic>
         <RoutingGroup>ProductionA or ProductionB or Migration1 or Migration2 or NetOpsOnly1 or NetOpsOnly2 or ManagedFileTransfer or SuperHub or Test or Suspense1 or Suspense2 or Suspense3</RoutingGroup>
       </OwnerInfo>
+      <Config>
+        <InBoxTimeout>short</InBoxTimeout>
+        <SegTerm>unsignedByte</SegTerm>
+        <ElmSep>unsignedByte</ElmSep>
+        <SubElmSep>unsignedByte</SubElmSep>
+        <EBCDICFilter>short</EBCDICFilter>
+        <FTPasciiFilter>boolean</FTPasciiFilter>
+        <LowPassFilter>boolean</LowPassFilter>
+        <MailbagPassThrough>boolean</MailbagPassThrough>
+        <DeleteOnDownload>boolean</DeleteOnDownload>
+        <StripDirectedEnvelope>boolean</StripDirectedEnvelope>
+      </Config>
     </OriginalFrom>
     <OriginalTo>
       <ECGridID>int</ECGridID>
@@ -785,6 +868,18 @@ Content-Length: length
         <LastTraffic>dateTime</LastTraffic>
         <RoutingGroup>ProductionA or ProductionB or Migration1 or Migration2 or NetOpsOnly1 or NetOpsOnly2 or ManagedFileTransfer or SuperHub or Test or Suspense1 or Suspense2 or Suspense3</RoutingGroup>
       </OwnerInfo>
+      <Config>
+        <InBoxTimeout>short</InBoxTimeout>
+        <SegTerm>unsignedByte</SegTerm>
+        <ElmSep>unsignedByte</ElmSep>
+        <SubElmSep>unsignedByte</SubElmSep>
+        <EBCDICFilter>short</EBCDICFilter>
+        <FTPasciiFilter>boolean</FTPasciiFilter>
+        <LowPassFilter>boolean</LowPassFilter>
+        <MailbagPassThrough>boolean</MailbagPassThrough>
+        <DeleteOnDownload>boolean</DeleteOnDownload>
+        <StripDirectedEnvelope>boolean</StripDirectedEnvelope>
+      </Config>
     </OriginalTo>
     <CCFrom>
       <ECGridID>int</ECGridID>
@@ -833,6 +928,18 @@ Content-Length: length
         <LastTraffic>dateTime</LastTraffic>
         <RoutingGroup>ProductionA or ProductionB or Migration1 or Migration2 or NetOpsOnly1 or NetOpsOnly2 or ManagedFileTransfer or SuperHub or Test or Suspense1 or Suspense2 or Suspense3</RoutingGroup>
       </OwnerInfo>
+      <Config>
+        <InBoxTimeout>short</InBoxTimeout>
+        <SegTerm>unsignedByte</SegTerm>
+        <ElmSep>unsignedByte</ElmSep>
+        <SubElmSep>unsignedByte</SubElmSep>
+        <EBCDICFilter>short</EBCDICFilter>
+        <FTPasciiFilter>boolean</FTPasciiFilter>
+        <LowPassFilter>boolean</LowPassFilter>
+        <MailbagPassThrough>boolean</MailbagPassThrough>
+        <DeleteOnDownload>boolean</DeleteOnDownload>
+        <StripDirectedEnvelope>boolean</StripDirectedEnvelope>
+      </Config>
     </CCFrom>
     <CCTo>
       <ECGridID>int</ECGridID>
@@ -881,21 +988,34 @@ Content-Length: length
         <LastTraffic>dateTime</LastTraffic>
         <RoutingGroup>ProductionA or ProductionB or Migration1 or Migration2 or NetOpsOnly1 or NetOpsOnly2 or ManagedFileTransfer or SuperHub or Test or Suspense1 or Suspense2 or Suspense3</RoutingGroup>
       </OwnerInfo>
+      <Config>
+        <InBoxTimeout>short</InBoxTimeout>
+        <SegTerm>unsignedByte</SegTerm>
+        <ElmSep>unsignedByte</ElmSep>
+        <SubElmSep>unsignedByte</SubElmSep>
+        <EBCDICFilter>short</EBCDICFilter>
+        <FTPasciiFilter>boolean</FTPasciiFilter>
+        <LowPassFilter>boolean</LowPassFilter>
+        <MailbagPassThrough>boolean</MailbagPassThrough>
+        <DeleteOnDownload>boolean</DeleteOnDownload>
+        <StripDirectedEnvelope>boolean</StripDirectedEnvelope>
+      </Config>
     </CCTo>
+    <GSFrom>string</GSFrom>
+    <GSTo>string</GSTo>
     <TransactionSet>string</TransactionSet>
   </CarbonCopyIDInfo>
 </ArrayOfCarbonCopyIDInfo>
 ```
-
 ***
 
 ## HTTP POST
 
-The following is a sample HTTP POST request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample HTTP POST request and response.  The placeholders shown need to be replaced with actual values.
 
 ```HTTP
-POST /v3.2/prod/ecgridos.asmx/CarbonCopyListEx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx/CarbonCopyListEx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: application/x-www-form-urlencoded
 Content-Length: length
 
@@ -908,7 +1028,7 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<ArrayOfCarbonCopyIDInfo xmlns="http://ecgridos.net/">
+<ArrayOfCarbonCopyIDInfo xmlns="https://os.ecgrid.io/">
   <CarbonCopyIDInfo>
     <CarbonCopyID>int</CarbonCopyID>
     <NetworkID>int</NetworkID>
@@ -963,6 +1083,18 @@ Content-Length: length
         <LastTraffic>dateTime</LastTraffic>
         <RoutingGroup>ProductionA or ProductionB or Migration1 or Migration2 or NetOpsOnly1 or NetOpsOnly2 or ManagedFileTransfer or SuperHub or Test or Suspense1 or Suspense2 or Suspense3</RoutingGroup>
       </OwnerInfo>
+      <Config>
+        <InBoxTimeout>short</InBoxTimeout>
+        <SegTerm>unsignedByte</SegTerm>
+        <ElmSep>unsignedByte</ElmSep>
+        <SubElmSep>unsignedByte</SubElmSep>
+        <EBCDICFilter>short</EBCDICFilter>
+        <FTPasciiFilter>boolean</FTPasciiFilter>
+        <LowPassFilter>boolean</LowPassFilter>
+        <MailbagPassThrough>boolean</MailbagPassThrough>
+        <DeleteOnDownload>boolean</DeleteOnDownload>
+        <StripDirectedEnvelope>boolean</StripDirectedEnvelope>
+      </Config>
     </OriginalFrom>
     <OriginalTo>
       <ECGridID>int</ECGridID>
@@ -1011,6 +1143,18 @@ Content-Length: length
         <LastTraffic>dateTime</LastTraffic>
         <RoutingGroup>ProductionA or ProductionB or Migration1 or Migration2 or NetOpsOnly1 or NetOpsOnly2 or ManagedFileTransfer or SuperHub or Test or Suspense1 or Suspense2 or Suspense3</RoutingGroup>
       </OwnerInfo>
+      <Config>
+        <InBoxTimeout>short</InBoxTimeout>
+        <SegTerm>unsignedByte</SegTerm>
+        <ElmSep>unsignedByte</ElmSep>
+        <SubElmSep>unsignedByte</SubElmSep>
+        <EBCDICFilter>short</EBCDICFilter>
+        <FTPasciiFilter>boolean</FTPasciiFilter>
+        <LowPassFilter>boolean</LowPassFilter>
+        <MailbagPassThrough>boolean</MailbagPassThrough>
+        <DeleteOnDownload>boolean</DeleteOnDownload>
+        <StripDirectedEnvelope>boolean</StripDirectedEnvelope>
+      </Config>
     </OriginalTo>
     <CCFrom>
       <ECGridID>int</ECGridID>
@@ -1059,6 +1203,18 @@ Content-Length: length
         <LastTraffic>dateTime</LastTraffic>
         <RoutingGroup>ProductionA or ProductionB or Migration1 or Migration2 or NetOpsOnly1 or NetOpsOnly2 or ManagedFileTransfer or SuperHub or Test or Suspense1 or Suspense2 or Suspense3</RoutingGroup>
       </OwnerInfo>
+      <Config>
+        <InBoxTimeout>short</InBoxTimeout>
+        <SegTerm>unsignedByte</SegTerm>
+        <ElmSep>unsignedByte</ElmSep>
+        <SubElmSep>unsignedByte</SubElmSep>
+        <EBCDICFilter>short</EBCDICFilter>
+        <FTPasciiFilter>boolean</FTPasciiFilter>
+        <LowPassFilter>boolean</LowPassFilter>
+        <MailbagPassThrough>boolean</MailbagPassThrough>
+        <DeleteOnDownload>boolean</DeleteOnDownload>
+        <StripDirectedEnvelope>boolean</StripDirectedEnvelope>
+      </Config>
     </CCFrom>
     <CCTo>
       <ECGridID>int</ECGridID>
@@ -1107,7 +1263,21 @@ Content-Length: length
         <LastTraffic>dateTime</LastTraffic>
         <RoutingGroup>ProductionA or ProductionB or Migration1 or Migration2 or NetOpsOnly1 or NetOpsOnly2 or ManagedFileTransfer or SuperHub or Test or Suspense1 or Suspense2 or Suspense3</RoutingGroup>
       </OwnerInfo>
+      <Config>
+        <InBoxTimeout>short</InBoxTimeout>
+        <SegTerm>unsignedByte</SegTerm>
+        <ElmSep>unsignedByte</ElmSep>
+        <SubElmSep>unsignedByte</SubElmSep>
+        <EBCDICFilter>short</EBCDICFilter>
+        <FTPasciiFilter>boolean</FTPasciiFilter>
+        <LowPassFilter>boolean</LowPassFilter>
+        <MailbagPassThrough>boolean</MailbagPassThrough>
+        <DeleteOnDownload>boolean</DeleteOnDownload>
+        <StripDirectedEnvelope>boolean</StripDirectedEnvelope>
+      </Config>
     </CCTo>
+    <GSFrom>string</GSFrom>
+    <GSTo>string</GSTo>
     <TransactionSet>string</TransactionSet>
   </CarbonCopyIDInfo>
   <CarbonCopyIDInfo>
@@ -1164,6 +1334,18 @@ Content-Length: length
         <LastTraffic>dateTime</LastTraffic>
         <RoutingGroup>ProductionA or ProductionB or Migration1 or Migration2 or NetOpsOnly1 or NetOpsOnly2 or ManagedFileTransfer or SuperHub or Test or Suspense1 or Suspense2 or Suspense3</RoutingGroup>
       </OwnerInfo>
+      <Config>
+        <InBoxTimeout>short</InBoxTimeout>
+        <SegTerm>unsignedByte</SegTerm>
+        <ElmSep>unsignedByte</ElmSep>
+        <SubElmSep>unsignedByte</SubElmSep>
+        <EBCDICFilter>short</EBCDICFilter>
+        <FTPasciiFilter>boolean</FTPasciiFilter>
+        <LowPassFilter>boolean</LowPassFilter>
+        <MailbagPassThrough>boolean</MailbagPassThrough>
+        <DeleteOnDownload>boolean</DeleteOnDownload>
+        <StripDirectedEnvelope>boolean</StripDirectedEnvelope>
+      </Config>
     </OriginalFrom>
     <OriginalTo>
       <ECGridID>int</ECGridID>
@@ -1212,6 +1394,18 @@ Content-Length: length
         <LastTraffic>dateTime</LastTraffic>
         <RoutingGroup>ProductionA or ProductionB or Migration1 or Migration2 or NetOpsOnly1 or NetOpsOnly2 or ManagedFileTransfer or SuperHub or Test or Suspense1 or Suspense2 or Suspense3</RoutingGroup>
       </OwnerInfo>
+      <Config>
+        <InBoxTimeout>short</InBoxTimeout>
+        <SegTerm>unsignedByte</SegTerm>
+        <ElmSep>unsignedByte</ElmSep>
+        <SubElmSep>unsignedByte</SubElmSep>
+        <EBCDICFilter>short</EBCDICFilter>
+        <FTPasciiFilter>boolean</FTPasciiFilter>
+        <LowPassFilter>boolean</LowPassFilter>
+        <MailbagPassThrough>boolean</MailbagPassThrough>
+        <DeleteOnDownload>boolean</DeleteOnDownload>
+        <StripDirectedEnvelope>boolean</StripDirectedEnvelope>
+      </Config>
     </OriginalTo>
     <CCFrom>
       <ECGridID>int</ECGridID>
@@ -1260,6 +1454,18 @@ Content-Length: length
         <LastTraffic>dateTime</LastTraffic>
         <RoutingGroup>ProductionA or ProductionB or Migration1 or Migration2 or NetOpsOnly1 or NetOpsOnly2 or ManagedFileTransfer or SuperHub or Test or Suspense1 or Suspense2 or Suspense3</RoutingGroup>
       </OwnerInfo>
+      <Config>
+        <InBoxTimeout>short</InBoxTimeout>
+        <SegTerm>unsignedByte</SegTerm>
+        <ElmSep>unsignedByte</ElmSep>
+        <SubElmSep>unsignedByte</SubElmSep>
+        <EBCDICFilter>short</EBCDICFilter>
+        <FTPasciiFilter>boolean</FTPasciiFilter>
+        <LowPassFilter>boolean</LowPassFilter>
+        <MailbagPassThrough>boolean</MailbagPassThrough>
+        <DeleteOnDownload>boolean</DeleteOnDownload>
+        <StripDirectedEnvelope>boolean</StripDirectedEnvelope>
+      </Config>
     </CCFrom>
     <CCTo>
       <ECGridID>int</ECGridID>
@@ -1308,7 +1514,21 @@ Content-Length: length
         <LastTraffic>dateTime</LastTraffic>
         <RoutingGroup>ProductionA or ProductionB or Migration1 or Migration2 or NetOpsOnly1 or NetOpsOnly2 or ManagedFileTransfer or SuperHub or Test or Suspense1 or Suspense2 or Suspense3</RoutingGroup>
       </OwnerInfo>
+      <Config>
+        <InBoxTimeout>short</InBoxTimeout>
+        <SegTerm>unsignedByte</SegTerm>
+        <ElmSep>unsignedByte</ElmSep>
+        <SubElmSep>unsignedByte</SubElmSep>
+        <EBCDICFilter>short</EBCDICFilter>
+        <FTPasciiFilter>boolean</FTPasciiFilter>
+        <LowPassFilter>boolean</LowPassFilter>
+        <MailbagPassThrough>boolean</MailbagPassThrough>
+        <DeleteOnDownload>boolean</DeleteOnDownload>
+        <StripDirectedEnvelope>boolean</StripDirectedEnvelope>
+      </Config>
     </CCTo>
+    <GSFrom>string</GSFrom>
+    <GSTo>string</GSTo>
     <TransactionSet>string</TransactionSet>
   </CarbonCopyIDInfo>
 </ArrayOfCarbonCopyIDInfo>

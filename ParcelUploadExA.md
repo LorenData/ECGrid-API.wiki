@@ -2,33 +2,30 @@
 
 ***
 
-Upload an X12 or EDIFACT Parcel to the Specified Network/Mailbox OutBox.
+Upload an X12, EDIFACT, Tradacoms or VDA Parcel to the Specified Network/Mailbox OutBox with Base64String.
 
 ```C#
- public int ParcelUploadExA(string SessionID, 
-                            int NetworkID, 
-                            int MailboxID, 
-                            string FileName, 
-                            int Bytes, 
-                            [XmlElementAttribute(DataType="base64Binary")] byte[] Content)
+  public int ParcelUploadExA(string SessionID,
+                             int NetworkID,
+                             int MailboxID,
+                             string FileName,
+                             string ContentBase64)
 ```
 
 ***
 
-## Parameters:
-
+## Parameters
   * [SessionID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#sessionid) - String - GUID
   * [NetworkID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#networkid) - Integer
   * [MailboxID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#mailboxid) - Integer
   * [FileName](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#filename) - String
-  * [Bytes](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#bytes) - Integer
-  * [Content](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#content) - byte[]
+  * [ContentBase64](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#contentbase64) - string
 
 ***
 
 ## Returns
 
-   ParcelID - The value assigned to a specific Parcel Record - Integer
+   int
 
 ***
 
@@ -98,27 +95,26 @@ catch (Exception ex){ Console.WriteLine("Unhandled Exception: " + ex.ToString())
 
 ***
 
-## SOAP 1.1 
+## SOAP 1.1
 
-The following is a sample SOAP 1.1 request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample SOAP 1.1 request and response.  The placeholders shown need to be replaced with actual values.
 
 ```XML
-POST /v3.2/prod/ecgridos.asmx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: text/xml; charset=utf-8
 Content-Length: length
-SOAPAction: "http://ecgridos.net/ParcelUploadExA"
+SOAPAction: "https://os.ecgrid.io/ParcelUploadExA"
 
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <ParcelUploadExA xmlns="http://ecgridos.net/">
+    <ParcelUploadExA xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
       <NetworkID>int</NetworkID>
       <MailboxID>int</MailboxID>
       <FileName>string</FileName>
-      <Bytes>int</Bytes>
-      <Content>base64Binary</Content>
+      <ContentBase64>string</ContentBase64>
     </ParcelUploadExA>
   </soap:Body>
 </soap:Envelope>
@@ -132,35 +128,33 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <ParcelUploadExAResponse xmlns="http://ecgridos.net/">
+    <ParcelUploadExAResponse xmlns="https://os.ecgrid.io/">
       <ParcelUploadExAResult>int</ParcelUploadExAResult>
     </ParcelUploadExAResponse>
   </soap:Body>
 </soap:Envelope>
 ```
-
 ***
 
 ## SOAP 1.2
 
-The following is a sample SOAP 1.2 request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample SOAP 1.2 request and response.  The placeholders shown need to be replaced with actual values.
 
 ```XML
-POST /v3.2/prod/ecgridos.asmx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: application/soap+xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <ParcelUploadExA xmlns="http://ecgridos.net/">
+    <ParcelUploadExA xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
       <NetworkID>int</NetworkID>
       <MailboxID>int</MailboxID>
       <FileName>string</FileName>
-      <Bytes>int</Bytes>
-      <Content>base64Binary</Content>
+      <ContentBase64>string</ContentBase64>
     </ParcelUploadExA>
   </soap12:Body>
 </soap12:Envelope>
@@ -174,22 +168,22 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <ParcelUploadExAResponse xmlns="http://ecgridos.net/">
+    <ParcelUploadExAResponse xmlns="https://os.ecgrid.io/">
       <ParcelUploadExAResult>int</ParcelUploadExAResult>
     </ParcelUploadExAResponse>
   </soap12:Body>
 </soap12:Envelope>
 ```
-
 ***
 
 ## HTTP GET
 
-The following is a sample HTTP GET request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample HTTP GET request and response.  The placeholders shown need to be replaced with actual values.
 
 ```HTTP
-GET /v3.2/prod/ecgridos.asmx/ParcelUploadExA?SessionID=string&NetworkID=string&MailboxID=string&FileName=string&Bytes=string&Content=string&Content=string HTTP/1.1
-Host: ecgridos.net
+GET /v4.1/prod/ECGridOS.asmx/ParcelUploadExA?SessionID=string&NetworkID=string&MailboxID=string&FileName=string&ContentBase64=string HTTP/1.1
+Host: os.ecgrid.io
+
 ```
 
 ```XML
@@ -198,22 +192,21 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<int xmlns="http://ecgridos.net/">int</int>
+<int xmlns="https://os.ecgrid.io/">int</int>
 ```
-
 ***
 
 ## HTTP POST
 
-The following is a sample HTTP POST request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample HTTP POST request and response.  The placeholders shown need to be replaced with actual values.
 
 ```HTTP
-POST /v3.2/prod/ecgridos.asmx/ParcelUploadExA HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx/ParcelUploadExA HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: application/x-www-form-urlencoded
 Content-Length: length
 
-SessionID=string&NetworkID=string&MailboxID=string&FileName=string&Bytes=string&Content=string&Content=string
+SessionID=string&NetworkID=string&MailboxID=string&FileName=string&ContentBase64=string
 ```
 
 ```XML
@@ -222,7 +215,7 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<int xmlns="http://ecgridos.net/">int</int>
+<int xmlns="https://os.ecgrid.io/">int</int>
 ```
 
 ***

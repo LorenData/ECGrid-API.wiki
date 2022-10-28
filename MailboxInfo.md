@@ -5,13 +5,13 @@
 Detail for a Mailbox.
 
 ```C#
-  public MailboxIDInfo MailboxInfo(string SessionID, int MailboxID)
+  public int MailboxInfo(string SessionID,
+                         int MailboxID)
 ```
 
 ***
 
-## Parameters:
-
+## Parameters
   * [SessionID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#sessionid) - String - GUID
   * [MailboxID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#mailboxid) - Integer
 
@@ -19,7 +19,7 @@ Detail for a Mailbox.
 
 ## Returns
 
-   [MailboxIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/MailboxIDInfo)
+   int
 
 ***
 
@@ -68,21 +68,21 @@ catch (Exception ex){ Console.WriteLine("Unhandled Exception: " + ex.ToString())
 
 ***
 
-## SOAP 1.1 
+## SOAP 1.1
 
-The following is a sample SOAP 1.1 request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample SOAP 1.1 request and response.  The placeholders shown need to be replaced with actual values.
 
 ```XML
-POST /v3.2/prod/ecgridos.asmx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: text/xml; charset=utf-8
 Content-Length: length
-SOAPAction: "http://ecgridos.net/MailboxInfo"
+SOAPAction: "https://os.ecgrid.io/MailboxInfo"
 
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <MailboxInfo xmlns="http://ecgridos.net/">
+    <MailboxInfo xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
       <MailboxID>int</MailboxID>
     </MailboxInfo>
@@ -98,7 +98,7 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <MailboxInfoResponse xmlns="http://ecgridos.net/">
+    <MailboxInfoResponse xmlns="https://os.ecgrid.io/">
       <MailboxInfoResult>
         <MailboxID>int</MailboxID>
         <NetworkID>int</NetworkID>
@@ -268,7 +268,7 @@ Content-Length: length
           <SegTerm>unsignedByte</SegTerm>
           <ElmSep>unsignedByte</ElmSep>
           <SubElmSep>unsignedByte</SubElmSep>
-          <EBCDICFilter>boolean</EBCDICFilter>
+          <EBCDICFilter>short</EBCDICFilter>
           <FTPasciiFilter>boolean</FTPasciiFilter>
           <LowPassFilter>boolean</LowPassFilter>
           <MailbagPassThrough>boolean</MailbagPassThrough>
@@ -290,23 +290,22 @@ Content-Length: length
   </soap:Body>
 </soap:Envelope>
 ```
-
 ***
 
 ## SOAP 1.2
 
-The following is a sample SOAP 1.2 request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample SOAP 1.2 request and response.  The placeholders shown need to be replaced with actual values.
 
 ```XML
-POST /v3.2/prod/ecgridos.asmx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: application/soap+xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <MailboxInfo xmlns="http://ecgridos.net/">
+    <MailboxInfo xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
       <MailboxID>int</MailboxID>
     </MailboxInfo>
@@ -322,7 +321,7 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <MailboxInfoResponse xmlns="http://ecgridos.net/">
+    <MailboxInfoResponse xmlns="https://os.ecgrid.io/">
       <MailboxInfoResult>
         <MailboxID>int</MailboxID>
         <NetworkID>int</NetworkID>
@@ -492,7 +491,7 @@ Content-Length: length
           <SegTerm>unsignedByte</SegTerm>
           <ElmSep>unsignedByte</ElmSep>
           <SubElmSep>unsignedByte</SubElmSep>
-          <EBCDICFilter>boolean</EBCDICFilter>
+          <EBCDICFilter>short</EBCDICFilter>
           <FTPasciiFilter>boolean</FTPasciiFilter>
           <LowPassFilter>boolean</LowPassFilter>
           <MailbagPassThrough>boolean</MailbagPassThrough>
@@ -514,16 +513,16 @@ Content-Length: length
   </soap12:Body>
 </soap12:Envelope>
 ```
-
 ***
 
 ## HTTP GET
 
-The following is a sample HTTP GET request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample HTTP GET request and response.  The placeholders shown need to be replaced with actual values.
 
 ```HTTP
-GET /v3.2/prod/ecgridos.asmx/MailboxInfo?SessionID=string&MailboxID=string HTTP/1.1
-Host: ecgridos.net
+GET /v4.1/prod/ECGridOS.asmx/MailboxInfo?SessionID=string&MailboxID=string HTTP/1.1
+Host: os.ecgrid.io
+
 ```
 
 ```XML
@@ -532,7 +531,7 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<MailboxIDInfo xmlns="http://ecgridos.net/">
+<MailboxIDInfo xmlns="https://os.ecgrid.io/">
   <MailboxID>int</MailboxID>
   <NetworkID>int</NetworkID>
   <Name>string</Name>
@@ -701,7 +700,7 @@ Content-Length: length
     <SegTerm>unsignedByte</SegTerm>
     <ElmSep>unsignedByte</ElmSep>
     <SubElmSep>unsignedByte</SubElmSep>
-    <EBCDICFilter>boolean</EBCDICFilter>
+    <EBCDICFilter>short</EBCDICFilter>
     <FTPasciiFilter>boolean</FTPasciiFilter>
     <LowPassFilter>boolean</LowPassFilter>
     <MailbagPassThrough>boolean</MailbagPassThrough>
@@ -720,16 +719,15 @@ Content-Length: length
   </NetOpsInfo>
 </MailboxIDInfo>
 ```
-
 ***
 
 ## HTTP POST
 
-The following is a sample HTTP POST request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample HTTP POST request and response.  The placeholders shown need to be replaced with actual values.
 
 ```HTTP
-POST /v3.2/prod/ecgridos.asmx/MailboxInfo HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx/MailboxInfo HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: application/x-www-form-urlencoded
 Content-Length: length
 
@@ -742,7 +740,7 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<MailboxIDInfo xmlns="http://ecgridos.net/">
+<MailboxIDInfo xmlns="https://os.ecgrid.io/">
   <MailboxID>int</MailboxID>
   <NetworkID>int</NetworkID>
   <Name>string</Name>
@@ -911,7 +909,7 @@ Content-Length: length
     <SegTerm>unsignedByte</SegTerm>
     <ElmSep>unsignedByte</ElmSep>
     <SubElmSep>unsignedByte</SubElmSep>
-    <EBCDICFilter>boolean</EBCDICFilter>
+    <EBCDICFilter>short</EBCDICFilter>
     <FTPasciiFilter>boolean</FTPasciiFilter>
     <LowPassFilter>boolean</LowPassFilter>
     <MailbagPassThrough>boolean</MailbagPassThrough>

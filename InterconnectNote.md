@@ -5,34 +5,35 @@
 Add a Note to an Interconnect Request.
 
 ```C#
-  public bool InterconnectNote(string SessionID, 
-                               int InterconnectID, 
-                               AuthLevel AuthLevel, 
-                               string Note, 
-                               string AttachmentName, 
-                               [XmlElementAttribute(DataType="base64Binary")] byte[] AttachmentContent, 
-                               eMailTo EMailTo, 
-                               string OtherEMailAddress)
+  public boolean InterconnectNote(int InterconnectID,
+                                  int InterconnectNoteID,
+                                  dateTime NoteDate,
+                                  StatusInterconnect Status,
+                                  string PostedBy,
+                                  int UserID,
+                                  string MailTo,
+                                  string Note,
+                                  NoteAttachment Attachment)
 ```
 
 ***
 
-## Parameters:
-
-  * [SessionID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#sessionid) - String - GUID
-  * [InterconnectID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#interconnectid) - Short
-  * [AuthLevel](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#authlevel) - AuthLevel
+## Parameters
+  * [InterconnectID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#interconnectid) - Integer
+  * [InterconnectNoteID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#interconnectnoteid) - int
+  * [NoteDate](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#notedate) - dateTime
+  * [Status](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#status) - NetworkStatus
+  * [PostedBy](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#postedby) - string
+  * [UserID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#userid) - Integer
+  * [MailTo](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#mailto) - string
   * [Note](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#note) - String
-  * [AttachmentName](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#attachmentname) - String
-  * [AttachmentContent](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#attachmentcontent) - byte[]
-  * [EMailTo](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#emailto) - eMailTo
-  * [OtherEMailAddress](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#otheremailaddress) - String
+  * [Attachment](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#attachment) - NoteAttachment
 
 ***
 
 ## Returns
 
-   True if successful, false on failure. - Boolean
+   boolean
 
 ***
 
@@ -98,21 +99,21 @@ catch (Exception ex){ Console.WriteLine("Unhandled Exception: " + ex.ToString())
 
 ***
 
-## SOAP 1.1 
+## SOAP 1.1
 
-The following is a sample SOAP 1.1 request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample SOAP 1.1 request and response.  The placeholders shown need to be replaced with actual values.
 
 ```XML
-POST /v3.2/prod/ecgridos.asmx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: text/xml; charset=utf-8
 Content-Length: length
-SOAPAction: "http://ecgridos.net/InterconnectNote"
+SOAPAction: "https://os.ecgrid.io/InterconnectNote"
 
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <InterconnectNote xmlns="http://ecgridos.net/">
+    <InterconnectNote xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
       <InterconnectID>int</InterconnectID>
       <AuthLevel>NoChange or Root or TechOps or NetOps or NetworkAdmin or NetworkUser or MailboxAdmin or MailboxUser or TPUser or General</AuthLevel>
@@ -134,29 +135,28 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <InterconnectNoteResponse xmlns="http://ecgridos.net/">
+    <InterconnectNoteResponse xmlns="https://os.ecgrid.io/">
       <InterconnectNoteResult>boolean</InterconnectNoteResult>
     </InterconnectNoteResponse>
   </soap:Body>
 </soap:Envelope>
 ```
-
 ***
 
 ## SOAP 1.2
 
-The following is a sample SOAP 1.2 request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample SOAP 1.2 request and response.  The placeholders shown need to be replaced with actual values.
 
 ```XML
-POST /v3.2/prod/ecgridos.asmx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: application/soap+xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <InterconnectNote xmlns="http://ecgridos.net/">
+    <InterconnectNote xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
       <InterconnectID>int</InterconnectID>
       <AuthLevel>NoChange or Root or TechOps or NetOps or NetworkAdmin or NetworkUser or MailboxAdmin or MailboxUser or TPUser or General</AuthLevel>
@@ -178,22 +178,22 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <InterconnectNoteResponse xmlns="http://ecgridos.net/">
+    <InterconnectNoteResponse xmlns="https://os.ecgrid.io/">
       <InterconnectNoteResult>boolean</InterconnectNoteResult>
     </InterconnectNoteResponse>
   </soap12:Body>
 </soap12:Envelope>
 ```
-
 ***
 
 ## HTTP GET
 
-The following is a sample HTTP GET request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample HTTP GET request and response.  The placeholders shown need to be replaced with actual values.
 
 ```HTTP
-GET /v3.2/prod/ecgridos.asmx/InterconnectNote?SessionID=string&InterconnectID=string&AuthLevel=string&Note=string&AttachmentName=string&AttachmentContent=string&AttachmentContent=string&EMailTo=string&OtherEMailAddress=string HTTP/1.1
-Host: ecgridos.net
+GET /v4.1/prod/ECGridOS.asmx/InterconnectNote?SessionID=string&InterconnectID=string&AuthLevel=string&Note=string&AttachmentName=string&AttachmentContent=string&AttachmentContent=string&EMailTo=string&OtherEMailAddress=string HTTP/1.1
+Host: os.ecgrid.io
+
 ```
 
 ```XML
@@ -202,16 +202,17 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<boolean xmlns="http://ecgridos.net/">boolean</boolean>
+<boolean xmlns="https://os.ecgrid.io/">boolean</boolean>
 ```
-
 ***
 
 ## HTTP POST
 
+The following is a sample HTTP POST request and response.  The placeholders shown need to be replaced with actual values.
+
 ```HTTP
-POST /v3.2/prod/ecgridos.asmx/InterconnectNote HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx/InterconnectNote HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: application/x-www-form-urlencoded
 Content-Length: length
 
@@ -224,7 +225,7 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<boolean xmlns="http://ecgridos.net/">boolean</boolean>
+<boolean xmlns="https://os.ecgrid.io/">boolean</boolean>
 ```
 
 ***

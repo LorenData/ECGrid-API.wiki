@@ -5,13 +5,13 @@
 Activate a suspended User.
 
 ```C#
- public bool UserActivate(string SessionID, int UserID)
+  public boolean UserActivate(string SessionID,
+                              int UserID)
 ```
 
 ***
 
-## Parameters:
-
+## Parameters
   * [SessionID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#sessionid) - String - GUID
   * [UserID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#userid) - Integer
 
@@ -19,7 +19,7 @@ Activate a suspended User.
 
 ## Returns
 
-   True if successful, false on failure. - Boolean
+   boolean
 
 ***
 
@@ -62,21 +62,21 @@ catch (Exception ex){ Console.WriteLine("Unhandled Exception: " + ex.ToString())
 
 ***
 
-## SOAP 1.1 
+## SOAP 1.1
 
-The following is a sample SOAP 1.1 request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample SOAP 1.1 request and response.  The placeholders shown need to be replaced with actual values.
 
 ```XML
-POST /v3.2/prod/ecgridos.asmx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: text/xml; charset=utf-8
 Content-Length: length
-SOAPAction: "http://ecgridos.net/UserActivate"
+SOAPAction: "https://os.ecgrid.io/UserActivate"
 
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <UserActivate xmlns="http://ecgridos.net/">
+    <UserActivate xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
       <UserID>int</UserID>
     </UserActivate>
@@ -92,29 +92,28 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <UserActivateResponse xmlns="http://ecgridos.net/">
+    <UserActivateResponse xmlns="https://os.ecgrid.io/">
       <UserActivateResult>boolean</UserActivateResult>
     </UserActivateResponse>
   </soap:Body>
 </soap:Envelope>
 ```
-
 ***
 
 ## SOAP 1.2
 
-The following is a sample SOAP 1.2 request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample SOAP 1.2 request and response.  The placeholders shown need to be replaced with actual values.
 
 ```XML
-POST /v3.2/prod/ecgridos.asmx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: application/soap+xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <UserActivate xmlns="http://ecgridos.net/">
+    <UserActivate xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
       <UserID>int</UserID>
     </UserActivate>
@@ -130,22 +129,22 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <UserActivateResponse xmlns="http://ecgridos.net/">
+    <UserActivateResponse xmlns="https://os.ecgrid.io/">
       <UserActivateResult>boolean</UserActivateResult>
     </UserActivateResponse>
   </soap12:Body>
 </soap12:Envelope>
 ```
-
 ***
 
 ## HTTP GET
 
-The following is a sample HTTP GET request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample HTTP GET request and response.  The placeholders shown need to be replaced with actual values.
 
 ```HTTP
-GET /v3.2/prod/ecgridos.asmx/UserActivate?SessionID=string&UserID=string HTTP/1.1
-Host: ecgridos.net
+GET /v4.1/prod/ECGridOS.asmx/UserActivate?SessionID=string&UserID=string HTTP/1.1
+Host: os.ecgrid.io
+
 ```
 
 ```XML
@@ -154,18 +153,17 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<boolean xmlns="http://ecgridos.net/">boolean</boolean>
+<boolean xmlns="https://os.ecgrid.io/">boolean</boolean>
 ```
-
 ***
 
 ## HTTP POST
 
-The following is a sample HTTP POST request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample HTTP POST request and response.  The placeholders shown need to be replaced with actual values.
 
 ```HTTP
-POST /v3.2/prod/ecgridos.asmx/UserActivate HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx/UserActivate HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: application/x-www-form-urlencoded
 Content-Length: length
 
@@ -178,7 +176,7 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<boolean xmlns="http://ecgridos.net/">boolean</boolean>
+<boolean xmlns="https://os.ecgrid.io/">boolean</boolean>
 ```
 
 ***

@@ -5,22 +5,21 @@
 Listing of Interconnects for a specific Status for the session Network/Mailbox. May be limited in scope by ECGridID and maximum number of days old.
 
 ```C#
-  public InterconnectIDInfo[] InterconnectListByStatus(string SessionID, 
-                                                       int NetworkID, 
-                                                       int MailboxID, 
-                                                       StatusInterconnect IntStatus, 
-                                                       int ECGridID, 
-                                                       short MaxDays)
+  public InterconnectIDInfo[] InterconnectListByStatusEx(string SessionID,
+                                                         int NetworkID,
+                                                         int MailboxID,
+                                                         StatusInterconnect IntStatus,
+                                                         int ECGridID,
+                                                         short MaxDays)
 ```
 
 ***
 
-## Parameters:
-
+## Parameters
   * [SessionID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#sessionid) - String - GUID
   * [NetworkID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#networkid) - Integer
-  * [MailboxID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#ecgridid) - Integer
-  * [IntStatus](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#status) - Short
+  * [MailboxID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#mailboxid) - Integer
+  * [IntStatus](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#intstatus) - StatusInterconnect
   * [ECGridID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#ecgridid) - Integer
   * [MaxDays](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#maxdays) - Short
 
@@ -83,21 +82,21 @@ catch (Exception ex){ Console.WriteLine("Unhandled Exception: " + ex.ToString())
 
 ***
 
-## SOAP 1.1 
+## SOAP 1.1
 
-The following is a sample SOAP 1.1 request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample SOAP 1.1 request and response.  The placeholders shown need to be replaced with actual values.
 
 ```XML
-POST /v3.2/prod/ecgridos.asmx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: text/xml; charset=utf-8
 Content-Length: length
-SOAPAction: "http://ecgridos.net/InterconnectListByStatusEx"
+SOAPAction: "https://os.ecgrid.io/InterconnectListByStatusEx"
 
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <InterconnectListByStatusEx xmlns="http://ecgridos.net/">
+    <InterconnectListByStatusEx xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
       <NetworkID>int</NetworkID>
       <MailboxID>int</MailboxID>
@@ -117,7 +116,7 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <InterconnectListByStatusExResponse xmlns="http://ecgridos.net/">
+    <InterconnectListByStatusExResponse xmlns="https://os.ecgrid.io/">
       <InterconnectListByStatusExResult>
         <InterconnectIDInfo>
           <InterconnectID>int</InterconnectID>
@@ -191,6 +190,7 @@ Content-Length: length
             <UseType>Undefined or Test or Production or TestAndProduction</UseType>
             <Owner xsi:nil="true" />
             <OwnerInfo xsi:nil="true" />
+            <Config xsi:nil="true" />
           </TP1>
           <AS2ID1>string</AS2ID1>
           <Reference1>string</Reference1>
@@ -209,6 +209,7 @@ Content-Length: length
             <UseType>Undefined or Test or Production or TestAndProduction</UseType>
             <Owner xsi:nil="true" />
             <OwnerInfo xsi:nil="true" />
+            <Config xsi:nil="true" />
           </TP2>
           <AS2ID2>string</AS2ID2>
           <Reference2>string</Reference2>
@@ -307,6 +308,7 @@ Content-Length: length
             <UseType>Undefined or Test or Production or TestAndProduction</UseType>
             <Owner xsi:nil="true" />
             <OwnerInfo xsi:nil="true" />
+            <Config xsi:nil="true" />
           </TP1>
           <AS2ID1>string</AS2ID1>
           <Reference1>string</Reference1>
@@ -325,6 +327,7 @@ Content-Length: length
             <UseType>Undefined or Test or Production or TestAndProduction</UseType>
             <Owner xsi:nil="true" />
             <OwnerInfo xsi:nil="true" />
+            <Config xsi:nil="true" />
           </TP2>
           <AS2ID2>string</AS2ID2>
           <Reference2>string</Reference2>
@@ -356,23 +359,22 @@ Content-Length: length
   </soap:Body>
 </soap:Envelope>
 ```
-
 ***
 
 ## SOAP 1.2
 
-The following is a sample SOAP 1.2 request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample SOAP 1.2 request and response.  The placeholders shown need to be replaced with actual values.
 
 ```XML
-POST /v3.2/prod/ecgridos.asmx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: application/soap+xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <InterconnectListByStatusEx xmlns="http://ecgridos.net/">
+    <InterconnectListByStatusEx xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
       <NetworkID>int</NetworkID>
       <MailboxID>int</MailboxID>
@@ -392,7 +394,7 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <InterconnectListByStatusExResponse xmlns="http://ecgridos.net/">
+    <InterconnectListByStatusExResponse xmlns="https://os.ecgrid.io/">
       <InterconnectListByStatusExResult>
         <InterconnectIDInfo>
           <InterconnectID>int</InterconnectID>
@@ -466,6 +468,7 @@ Content-Length: length
             <UseType>Undefined or Test or Production or TestAndProduction</UseType>
             <Owner xsi:nil="true" />
             <OwnerInfo xsi:nil="true" />
+            <Config xsi:nil="true" />
           </TP1>
           <AS2ID1>string</AS2ID1>
           <Reference1>string</Reference1>
@@ -484,6 +487,7 @@ Content-Length: length
             <UseType>Undefined or Test or Production or TestAndProduction</UseType>
             <Owner xsi:nil="true" />
             <OwnerInfo xsi:nil="true" />
+            <Config xsi:nil="true" />
           </TP2>
           <AS2ID2>string</AS2ID2>
           <Reference2>string</Reference2>
@@ -582,6 +586,7 @@ Content-Length: length
             <UseType>Undefined or Test or Production or TestAndProduction</UseType>
             <Owner xsi:nil="true" />
             <OwnerInfo xsi:nil="true" />
+            <Config xsi:nil="true" />
           </TP1>
           <AS2ID1>string</AS2ID1>
           <Reference1>string</Reference1>
@@ -600,6 +605,7 @@ Content-Length: length
             <UseType>Undefined or Test or Production or TestAndProduction</UseType>
             <Owner xsi:nil="true" />
             <OwnerInfo xsi:nil="true" />
+            <Config xsi:nil="true" />
           </TP2>
           <AS2ID2>string</AS2ID2>
           <Reference2>string</Reference2>
@@ -631,16 +637,16 @@ Content-Length: length
   </soap12:Body>
 </soap12:Envelope>
 ```
-
 ***
 
 ## HTTP GET
 
-The following is a sample HTTP GET request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample HTTP GET request and response.  The placeholders shown need to be replaced with actual values.
 
 ```HTTP
-GET /v3.2/prod/ecgridos.asmx/InterconnectListByStatusEx?SessionID=string&NetworkID=string&MailboxID=string&IntStatus=string&ECGridID=string&MaxDays=string HTTP/1.1
-Host: ecgridos.net
+GET /v4.1/prod/ECGridOS.asmx/InterconnectListByStatusEx?SessionID=string&NetworkID=string&MailboxID=string&IntStatus=string&ECGridID=string&MaxDays=string HTTP/1.1
+Host: os.ecgrid.io
+
 ```
 
 ```XML
@@ -649,7 +655,7 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<ArrayOfInterconnectIDInfo xmlns="http://ecgridos.net/">
+<ArrayOfInterconnectIDInfo xmlns="https://os.ecgrid.io/">
   <InterconnectIDInfo>
     <InterconnectID>int</InterconnectID>
     <UniqueID>string</UniqueID>
@@ -754,6 +760,18 @@ Content-Length: length
         <LastTraffic>dateTime</LastTraffic>
         <RoutingGroup>ProductionA or ProductionB or Migration1 or Migration2 or NetOpsOnly1 or NetOpsOnly2 or ManagedFileTransfer or SuperHub or Test or Suspense1 or Suspense2 or Suspense3</RoutingGroup>
       </OwnerInfo>
+      <Config>
+        <InBoxTimeout>short</InBoxTimeout>
+        <SegTerm>unsignedByte</SegTerm>
+        <ElmSep>unsignedByte</ElmSep>
+        <SubElmSep>unsignedByte</SubElmSep>
+        <EBCDICFilter>short</EBCDICFilter>
+        <FTPasciiFilter>boolean</FTPasciiFilter>
+        <LowPassFilter>boolean</LowPassFilter>
+        <MailbagPassThrough>boolean</MailbagPassThrough>
+        <DeleteOnDownload>boolean</DeleteOnDownload>
+        <StripDirectedEnvelope>boolean</StripDirectedEnvelope>
+      </Config>
     </TP1>
     <AS2ID1>string</AS2ID1>
     <Reference1>string</Reference1>
@@ -804,6 +822,18 @@ Content-Length: length
         <LastTraffic>dateTime</LastTraffic>
         <RoutingGroup>ProductionA or ProductionB or Migration1 or Migration2 or NetOpsOnly1 or NetOpsOnly2 or ManagedFileTransfer or SuperHub or Test or Suspense1 or Suspense2 or Suspense3</RoutingGroup>
       </OwnerInfo>
+      <Config>
+        <InBoxTimeout>short</InBoxTimeout>
+        <SegTerm>unsignedByte</SegTerm>
+        <ElmSep>unsignedByte</ElmSep>
+        <SubElmSep>unsignedByte</SubElmSep>
+        <EBCDICFilter>short</EBCDICFilter>
+        <FTPasciiFilter>boolean</FTPasciiFilter>
+        <LowPassFilter>boolean</LowPassFilter>
+        <MailbagPassThrough>boolean</MailbagPassThrough>
+        <DeleteOnDownload>boolean</DeleteOnDownload>
+        <StripDirectedEnvelope>boolean</StripDirectedEnvelope>
+      </Config>
     </TP2>
     <AS2ID2>string</AS2ID2>
     <Reference2>string</Reference2>
@@ -934,6 +964,18 @@ Content-Length: length
         <LastTraffic>dateTime</LastTraffic>
         <RoutingGroup>ProductionA or ProductionB or Migration1 or Migration2 or NetOpsOnly1 or NetOpsOnly2 or ManagedFileTransfer or SuperHub or Test or Suspense1 or Suspense2 or Suspense3</RoutingGroup>
       </OwnerInfo>
+      <Config>
+        <InBoxTimeout>short</InBoxTimeout>
+        <SegTerm>unsignedByte</SegTerm>
+        <ElmSep>unsignedByte</ElmSep>
+        <SubElmSep>unsignedByte</SubElmSep>
+        <EBCDICFilter>short</EBCDICFilter>
+        <FTPasciiFilter>boolean</FTPasciiFilter>
+        <LowPassFilter>boolean</LowPassFilter>
+        <MailbagPassThrough>boolean</MailbagPassThrough>
+        <DeleteOnDownload>boolean</DeleteOnDownload>
+        <StripDirectedEnvelope>boolean</StripDirectedEnvelope>
+      </Config>
     </TP1>
     <AS2ID1>string</AS2ID1>
     <Reference1>string</Reference1>
@@ -984,6 +1026,18 @@ Content-Length: length
         <LastTraffic>dateTime</LastTraffic>
         <RoutingGroup>ProductionA or ProductionB or Migration1 or Migration2 or NetOpsOnly1 or NetOpsOnly2 or ManagedFileTransfer or SuperHub or Test or Suspense1 or Suspense2 or Suspense3</RoutingGroup>
       </OwnerInfo>
+      <Config>
+        <InBoxTimeout>short</InBoxTimeout>
+        <SegTerm>unsignedByte</SegTerm>
+        <ElmSep>unsignedByte</ElmSep>
+        <SubElmSep>unsignedByte</SubElmSep>
+        <EBCDICFilter>short</EBCDICFilter>
+        <FTPasciiFilter>boolean</FTPasciiFilter>
+        <LowPassFilter>boolean</LowPassFilter>
+        <MailbagPassThrough>boolean</MailbagPassThrough>
+        <DeleteOnDownload>boolean</DeleteOnDownload>
+        <StripDirectedEnvelope>boolean</StripDirectedEnvelope>
+      </Config>
     </TP2>
     <AS2ID2>string</AS2ID2>
     <Reference2>string</Reference2>
@@ -1012,16 +1066,15 @@ Content-Length: length
   </InterconnectIDInfo>
 </ArrayOfInterconnectIDInfo>
 ```
-
 ***
 
 ## HTTP POST
 
-The following is a sample HTTP POST request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample HTTP POST request and response.  The placeholders shown need to be replaced with actual values.
 
 ```HTTP
-POST /v3.2/prod/ecgridos.asmx/InterconnectListByStatusEx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx/InterconnectListByStatusEx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: application/x-www-form-urlencoded
 Content-Length: length
 
@@ -1034,7 +1087,7 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<ArrayOfInterconnectIDInfo xmlns="http://ecgridos.net/">
+<ArrayOfInterconnectIDInfo xmlns="https://os.ecgrid.io/">
   <InterconnectIDInfo>
     <InterconnectID>int</InterconnectID>
     <UniqueID>string</UniqueID>
@@ -1139,6 +1192,18 @@ Content-Length: length
         <LastTraffic>dateTime</LastTraffic>
         <RoutingGroup>ProductionA or ProductionB or Migration1 or Migration2 or NetOpsOnly1 or NetOpsOnly2 or ManagedFileTransfer or SuperHub or Test or Suspense1 or Suspense2 or Suspense3</RoutingGroup>
       </OwnerInfo>
+      <Config>
+        <InBoxTimeout>short</InBoxTimeout>
+        <SegTerm>unsignedByte</SegTerm>
+        <ElmSep>unsignedByte</ElmSep>
+        <SubElmSep>unsignedByte</SubElmSep>
+        <EBCDICFilter>short</EBCDICFilter>
+        <FTPasciiFilter>boolean</FTPasciiFilter>
+        <LowPassFilter>boolean</LowPassFilter>
+        <MailbagPassThrough>boolean</MailbagPassThrough>
+        <DeleteOnDownload>boolean</DeleteOnDownload>
+        <StripDirectedEnvelope>boolean</StripDirectedEnvelope>
+      </Config>
     </TP1>
     <AS2ID1>string</AS2ID1>
     <Reference1>string</Reference1>
@@ -1189,6 +1254,18 @@ Content-Length: length
         <LastTraffic>dateTime</LastTraffic>
         <RoutingGroup>ProductionA or ProductionB or Migration1 or Migration2 or NetOpsOnly1 or NetOpsOnly2 or ManagedFileTransfer or SuperHub or Test or Suspense1 or Suspense2 or Suspense3</RoutingGroup>
       </OwnerInfo>
+      <Config>
+        <InBoxTimeout>short</InBoxTimeout>
+        <SegTerm>unsignedByte</SegTerm>
+        <ElmSep>unsignedByte</ElmSep>
+        <SubElmSep>unsignedByte</SubElmSep>
+        <EBCDICFilter>short</EBCDICFilter>
+        <FTPasciiFilter>boolean</FTPasciiFilter>
+        <LowPassFilter>boolean</LowPassFilter>
+        <MailbagPassThrough>boolean</MailbagPassThrough>
+        <DeleteOnDownload>boolean</DeleteOnDownload>
+        <StripDirectedEnvelope>boolean</StripDirectedEnvelope>
+      </Config>
     </TP2>
     <AS2ID2>string</AS2ID2>
     <Reference2>string</Reference2>
@@ -1319,6 +1396,18 @@ Content-Length: length
         <LastTraffic>dateTime</LastTraffic>
         <RoutingGroup>ProductionA or ProductionB or Migration1 or Migration2 or NetOpsOnly1 or NetOpsOnly2 or ManagedFileTransfer or SuperHub or Test or Suspense1 or Suspense2 or Suspense3</RoutingGroup>
       </OwnerInfo>
+      <Config>
+        <InBoxTimeout>short</InBoxTimeout>
+        <SegTerm>unsignedByte</SegTerm>
+        <ElmSep>unsignedByte</ElmSep>
+        <SubElmSep>unsignedByte</SubElmSep>
+        <EBCDICFilter>short</EBCDICFilter>
+        <FTPasciiFilter>boolean</FTPasciiFilter>
+        <LowPassFilter>boolean</LowPassFilter>
+        <MailbagPassThrough>boolean</MailbagPassThrough>
+        <DeleteOnDownload>boolean</DeleteOnDownload>
+        <StripDirectedEnvelope>boolean</StripDirectedEnvelope>
+      </Config>
     </TP1>
     <AS2ID1>string</AS2ID1>
     <Reference1>string</Reference1>
@@ -1369,6 +1458,18 @@ Content-Length: length
         <LastTraffic>dateTime</LastTraffic>
         <RoutingGroup>ProductionA or ProductionB or Migration1 or Migration2 or NetOpsOnly1 or NetOpsOnly2 or ManagedFileTransfer or SuperHub or Test or Suspense1 or Suspense2 or Suspense3</RoutingGroup>
       </OwnerInfo>
+      <Config>
+        <InBoxTimeout>short</InBoxTimeout>
+        <SegTerm>unsignedByte</SegTerm>
+        <ElmSep>unsignedByte</ElmSep>
+        <SubElmSep>unsignedByte</SubElmSep>
+        <EBCDICFilter>short</EBCDICFilter>
+        <FTPasciiFilter>boolean</FTPasciiFilter>
+        <LowPassFilter>boolean</LowPassFilter>
+        <MailbagPassThrough>boolean</MailbagPassThrough>
+        <DeleteOnDownload>boolean</DeleteOnDownload>
+        <StripDirectedEnvelope>boolean</StripDirectedEnvelope>
+      </Config>
     </TP2>
     <AS2ID2>string</AS2ID2>
     <Reference2>string</Reference2>

@@ -5,31 +5,33 @@
 Add a Carbon Copy which is billed to the Session Network/Mailbox.
 
 ```C#
-public int CarbonCopyAdd(
-                         string SessionID, 
-                         int ECGridIDFrom, 
-                         int ECGridIDTo, 
-                         int ECGridIDCCFrom, 
-                         int ECGridIDCCTo, 
-                         string TransactionSet)
+  public int CarbonCopyAdd(string SessionID,
+                           int ECGridIDFrom,
+                           int ECGridIDTo,
+                           int ECGridIDCCFrom,
+                           int ECGridIDCCTo,
+                           string GSFrom,
+                           string GSTo,
+                           string TransactionSet)
 ```
 
 ***
 
-## Parameters:
-
+## Parameters
   * [SessionID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#sessionid) - String - GUID
   * [ECGridIDFrom](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#ecgrididfrom) - Integer
   * [ECGridIDTo](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#ecgrididto) - Integer
   * [ECGridIDCCFrom](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#ecgrididccfrom) - Integer
-  * [ECGridIDCCTo](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#ecgrididccto) - Integer 
-  * [TransactionSet](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#transactionset) - String(0,20)
+  * [ECGridIDCCTo](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#ecgrididccto) - Integer
+  * [GSFrom](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#gsfrom) - string
+  * [GSTo](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#gsto) - string
+  * [TransactionSet](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#transactionset) - String
 
 ***
 
 ## Returns
 
-  CarbonCopyID - The value assigned to a specific Carbon Copy entry. - Integer
+   int
 
 ***
 
@@ -86,26 +88,28 @@ catch (Exception ex){ Console.WriteLine("Unhandled Exception: " + ex.ToString())
 
 ***
 
-## SOAP 1.1 
+## SOAP 1.1
 
-The following is a sample SOAP 1.1 request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample SOAP 1.1 request and response.  The placeholders shown need to be replaced with actual values.
 
 ```XML
-POST /v3.2/prod/ecgridos.asmx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: text/xml; charset=utf-8
 Content-Length: length
-SOAPAction: "http://ecgridos.net/CarbonCopyAdd"
+SOAPAction: "https://os.ecgrid.io/CarbonCopyAdd"
 
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <CarbonCopyAdd xmlns="http://ecgridos.net/">
+    <CarbonCopyAdd xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
       <ECGridIDFrom>int</ECGridIDFrom>
       <ECGridIDTo>int</ECGridIDTo>
       <ECGridIDCCFrom>int</ECGridIDCCFrom>
       <ECGridIDCCTo>int</ECGridIDCCTo>
+      <GSFrom>string</GSFrom>
+      <GSTo>string</GSTo>
       <TransactionSet>string</TransactionSet>
     </CarbonCopyAdd>
   </soap:Body>
@@ -120,34 +124,35 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <CarbonCopyAddResponse xmlns="http://ecgridos.net/">
+    <CarbonCopyAddResponse xmlns="https://os.ecgrid.io/">
       <CarbonCopyAddResult>int</CarbonCopyAddResult>
     </CarbonCopyAddResponse>
   </soap:Body>
 </soap:Envelope>
 ```
-
 ***
 
 ## SOAP 1.2
 
-The following is a sample SOAP 1.2 request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample SOAP 1.2 request and response.  The placeholders shown need to be replaced with actual values.
 
 ```XML
-POST /v3.2/prod/ecgridos.asmx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: application/soap+xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <CarbonCopyAdd xmlns="http://ecgridos.net/">
+    <CarbonCopyAdd xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
       <ECGridIDFrom>int</ECGridIDFrom>
       <ECGridIDTo>int</ECGridIDTo>
       <ECGridIDCCFrom>int</ECGridIDCCFrom>
       <ECGridIDCCTo>int</ECGridIDCCTo>
+      <GSFrom>string</GSFrom>
+      <GSTo>string</GSTo>
       <TransactionSet>string</TransactionSet>
     </CarbonCopyAdd>
   </soap12:Body>
@@ -162,22 +167,22 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <CarbonCopyAddResponse xmlns="http://ecgridos.net/">
+    <CarbonCopyAddResponse xmlns="https://os.ecgrid.io/">
       <CarbonCopyAddResult>int</CarbonCopyAddResult>
     </CarbonCopyAddResponse>
   </soap12:Body>
 </soap12:Envelope>
 ```
-
 ***
 
 ## HTTP GET
 
-The following is a sample HTTP GET request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample HTTP GET request and response.  The placeholders shown need to be replaced with actual values.
 
 ```HTTP
-GET /v3.2/prod/ecgridos.asmx/CarbonCopyAdd?SessionID=string&ECGridIDFrom=string&ECGridIDTo=string&ECGridIDCCFrom=string&ECGridIDCCTo=string&TransactionSet=string HTTP/1.1
-Host: ecgridos.net
+GET /v4.1/prod/ECGridOS.asmx/CarbonCopyAdd?SessionID=string&ECGridIDFrom=string&ECGridIDTo=string&ECGridIDCCFrom=string&ECGridIDCCTo=string&GSFrom=string&GSTo=string&TransactionSet=string HTTP/1.1
+Host: os.ecgrid.io
+
 ```
 
 ```XML
@@ -186,22 +191,21 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<int xmlns="http://ecgridos.net/">int</int>
+<int xmlns="https://os.ecgrid.io/">int</int>
 ```
-
 ***
 
 ## HTTP POST
 
-The following is a sample HTTP POST request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample HTTP POST request and response.  The placeholders shown need to be replaced with actual values.
 
 ```HTTP
-POST /v3.2/prod/ecgridos.asmx/CarbonCopyAdd HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx/CarbonCopyAdd HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: application/x-www-form-urlencoded
 Content-Length: length
 
-SessionID=string&ECGridIDFrom=string&ECGridIDTo=string&ECGridIDCCFrom=string&ECGridIDCCTo=string&TransactionSet=string
+SessionID=string&ECGridIDFrom=string&ECGridIDTo=string&ECGridIDCCFrom=string&ECGridIDCCTo=string&GSFrom=string&GSTo=string&TransactionSet=string
 ```
 
 ```XML
@@ -210,7 +214,7 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<int xmlns="http://ecgridos.net/">int</int>
+<int xmlns="https://os.ecgrid.io/">int</int>
 ```
 
 ***

@@ -5,26 +5,24 @@
 InBox Interchange List for a specified Network/Mailbox.
 
 ```C#
-public InterchangeIDInfo[] InterchangeInBoxEx(
-                                            string SessionID, 
-                                            int NetworkID,
-                                            int MailboxID,
-                                            System.DateTime BeginDate, 
-                                            System.DateTime EndDate, 
-                                            int ECGridIDFrom, 
-                                            int ECGridIDTo, 
-                                            string InterchangeControlID)
+  public InterchangeIDInfo[] InterchangeInBoxEx(string SessionID,
+                                                int NetworkID,
+                                                int MailboxID,
+                                                dateTime BeginDate,
+                                                dateTime EndDate,
+                                                int ECGridIDFrom,
+                                                int ECGridIDTo,
+                                                string InterchangeControlID)
 ```
 
 ***
 
-## Parameters:
-
+## Parameters
   * [SessionID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#sessionid) - String - GUID
   * [NetworkID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#networkid) - Integer
   * [MailboxID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#mailboxid) - Integer
-  * [BeginDate](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#begindate) - DateTime
-  * [EndDate](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#enddate) - DateTime
+  * [BeginDate](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#begindate) - System.DateTime
+  * [EndDate](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#enddate) - System.DateTime
   * [ECGridIDFrom](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#ecgrididfrom) - Integer
   * [ECGridIDTo](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#ecgrididto) - Integer
   * [InterchangeControlID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#interchangecontrolid) - String
@@ -33,12 +31,7 @@ public InterchangeIDInfo[] InterchangeInBoxEx(
 
 ## Returns
 
-   [InterchangeIDInfo](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeIDInfo)[]
-
-***
-
-## Remarks
-
+   [InterchangeIDInfo[]](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeIDInfo)
 
 ***
 
@@ -82,21 +75,21 @@ catch (Exception ex){ Console.WriteLine("Unhandled Exception: " + ex.ToString())
 
 ***
 
-## SOAP 1.1 
+## SOAP 1.1
 
-The following is a sample SOAP 1.1 request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample SOAP 1.1 request and response.  The placeholders shown need to be replaced with actual values.
 
 ```XML
-POST /v3.2/prod/ecgridos.asmx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: text/xml; charset=utf-8
 Content-Length: length
-SOAPAction: "http://ecgridos.net/InterchangeInBoxEx"
+SOAPAction: "https://os.ecgrid.io/InterchangeInBoxEx"
 
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <InterchangeInBoxEx xmlns="http://ecgridos.net/">
+    <InterchangeInBoxEx xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
       <NetworkID>int</NetworkID>
       <MailboxID>int</MailboxID>
@@ -118,10 +111,10 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <InterchangeInBoxExResponse xmlns="http://ecgridos.net/">
+    <InterchangeInBoxExResponse xmlns="https://os.ecgrid.io/">
       <InterchangeInBoxExResult>
         <InterchangeIDInfo>
-          <InterchangeID>long</InterchangeID>
+          <InterchangeID>int</InterchangeID>
           <InterchangeProcessDate>dateTime</InterchangeProcessDate>
           <NetworkIDFrom>int</NetworkIDFrom>
           <NetworkNameFrom>string</NetworkNameFrom>
@@ -129,10 +122,11 @@ Content-Length: length
           <NetworkIDTo>int</NetworkIDTo>
           <NetworkNameTo>string</NetworkNameTo>
           <MailboxIDTo>int</MailboxIDTo>
-          <Standard>X12 or EDIFACT or TRADACOMS or VDA or XML or TXT or PDF or Binary</Standard>
+          <Standard>X12 or EDIFACT or TRADACOMS or VDA or XML or TXT or PDF or Binary or PEPPOL</Standard>
           <Bytes>int</Bytes>
           <InterchangeControlID>string</InterchangeControlID>
           <InterchangeDateTime>dateTime</InterchangeDateTime>
+          <ArchiveDate>dateTime</ArchiveDate>
           <StatusDate>dateTime</StatusDate>
           <StatusCode>string</StatusCode>
           <StatusMessage>string</StatusMessage>
@@ -153,6 +147,7 @@ Content-Length: length
             <UseType>Undefined or Test or Production or TestAndProduction</UseType>
             <Owner xsi:nil="true" />
             <OwnerInfo xsi:nil="true" />
+            <Config xsi:nil="true" />
           </TPFrom>
           <TPTo>
             <ECGridID>int</ECGridID>
@@ -169,6 +164,7 @@ Content-Length: length
             <UseType>Undefined or Test or Production or TestAndProduction</UseType>
             <Owner xsi:nil="true" />
             <OwnerInfo xsi:nil="true" />
+            <Config xsi:nil="true" />
           </TPTo>
           <Parcels>
             <ParcelIDInfo xsi:nil="true" />
@@ -176,7 +172,7 @@ Content-Length: length
           </Parcels>
         </InterchangeIDInfo>
         <InterchangeIDInfo>
-          <InterchangeID>long</InterchangeID>
+          <InterchangeID>int</InterchangeID>
           <InterchangeProcessDate>dateTime</InterchangeProcessDate>
           <NetworkIDFrom>int</NetworkIDFrom>
           <NetworkNameFrom>string</NetworkNameFrom>
@@ -184,10 +180,11 @@ Content-Length: length
           <NetworkIDTo>int</NetworkIDTo>
           <NetworkNameTo>string</NetworkNameTo>
           <MailboxIDTo>int</MailboxIDTo>
-          <Standard>X12 or EDIFACT or TRADACOMS or VDA or XML or TXT or PDF or Binary</Standard>
+          <Standard>X12 or EDIFACT or TRADACOMS or VDA or XML or TXT or PDF or Binary or PEPPOL</Standard>
           <Bytes>int</Bytes>
           <InterchangeControlID>string</InterchangeControlID>
           <InterchangeDateTime>dateTime</InterchangeDateTime>
+          <ArchiveDate>dateTime</ArchiveDate>
           <StatusDate>dateTime</StatusDate>
           <StatusCode>string</StatusCode>
           <StatusMessage>string</StatusMessage>
@@ -208,6 +205,7 @@ Content-Length: length
             <UseType>Undefined or Test or Production or TestAndProduction</UseType>
             <Owner xsi:nil="true" />
             <OwnerInfo xsi:nil="true" />
+            <Config xsi:nil="true" />
           </TPFrom>
           <TPTo>
             <ECGridID>int</ECGridID>
@@ -224,6 +222,7 @@ Content-Length: length
             <UseType>Undefined or Test or Production or TestAndProduction</UseType>
             <Owner xsi:nil="true" />
             <OwnerInfo xsi:nil="true" />
+            <Config xsi:nil="true" />
           </TPTo>
           <Parcels>
             <ParcelIDInfo xsi:nil="true" />
@@ -235,23 +234,22 @@ Content-Length: length
   </soap:Body>
 </soap:Envelope>
 ```
-
 ***
 
 ## SOAP 1.2
 
-The following is a sample SOAP 1.2 request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample SOAP 1.2 request and response.  The placeholders shown need to be replaced with actual values.
 
 ```XML
-POST /v3.2/prod/ecgridos.asmx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: application/soap+xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <InterchangeInBoxEx xmlns="http://ecgridos.net/">
+    <InterchangeInBoxEx xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
       <NetworkID>int</NetworkID>
       <MailboxID>int</MailboxID>
@@ -273,10 +271,10 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <InterchangeInBoxExResponse xmlns="http://ecgridos.net/">
+    <InterchangeInBoxExResponse xmlns="https://os.ecgrid.io/">
       <InterchangeInBoxExResult>
         <InterchangeIDInfo>
-          <InterchangeID>long</InterchangeID>
+          <InterchangeID>int</InterchangeID>
           <InterchangeProcessDate>dateTime</InterchangeProcessDate>
           <NetworkIDFrom>int</NetworkIDFrom>
           <NetworkNameFrom>string</NetworkNameFrom>
@@ -284,10 +282,11 @@ Content-Length: length
           <NetworkIDTo>int</NetworkIDTo>
           <NetworkNameTo>string</NetworkNameTo>
           <MailboxIDTo>int</MailboxIDTo>
-          <Standard>X12 or EDIFACT or TRADACOMS or VDA or XML or TXT or PDF or Binary</Standard>
+          <Standard>X12 or EDIFACT or TRADACOMS or VDA or XML or TXT or PDF or Binary or PEPPOL</Standard>
           <Bytes>int</Bytes>
           <InterchangeControlID>string</InterchangeControlID>
           <InterchangeDateTime>dateTime</InterchangeDateTime>
+          <ArchiveDate>dateTime</ArchiveDate>
           <StatusDate>dateTime</StatusDate>
           <StatusCode>string</StatusCode>
           <StatusMessage>string</StatusMessage>
@@ -308,6 +307,7 @@ Content-Length: length
             <UseType>Undefined or Test or Production or TestAndProduction</UseType>
             <Owner xsi:nil="true" />
             <OwnerInfo xsi:nil="true" />
+            <Config xsi:nil="true" />
           </TPFrom>
           <TPTo>
             <ECGridID>int</ECGridID>
@@ -324,6 +324,7 @@ Content-Length: length
             <UseType>Undefined or Test or Production or TestAndProduction</UseType>
             <Owner xsi:nil="true" />
             <OwnerInfo xsi:nil="true" />
+            <Config xsi:nil="true" />
           </TPTo>
           <Parcels>
             <ParcelIDInfo xsi:nil="true" />
@@ -331,7 +332,7 @@ Content-Length: length
           </Parcels>
         </InterchangeIDInfo>
         <InterchangeIDInfo>
-          <InterchangeID>long</InterchangeID>
+          <InterchangeID>int</InterchangeID>
           <InterchangeProcessDate>dateTime</InterchangeProcessDate>
           <NetworkIDFrom>int</NetworkIDFrom>
           <NetworkNameFrom>string</NetworkNameFrom>
@@ -339,10 +340,11 @@ Content-Length: length
           <NetworkIDTo>int</NetworkIDTo>
           <NetworkNameTo>string</NetworkNameTo>
           <MailboxIDTo>int</MailboxIDTo>
-          <Standard>X12 or EDIFACT or TRADACOMS or VDA or XML or TXT or PDF or Binary</Standard>
+          <Standard>X12 or EDIFACT or TRADACOMS or VDA or XML or TXT or PDF or Binary or PEPPOL</Standard>
           <Bytes>int</Bytes>
           <InterchangeControlID>string</InterchangeControlID>
           <InterchangeDateTime>dateTime</InterchangeDateTime>
+          <ArchiveDate>dateTime</ArchiveDate>
           <StatusDate>dateTime</StatusDate>
           <StatusCode>string</StatusCode>
           <StatusMessage>string</StatusMessage>
@@ -363,6 +365,7 @@ Content-Length: length
             <UseType>Undefined or Test or Production or TestAndProduction</UseType>
             <Owner xsi:nil="true" />
             <OwnerInfo xsi:nil="true" />
+            <Config xsi:nil="true" />
           </TPFrom>
           <TPTo>
             <ECGridID>int</ECGridID>
@@ -379,6 +382,7 @@ Content-Length: length
             <UseType>Undefined or Test or Production or TestAndProduction</UseType>
             <Owner xsi:nil="true" />
             <OwnerInfo xsi:nil="true" />
+            <Config xsi:nil="true" />
           </TPTo>
           <Parcels>
             <ParcelIDInfo xsi:nil="true" />
@@ -390,16 +394,16 @@ Content-Length: length
   </soap12:Body>
 </soap12:Envelope>
 ```
-
 ***
 
 ## HTTP GET
 
-The following is a sample HTTP GET request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample HTTP GET request and response.  The placeholders shown need to be replaced with actual values.
 
 ```HTTP
-GET /v3.2/prod/ecgridos.asmx/InterchangeInBoxEx?SessionID=string&NetworkID=string&MailboxID=string&BeginDate=string&EndDate=string&ECGridIDFrom=string&ECGridIDTo=string&InterchangeControlID=string HTTP/1.1
-Host: ecgridos.net
+GET /v4.1/prod/ECGridOS.asmx/InterchangeInBoxEx?SessionID=string&NetworkID=string&MailboxID=string&BeginDate=string&EndDate=string&ECGridIDFrom=string&ECGridIDTo=string&InterchangeControlID=string HTTP/1.1
+Host: os.ecgrid.io
+
 ```
 
 ```XML
@@ -408,9 +412,9 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<ArrayOfInterchangeIDInfo xmlns="http://ecgridos.net/">
+<ArrayOfInterchangeIDInfo xmlns="https://os.ecgrid.io/">
   <InterchangeIDInfo>
-    <InterchangeID>long</InterchangeID>
+    <InterchangeID>int</InterchangeID>
     <InterchangeProcessDate>dateTime</InterchangeProcessDate>
     <NetworkIDFrom>int</NetworkIDFrom>
     <NetworkNameFrom>string</NetworkNameFrom>
@@ -418,10 +422,11 @@ Content-Length: length
     <NetworkIDTo>int</NetworkIDTo>
     <NetworkNameTo>string</NetworkNameTo>
     <MailboxIDTo>int</MailboxIDTo>
-    <Standard>X12 or EDIFACT or TRADACOMS or VDA or XML or TXT or PDF or Binary</Standard>
+    <Standard>X12 or EDIFACT or TRADACOMS or VDA or XML or TXT or PDF or Binary or PEPPOL</Standard>
     <Bytes>int</Bytes>
     <InterchangeControlID>string</InterchangeControlID>
     <InterchangeDateTime>dateTime</InterchangeDateTime>
+    <ArchiveDate>dateTime</ArchiveDate>
     <StatusDate>dateTime</StatusDate>
     <StatusCode>string</StatusCode>
     <StatusMessage>string</StatusMessage>
@@ -474,6 +479,18 @@ Content-Length: length
         <LastTraffic>dateTime</LastTraffic>
         <RoutingGroup>ProductionA or ProductionB or Migration1 or Migration2 or NetOpsOnly1 or NetOpsOnly2 or ManagedFileTransfer or SuperHub or Test or Suspense1 or Suspense2 or Suspense3</RoutingGroup>
       </OwnerInfo>
+      <Config>
+        <InBoxTimeout>short</InBoxTimeout>
+        <SegTerm>unsignedByte</SegTerm>
+        <ElmSep>unsignedByte</ElmSep>
+        <SubElmSep>unsignedByte</SubElmSep>
+        <EBCDICFilter>short</EBCDICFilter>
+        <FTPasciiFilter>boolean</FTPasciiFilter>
+        <LowPassFilter>boolean</LowPassFilter>
+        <MailbagPassThrough>boolean</MailbagPassThrough>
+        <DeleteOnDownload>boolean</DeleteOnDownload>
+        <StripDirectedEnvelope>boolean</StripDirectedEnvelope>
+      </Config>
     </TPFrom>
     <TPTo>
       <ECGridID>int</ECGridID>
@@ -522,10 +539,21 @@ Content-Length: length
         <LastTraffic>dateTime</LastTraffic>
         <RoutingGroup>ProductionA or ProductionB or Migration1 or Migration2 or NetOpsOnly1 or NetOpsOnly2 or ManagedFileTransfer or SuperHub or Test or Suspense1 or Suspense2 or Suspense3</RoutingGroup>
       </OwnerInfo>
+      <Config>
+        <InBoxTimeout>short</InBoxTimeout>
+        <SegTerm>unsignedByte</SegTerm>
+        <ElmSep>unsignedByte</ElmSep>
+        <SubElmSep>unsignedByte</SubElmSep>
+        <EBCDICFilter>short</EBCDICFilter>
+        <FTPasciiFilter>boolean</FTPasciiFilter>
+        <LowPassFilter>boolean</LowPassFilter>
+        <MailbagPassThrough>boolean</MailbagPassThrough>
+        <DeleteOnDownload>boolean</DeleteOnDownload>
+        <StripDirectedEnvelope>boolean</StripDirectedEnvelope>
+      </Config>
     </TPTo>
     <Parcels>
       <ParcelIDInfo>
-        <ParcelID>long</ParcelID>
         <ParcelBytes>int</ParcelBytes>
         <ParcelDate>dateTime</ParcelDate>
         <ActualBytes>int</ActualBytes>
@@ -539,19 +567,20 @@ Content-Length: length
         <MailboxNameTo>string</MailboxNameTo>
         <FileName>string</FileName>
         <MailbagControlID>string</MailbagControlID>
+        <ArchiveDate>dateTime</ArchiveDate>
         <StatusDate>dateTime</StatusDate>
         <StatusCode>string</StatusCode>
         <StatusMessage>string</StatusMessage>
         <LocalStatus>short</LocalStatus>
         <LocalStatusDate>dateTime</LocalStatusDate>
-        <Valid>Pending or Invalid or Valid or ValidPartialRouted or ValidNoneRouted</Valid>
+        <Valid>Pending or Invalid or Valid or PartialValid or ValidNoneRouted or Duplicate or ZeroByte or VallidRouted or ValidPartialRouted or ValidNoneRoutedx</Valid>
         <Acknowledgment>string</Acknowledgment>
         <Direction>NoDir or OutBox or InBox</Direction>
         <Interchanges d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
         <Log d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
+        <ParcelID>long</ParcelID>
       </ParcelIDInfo>
       <ParcelIDInfo>
-        <ParcelID>long</ParcelID>
         <ParcelBytes>int</ParcelBytes>
         <ParcelDate>dateTime</ParcelDate>
         <ActualBytes>int</ActualBytes>
@@ -565,21 +594,23 @@ Content-Length: length
         <MailboxNameTo>string</MailboxNameTo>
         <FileName>string</FileName>
         <MailbagControlID>string</MailbagControlID>
+        <ArchiveDate>dateTime</ArchiveDate>
         <StatusDate>dateTime</StatusDate>
         <StatusCode>string</StatusCode>
         <StatusMessage>string</StatusMessage>
         <LocalStatus>short</LocalStatus>
         <LocalStatusDate>dateTime</LocalStatusDate>
-        <Valid>Pending or Invalid or Valid or ValidPartialRouted or ValidNoneRouted</Valid>
+        <Valid>Pending or Invalid or Valid or PartialValid or ValidNoneRouted or Duplicate or ZeroByte or VallidRouted or ValidPartialRouted or ValidNoneRoutedx</Valid>
         <Acknowledgment>string</Acknowledgment>
         <Direction>NoDir or OutBox or InBox</Direction>
         <Interchanges d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
         <Log d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
+        <ParcelID>long</ParcelID>
       </ParcelIDInfo>
     </Parcels>
   </InterchangeIDInfo>
   <InterchangeIDInfo>
-    <InterchangeID>long</InterchangeID>
+    <InterchangeID>int</InterchangeID>
     <InterchangeProcessDate>dateTime</InterchangeProcessDate>
     <NetworkIDFrom>int</NetworkIDFrom>
     <NetworkNameFrom>string</NetworkNameFrom>
@@ -587,10 +618,11 @@ Content-Length: length
     <NetworkIDTo>int</NetworkIDTo>
     <NetworkNameTo>string</NetworkNameTo>
     <MailboxIDTo>int</MailboxIDTo>
-    <Standard>X12 or EDIFACT or TRADACOMS or VDA or XML or TXT or PDF or Binary</Standard>
+    <Standard>X12 or EDIFACT or TRADACOMS or VDA or XML or TXT or PDF or Binary or PEPPOL</Standard>
     <Bytes>int</Bytes>
     <InterchangeControlID>string</InterchangeControlID>
     <InterchangeDateTime>dateTime</InterchangeDateTime>
+    <ArchiveDate>dateTime</ArchiveDate>
     <StatusDate>dateTime</StatusDate>
     <StatusCode>string</StatusCode>
     <StatusMessage>string</StatusMessage>
@@ -643,6 +675,18 @@ Content-Length: length
         <LastTraffic>dateTime</LastTraffic>
         <RoutingGroup>ProductionA or ProductionB or Migration1 or Migration2 or NetOpsOnly1 or NetOpsOnly2 or ManagedFileTransfer or SuperHub or Test or Suspense1 or Suspense2 or Suspense3</RoutingGroup>
       </OwnerInfo>
+      <Config>
+        <InBoxTimeout>short</InBoxTimeout>
+        <SegTerm>unsignedByte</SegTerm>
+        <ElmSep>unsignedByte</ElmSep>
+        <SubElmSep>unsignedByte</SubElmSep>
+        <EBCDICFilter>short</EBCDICFilter>
+        <FTPasciiFilter>boolean</FTPasciiFilter>
+        <LowPassFilter>boolean</LowPassFilter>
+        <MailbagPassThrough>boolean</MailbagPassThrough>
+        <DeleteOnDownload>boolean</DeleteOnDownload>
+        <StripDirectedEnvelope>boolean</StripDirectedEnvelope>
+      </Config>
     </TPFrom>
     <TPTo>
       <ECGridID>int</ECGridID>
@@ -691,10 +735,21 @@ Content-Length: length
         <LastTraffic>dateTime</LastTraffic>
         <RoutingGroup>ProductionA or ProductionB or Migration1 or Migration2 or NetOpsOnly1 or NetOpsOnly2 or ManagedFileTransfer or SuperHub or Test or Suspense1 or Suspense2 or Suspense3</RoutingGroup>
       </OwnerInfo>
+      <Config>
+        <InBoxTimeout>short</InBoxTimeout>
+        <SegTerm>unsignedByte</SegTerm>
+        <ElmSep>unsignedByte</ElmSep>
+        <SubElmSep>unsignedByte</SubElmSep>
+        <EBCDICFilter>short</EBCDICFilter>
+        <FTPasciiFilter>boolean</FTPasciiFilter>
+        <LowPassFilter>boolean</LowPassFilter>
+        <MailbagPassThrough>boolean</MailbagPassThrough>
+        <DeleteOnDownload>boolean</DeleteOnDownload>
+        <StripDirectedEnvelope>boolean</StripDirectedEnvelope>
+      </Config>
     </TPTo>
     <Parcels>
       <ParcelIDInfo>
-        <ParcelID>long</ParcelID>
         <ParcelBytes>int</ParcelBytes>
         <ParcelDate>dateTime</ParcelDate>
         <ActualBytes>int</ActualBytes>
@@ -708,19 +763,20 @@ Content-Length: length
         <MailboxNameTo>string</MailboxNameTo>
         <FileName>string</FileName>
         <MailbagControlID>string</MailbagControlID>
+        <ArchiveDate>dateTime</ArchiveDate>
         <StatusDate>dateTime</StatusDate>
         <StatusCode>string</StatusCode>
         <StatusMessage>string</StatusMessage>
         <LocalStatus>short</LocalStatus>
         <LocalStatusDate>dateTime</LocalStatusDate>
-        <Valid>Pending or Invalid or Valid or ValidPartialRouted or ValidNoneRouted</Valid>
+        <Valid>Pending or Invalid or Valid or PartialValid or ValidNoneRouted or Duplicate or ZeroByte or VallidRouted or ValidPartialRouted or ValidNoneRoutedx</Valid>
         <Acknowledgment>string</Acknowledgment>
         <Direction>NoDir or OutBox or InBox</Direction>
         <Interchanges d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
         <Log d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
+        <ParcelID>long</ParcelID>
       </ParcelIDInfo>
       <ParcelIDInfo>
-        <ParcelID>long</ParcelID>
         <ParcelBytes>int</ParcelBytes>
         <ParcelDate>dateTime</ParcelDate>
         <ActualBytes>int</ActualBytes>
@@ -734,31 +790,32 @@ Content-Length: length
         <MailboxNameTo>string</MailboxNameTo>
         <FileName>string</FileName>
         <MailbagControlID>string</MailbagControlID>
+        <ArchiveDate>dateTime</ArchiveDate>
         <StatusDate>dateTime</StatusDate>
         <StatusCode>string</StatusCode>
         <StatusMessage>string</StatusMessage>
         <LocalStatus>short</LocalStatus>
         <LocalStatusDate>dateTime</LocalStatusDate>
-        <Valid>Pending or Invalid or Valid or ValidPartialRouted or ValidNoneRouted</Valid>
+        <Valid>Pending or Invalid or Valid or PartialValid or ValidNoneRouted or Duplicate or ZeroByte or VallidRouted or ValidPartialRouted or ValidNoneRoutedx</Valid>
         <Acknowledgment>string</Acknowledgment>
         <Direction>NoDir or OutBox or InBox</Direction>
         <Interchanges d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
         <Log d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
+        <ParcelID>long</ParcelID>
       </ParcelIDInfo>
     </Parcels>
   </InterchangeIDInfo>
 </ArrayOfInterchangeIDInfo>
 ```
-
 ***
 
 ## HTTP POST
 
-The following is a sample HTTP POST request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample HTTP POST request and response.  The placeholders shown need to be replaced with actual values.
 
 ```HTTP
-POST /v3.2/prod/ecgridos.asmx/InterchangeInBoxEx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx/InterchangeInBoxEx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: application/x-www-form-urlencoded
 Content-Length: length
 
@@ -771,9 +828,9 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<ArrayOfInterchangeIDInfo xmlns="http://ecgridos.net/">
+<ArrayOfInterchangeIDInfo xmlns="https://os.ecgrid.io/">
   <InterchangeIDInfo>
-    <InterchangeID>long</InterchangeID>
+    <InterchangeID>int</InterchangeID>
     <InterchangeProcessDate>dateTime</InterchangeProcessDate>
     <NetworkIDFrom>int</NetworkIDFrom>
     <NetworkNameFrom>string</NetworkNameFrom>
@@ -781,10 +838,11 @@ Content-Length: length
     <NetworkIDTo>int</NetworkIDTo>
     <NetworkNameTo>string</NetworkNameTo>
     <MailboxIDTo>int</MailboxIDTo>
-    <Standard>X12 or EDIFACT or TRADACOMS or VDA or XML or TXT or PDF or Binary</Standard>
+    <Standard>X12 or EDIFACT or TRADACOMS or VDA or XML or TXT or PDF or Binary or PEPPOL</Standard>
     <Bytes>int</Bytes>
     <InterchangeControlID>string</InterchangeControlID>
     <InterchangeDateTime>dateTime</InterchangeDateTime>
+    <ArchiveDate>dateTime</ArchiveDate>
     <StatusDate>dateTime</StatusDate>
     <StatusCode>string</StatusCode>
     <StatusMessage>string</StatusMessage>
@@ -837,6 +895,18 @@ Content-Length: length
         <LastTraffic>dateTime</LastTraffic>
         <RoutingGroup>ProductionA or ProductionB or Migration1 or Migration2 or NetOpsOnly1 or NetOpsOnly2 or ManagedFileTransfer or SuperHub or Test or Suspense1 or Suspense2 or Suspense3</RoutingGroup>
       </OwnerInfo>
+      <Config>
+        <InBoxTimeout>short</InBoxTimeout>
+        <SegTerm>unsignedByte</SegTerm>
+        <ElmSep>unsignedByte</ElmSep>
+        <SubElmSep>unsignedByte</SubElmSep>
+        <EBCDICFilter>short</EBCDICFilter>
+        <FTPasciiFilter>boolean</FTPasciiFilter>
+        <LowPassFilter>boolean</LowPassFilter>
+        <MailbagPassThrough>boolean</MailbagPassThrough>
+        <DeleteOnDownload>boolean</DeleteOnDownload>
+        <StripDirectedEnvelope>boolean</StripDirectedEnvelope>
+      </Config>
     </TPFrom>
     <TPTo>
       <ECGridID>int</ECGridID>
@@ -885,10 +955,21 @@ Content-Length: length
         <LastTraffic>dateTime</LastTraffic>
         <RoutingGroup>ProductionA or ProductionB or Migration1 or Migration2 or NetOpsOnly1 or NetOpsOnly2 or ManagedFileTransfer or SuperHub or Test or Suspense1 or Suspense2 or Suspense3</RoutingGroup>
       </OwnerInfo>
+      <Config>
+        <InBoxTimeout>short</InBoxTimeout>
+        <SegTerm>unsignedByte</SegTerm>
+        <ElmSep>unsignedByte</ElmSep>
+        <SubElmSep>unsignedByte</SubElmSep>
+        <EBCDICFilter>short</EBCDICFilter>
+        <FTPasciiFilter>boolean</FTPasciiFilter>
+        <LowPassFilter>boolean</LowPassFilter>
+        <MailbagPassThrough>boolean</MailbagPassThrough>
+        <DeleteOnDownload>boolean</DeleteOnDownload>
+        <StripDirectedEnvelope>boolean</StripDirectedEnvelope>
+      </Config>
     </TPTo>
     <Parcels>
       <ParcelIDInfo>
-        <ParcelID>long</ParcelID>
         <ParcelBytes>int</ParcelBytes>
         <ParcelDate>dateTime</ParcelDate>
         <ActualBytes>int</ActualBytes>
@@ -902,19 +983,20 @@ Content-Length: length
         <MailboxNameTo>string</MailboxNameTo>
         <FileName>string</FileName>
         <MailbagControlID>string</MailbagControlID>
+        <ArchiveDate>dateTime</ArchiveDate>
         <StatusDate>dateTime</StatusDate>
         <StatusCode>string</StatusCode>
         <StatusMessage>string</StatusMessage>
         <LocalStatus>short</LocalStatus>
         <LocalStatusDate>dateTime</LocalStatusDate>
-        <Valid>Pending or Invalid or Valid or ValidPartialRouted or ValidNoneRouted</Valid>
+        <Valid>Pending or Invalid or Valid or PartialValid or ValidNoneRouted or Duplicate or ZeroByte or VallidRouted or ValidPartialRouted or ValidNoneRoutedx</Valid>
         <Acknowledgment>string</Acknowledgment>
         <Direction>NoDir or OutBox or InBox</Direction>
         <Interchanges d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
         <Log d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
+        <ParcelID>long</ParcelID>
       </ParcelIDInfo>
       <ParcelIDInfo>
-        <ParcelID>long</ParcelID>
         <ParcelBytes>int</ParcelBytes>
         <ParcelDate>dateTime</ParcelDate>
         <ActualBytes>int</ActualBytes>
@@ -928,21 +1010,23 @@ Content-Length: length
         <MailboxNameTo>string</MailboxNameTo>
         <FileName>string</FileName>
         <MailbagControlID>string</MailbagControlID>
+        <ArchiveDate>dateTime</ArchiveDate>
         <StatusDate>dateTime</StatusDate>
         <StatusCode>string</StatusCode>
         <StatusMessage>string</StatusMessage>
         <LocalStatus>short</LocalStatus>
         <LocalStatusDate>dateTime</LocalStatusDate>
-        <Valid>Pending or Invalid or Valid or ValidPartialRouted or ValidNoneRouted</Valid>
+        <Valid>Pending or Invalid or Valid or PartialValid or ValidNoneRouted or Duplicate or ZeroByte or VallidRouted or ValidPartialRouted or ValidNoneRoutedx</Valid>
         <Acknowledgment>string</Acknowledgment>
         <Direction>NoDir or OutBox or InBox</Direction>
         <Interchanges d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
         <Log d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
+        <ParcelID>long</ParcelID>
       </ParcelIDInfo>
     </Parcels>
   </InterchangeIDInfo>
   <InterchangeIDInfo>
-    <InterchangeID>long</InterchangeID>
+    <InterchangeID>int</InterchangeID>
     <InterchangeProcessDate>dateTime</InterchangeProcessDate>
     <NetworkIDFrom>int</NetworkIDFrom>
     <NetworkNameFrom>string</NetworkNameFrom>
@@ -950,10 +1034,11 @@ Content-Length: length
     <NetworkIDTo>int</NetworkIDTo>
     <NetworkNameTo>string</NetworkNameTo>
     <MailboxIDTo>int</MailboxIDTo>
-    <Standard>X12 or EDIFACT or TRADACOMS or VDA or XML or TXT or PDF or Binary</Standard>
+    <Standard>X12 or EDIFACT or TRADACOMS or VDA or XML or TXT or PDF or Binary or PEPPOL</Standard>
     <Bytes>int</Bytes>
     <InterchangeControlID>string</InterchangeControlID>
     <InterchangeDateTime>dateTime</InterchangeDateTime>
+    <ArchiveDate>dateTime</ArchiveDate>
     <StatusDate>dateTime</StatusDate>
     <StatusCode>string</StatusCode>
     <StatusMessage>string</StatusMessage>
@@ -1006,6 +1091,18 @@ Content-Length: length
         <LastTraffic>dateTime</LastTraffic>
         <RoutingGroup>ProductionA or ProductionB or Migration1 or Migration2 or NetOpsOnly1 or NetOpsOnly2 or ManagedFileTransfer or SuperHub or Test or Suspense1 or Suspense2 or Suspense3</RoutingGroup>
       </OwnerInfo>
+      <Config>
+        <InBoxTimeout>short</InBoxTimeout>
+        <SegTerm>unsignedByte</SegTerm>
+        <ElmSep>unsignedByte</ElmSep>
+        <SubElmSep>unsignedByte</SubElmSep>
+        <EBCDICFilter>short</EBCDICFilter>
+        <FTPasciiFilter>boolean</FTPasciiFilter>
+        <LowPassFilter>boolean</LowPassFilter>
+        <MailbagPassThrough>boolean</MailbagPassThrough>
+        <DeleteOnDownload>boolean</DeleteOnDownload>
+        <StripDirectedEnvelope>boolean</StripDirectedEnvelope>
+      </Config>
     </TPFrom>
     <TPTo>
       <ECGridID>int</ECGridID>
@@ -1054,10 +1151,21 @@ Content-Length: length
         <LastTraffic>dateTime</LastTraffic>
         <RoutingGroup>ProductionA or ProductionB or Migration1 or Migration2 or NetOpsOnly1 or NetOpsOnly2 or ManagedFileTransfer or SuperHub or Test or Suspense1 or Suspense2 or Suspense3</RoutingGroup>
       </OwnerInfo>
+      <Config>
+        <InBoxTimeout>short</InBoxTimeout>
+        <SegTerm>unsignedByte</SegTerm>
+        <ElmSep>unsignedByte</ElmSep>
+        <SubElmSep>unsignedByte</SubElmSep>
+        <EBCDICFilter>short</EBCDICFilter>
+        <FTPasciiFilter>boolean</FTPasciiFilter>
+        <LowPassFilter>boolean</LowPassFilter>
+        <MailbagPassThrough>boolean</MailbagPassThrough>
+        <DeleteOnDownload>boolean</DeleteOnDownload>
+        <StripDirectedEnvelope>boolean</StripDirectedEnvelope>
+      </Config>
     </TPTo>
     <Parcels>
       <ParcelIDInfo>
-        <ParcelID>long</ParcelID>
         <ParcelBytes>int</ParcelBytes>
         <ParcelDate>dateTime</ParcelDate>
         <ActualBytes>int</ActualBytes>
@@ -1071,19 +1179,20 @@ Content-Length: length
         <MailboxNameTo>string</MailboxNameTo>
         <FileName>string</FileName>
         <MailbagControlID>string</MailbagControlID>
+        <ArchiveDate>dateTime</ArchiveDate>
         <StatusDate>dateTime</StatusDate>
         <StatusCode>string</StatusCode>
         <StatusMessage>string</StatusMessage>
         <LocalStatus>short</LocalStatus>
         <LocalStatusDate>dateTime</LocalStatusDate>
-        <Valid>Pending or Invalid or Valid or ValidPartialRouted or ValidNoneRouted</Valid>
+        <Valid>Pending or Invalid or Valid or PartialValid or ValidNoneRouted or Duplicate or ZeroByte or VallidRouted or ValidPartialRouted or ValidNoneRoutedx</Valid>
         <Acknowledgment>string</Acknowledgment>
         <Direction>NoDir or OutBox or InBox</Direction>
         <Interchanges d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
         <Log d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
+        <ParcelID>long</ParcelID>
       </ParcelIDInfo>
       <ParcelIDInfo>
-        <ParcelID>long</ParcelID>
         <ParcelBytes>int</ParcelBytes>
         <ParcelDate>dateTime</ParcelDate>
         <ActualBytes>int</ActualBytes>
@@ -1097,16 +1206,18 @@ Content-Length: length
         <MailboxNameTo>string</MailboxNameTo>
         <FileName>string</FileName>
         <MailbagControlID>string</MailbagControlID>
+        <ArchiveDate>dateTime</ArchiveDate>
         <StatusDate>dateTime</StatusDate>
         <StatusCode>string</StatusCode>
         <StatusMessage>string</StatusMessage>
         <LocalStatus>short</LocalStatus>
         <LocalStatusDate>dateTime</LocalStatusDate>
-        <Valid>Pending or Invalid or Valid or ValidPartialRouted or ValidNoneRouted</Valid>
+        <Valid>Pending or Invalid or Valid or PartialValid or ValidNoneRouted or Duplicate or ZeroByte or VallidRouted or ValidPartialRouted or ValidNoneRoutedx</Valid>
         <Acknowledgment>string</Acknowledgment>
         <Direction>NoDir or OutBox or InBox</Direction>
         <Interchanges d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
         <Log d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
+        <ParcelID>long</ParcelID>
       </ParcelIDInfo>
     </Parcels>
   </InterchangeIDInfo>

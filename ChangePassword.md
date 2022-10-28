@@ -2,19 +2,17 @@
 
 ***
 
-Use to change password of current User Account.
+Use to change password of current User Account. Effective immediately.
 
 ```C#
-public bool ChangePassword(
-                         string SessionID, 
-                         string OldPassword,
-                         string NewPassword,)
+  public boolean ChangePassword(string SessionID,
+                                string OldPassword,
+                                string NewPassword)
 ```
 
 ***
 
-## Parameters:
-
+## Parameters
   * [SessionID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#sessionid) - String - GUID
   * [OldPassword](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#oldpassword) - String
   * [NewPassword](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#newpassword) - String
@@ -23,7 +21,7 @@ public bool ChangePassword(
 
 ## Returns
 
-   True if successful, false on failure. - Boolean
+   boolean
 
 ***
 
@@ -66,21 +64,21 @@ catch (Exception ex){ Console.WriteLine("Unhandled Exception: " + ex.ToString())
 
 ***
 
-## SOAP 1.1 
+## SOAP 1.1
 
-The following is a sample SOAP 1.1 request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample SOAP 1.1 request and response.  The placeholders shown need to be replaced with actual values.
 
 ```XML
-POST /v3.2/prod/ecgridos.asmx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: text/xml; charset=utf-8
 Content-Length: length
-SOAPAction: "http://ecgridos.net/ChangePassword"
+SOAPAction: "https://os.ecgrid.io/ChangePassword"
 
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <ChangePassword xmlns="http://ecgridos.net/">
+    <ChangePassword xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
       <OldPassword>string</OldPassword>
       <NewPassword>string</NewPassword>
@@ -97,29 +95,28 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <ChangePasswordResponse xmlns="http://ecgridos.net/">
+    <ChangePasswordResponse xmlns="https://os.ecgrid.io/">
       <ChangePasswordResult>boolean</ChangePasswordResult>
     </ChangePasswordResponse>
   </soap:Body>
 </soap:Envelope>
 ```
-
 ***
 
 ## SOAP 1.2
 
-The following is a sample SOAP 1.2 request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample SOAP 1.2 request and response.  The placeholders shown need to be replaced with actual values.
 
 ```XML
-POST /v3.2/prod/ecgridos.asmx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: application/soap+xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <ChangePassword xmlns="http://ecgridos.net/">
+    <ChangePassword xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
       <OldPassword>string</OldPassword>
       <NewPassword>string</NewPassword>
@@ -136,22 +133,22 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <ChangePasswordResponse xmlns="http://ecgridos.net/">
+    <ChangePasswordResponse xmlns="https://os.ecgrid.io/">
       <ChangePasswordResult>boolean</ChangePasswordResult>
     </ChangePasswordResponse>
   </soap12:Body>
 </soap12:Envelope>
 ```
-
 ***
 
 ## HTTP GET
 
-The following is a sample HTTP GET request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample HTTP GET request and response.  The placeholders shown need to be replaced with actual values.
 
 ```HTTP
-GET /v3.2/prod/ecgridos.asmx/ChangePassword?SessionID=string&OldPassword=string&NewPassword=string HTTP/1.1
-Host: ecgridos.net
+GET /v4.1/prod/ECGridOS.asmx/ChangePassword?SessionID=string&OldPassword=string&NewPassword=string HTTP/1.1
+Host: os.ecgrid.io
+
 ```
 
 ```XML
@@ -160,18 +157,17 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<boolean xmlns="http://ecgridos.net/">boolean</boolean>
+<boolean xmlns="https://os.ecgrid.io/">boolean</boolean>
 ```
-
 ***
 
 ## HTTP POST
 
-The following is a sample HTTP POST request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample HTTP POST request and response.  The placeholders shown need to be replaced with actual values.
 
 ```HTTP
-POST /v3.2/prod/ecgridos.asmx/ChangePassword HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx/ChangePassword HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: application/x-www-form-urlencoded
 Content-Length: length
 
@@ -184,7 +180,7 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<boolean xmlns="http://ecgridos.net/">boolean</boolean>
+<boolean xmlns="https://os.ecgrid.io/">boolean</boolean>
 ```
 
 ***

@@ -5,13 +5,13 @@
 List the system generated Notes for a Parcel.
 
 ```C#
-  public ParcelNote[] ParcelNoteList(string SessionID, long ParcelID)
+  public ParcelNote[] ParcelNoteList(string SessionID,
+                                     long ParcelID)
 ```
 
 ***
 
-## Parameters:
-
+## Parameters
   * [SessionID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#sessionid) - String - GUID
   * [ParcelID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#parcelid) - Long
 
@@ -19,7 +19,7 @@ List the system generated Notes for a Parcel.
 
 ## Returns
 
-   [ParcelNote](https://github.com/LorenData/ECGridOS_API/wiki/ParcelNote)
+   [ParcelNote[]](https://github.com/LorenData/ECGridOS_API/wiki/ParcelNote)
 
 ***
 
@@ -70,21 +70,21 @@ catch (Exception ex){ Console.WriteLine("Unhandled Exception: " + ex.ToString())
 
 ***
 
-## SOAP 1.1 
+## SOAP 1.1
 
-The following is a sample SOAP 1.1 request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample SOAP 1.1 request and response.  The placeholders shown need to be replaced with actual values.
 
 ```XML
-POST /v3.2/prod/ecgridos.asmx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: text/xml; charset=utf-8
 Content-Length: length
-SOAPAction: "http://ecgridos.net/ParcelNoteList"
+SOAPAction: "https://os.ecgrid.io/ParcelNoteList"
 
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <ParcelNoteList xmlns="http://ecgridos.net/">
+    <ParcelNoteList xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
       <ParcelID>long</ParcelID>
     </ParcelNoteList>
@@ -100,7 +100,7 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <ParcelNoteListResponse xmlns="http://ecgridos.net/">
+    <ParcelNoteListResponse xmlns="https://os.ecgrid.io/">
       <ParcelNoteListResult>
         <ParcelNote>
           <ParcelID>long</ParcelID>
@@ -127,23 +127,22 @@ Content-Length: length
   </soap:Body>
 </soap:Envelope>
 ```
-
 ***
 
 ## SOAP 1.2
 
-The following is a sample SOAP 1.2 request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample SOAP 1.2 request and response.  The placeholders shown need to be replaced with actual values.
 
 ```XML
-POST /v3.2/prod/ecgridos.asmx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: application/soap+xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <ParcelNoteList xmlns="http://ecgridos.net/">
+    <ParcelNoteList xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
       <ParcelID>long</ParcelID>
     </ParcelNoteList>
@@ -159,7 +158,7 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <ParcelNoteListResponse xmlns="http://ecgridos.net/">
+    <ParcelNoteListResponse xmlns="https://os.ecgrid.io/">
       <ParcelNoteListResult>
         <ParcelNote>
           <ParcelID>long</ParcelID>
@@ -186,16 +185,16 @@ Content-Length: length
   </soap12:Body>
 </soap12:Envelope>
 ```
-
 ***
 
 ## HTTP GET
 
-The following is a sample HTTP GET request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample HTTP GET request and response.  The placeholders shown need to be replaced with actual values.
 
 ```HTTP
-GET /v3.2/prod/ecgridos.asmx/ParcelNoteList?SessionID=string&ParcelID=string HTTP/1.1
-Host: ecgridos.net
+GET /v4.1/prod/ECGridOS.asmx/ParcelNoteList?SessionID=string&ParcelID=string HTTP/1.1
+Host: os.ecgrid.io
+
 ```
 
 ```XML
@@ -204,7 +203,7 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<ArrayOfParcelNote xmlns="http://ecgridos.net/">
+<ArrayOfParcelNote xmlns="https://os.ecgrid.io/">
   <ParcelNote>
     <ParcelID>long</ParcelID>
     <ParcelNoteID>int</ParcelNoteID>
@@ -227,16 +226,15 @@ Content-Length: length
   </ParcelNote>
 </ArrayOfParcelNote>
 ```
-
 ***
 
 ## HTTP POST
 
-The following is a sample HTTP POST request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample HTTP POST request and response.  The placeholders shown need to be replaced with actual values.
 
 ```HTTP
-POST /v3.2/prod/ecgridos.asmx/ParcelNoteList HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx/ParcelNoteList HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: application/x-www-form-urlencoded
 Content-Length: length
 
@@ -249,7 +247,7 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<ArrayOfParcelNote xmlns="http://ecgridos.net/">
+<ArrayOfParcelNote xmlns="https://os.ecgrid.io/">
   <ParcelNote>
     <ParcelID>long</ParcelID>
     <ParcelNoteID>int</ParcelNoteID>

@@ -5,13 +5,13 @@
 List all Trading Partners in the Session Network/Mailbox.
 
 ```C#
- public ECGridIDInfo[] TPList(string SessionID, bool ShowInactive)
+  public ECGridIDInfo[] TPList(string SessionID,
+                               boolean ShowInactive)
 ```
 
 ***
 
-## Parameters:
-
+## Parameters
   * [SessionID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#sessionid) - String - GUID
   * [ShowInactive](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#showinactive) - Boolean
 
@@ -72,21 +72,21 @@ catch (Exception ex){ Console.WriteLine("Unhandled Exception: " + ex.ToString())
 
 ***
 
-## SOAP 1.1 
+## SOAP 1.1
 
-The following is a sample SOAP 1.1 request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample SOAP 1.1 request and response.  The placeholders shown need to be replaced with actual values.
 
 ```XML
-POST /v3.2/prod/ecgridos.asmx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: text/xml; charset=utf-8
 Content-Length: length
-SOAPAction: "http://ecgridos.net/TPList"
+SOAPAction: "https://os.ecgrid.io/TPList"
 
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <TPList xmlns="http://ecgridos.net/">
+    <TPList xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
       <ShowInactive>boolean</ShowInactive>
     </TPList>
@@ -102,7 +102,7 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <TPListResponse xmlns="http://ecgridos.net/">
+    <TPListResponse xmlns="https://os.ecgrid.io/">
       <TPListResult>
         <ECGridIDInfo>
           <ECGridID>int</ECGridID>
@@ -151,6 +151,18 @@ Content-Length: length
             <LastTraffic>dateTime</LastTraffic>
             <RoutingGroup>ProductionA or ProductionB or Migration1 or Migration2 or NetOpsOnly1 or NetOpsOnly2 or ManagedFileTransfer or SuperHub or Test or Suspense1 or Suspense2 or Suspense3</RoutingGroup>
           </OwnerInfo>
+          <Config>
+            <InBoxTimeout>short</InBoxTimeout>
+            <SegTerm>unsignedByte</SegTerm>
+            <ElmSep>unsignedByte</ElmSep>
+            <SubElmSep>unsignedByte</SubElmSep>
+            <EBCDICFilter>short</EBCDICFilter>
+            <FTPasciiFilter>boolean</FTPasciiFilter>
+            <LowPassFilter>boolean</LowPassFilter>
+            <MailbagPassThrough>boolean</MailbagPassThrough>
+            <DeleteOnDownload>boolean</DeleteOnDownload>
+            <StripDirectedEnvelope>boolean</StripDirectedEnvelope>
+          </Config>
         </ECGridIDInfo>
         <ECGridIDInfo>
           <ECGridID>int</ECGridID>
@@ -199,29 +211,40 @@ Content-Length: length
             <LastTraffic>dateTime</LastTraffic>
             <RoutingGroup>ProductionA or ProductionB or Migration1 or Migration2 or NetOpsOnly1 or NetOpsOnly2 or ManagedFileTransfer or SuperHub or Test or Suspense1 or Suspense2 or Suspense3</RoutingGroup>
           </OwnerInfo>
+          <Config>
+            <InBoxTimeout>short</InBoxTimeout>
+            <SegTerm>unsignedByte</SegTerm>
+            <ElmSep>unsignedByte</ElmSep>
+            <SubElmSep>unsignedByte</SubElmSep>
+            <EBCDICFilter>short</EBCDICFilter>
+            <FTPasciiFilter>boolean</FTPasciiFilter>
+            <LowPassFilter>boolean</LowPassFilter>
+            <MailbagPassThrough>boolean</MailbagPassThrough>
+            <DeleteOnDownload>boolean</DeleteOnDownload>
+            <StripDirectedEnvelope>boolean</StripDirectedEnvelope>
+          </Config>
         </ECGridIDInfo>
       </TPListResult>
     </TPListResponse>
   </soap:Body>
 </soap:Envelope>
 ```
-
 ***
 
 ## SOAP 1.2
 
-The following is a sample SOAP 1.2 request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample SOAP 1.2 request and response.  The placeholders shown need to be replaced with actual values.
 
 ```XML
-POST /v3.2/prod/ecgridos.asmx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: application/soap+xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <TPList xmlns="http://ecgridos.net/">
+    <TPList xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
       <ShowInactive>boolean</ShowInactive>
     </TPList>
@@ -237,7 +260,7 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <TPListResponse xmlns="http://ecgridos.net/">
+    <TPListResponse xmlns="https://os.ecgrid.io/">
       <TPListResult>
         <ECGridIDInfo>
           <ECGridID>int</ECGridID>
@@ -286,6 +309,18 @@ Content-Length: length
             <LastTraffic>dateTime</LastTraffic>
             <RoutingGroup>ProductionA or ProductionB or Migration1 or Migration2 or NetOpsOnly1 or NetOpsOnly2 or ManagedFileTransfer or SuperHub or Test or Suspense1 or Suspense2 or Suspense3</RoutingGroup>
           </OwnerInfo>
+          <Config>
+            <InBoxTimeout>short</InBoxTimeout>
+            <SegTerm>unsignedByte</SegTerm>
+            <ElmSep>unsignedByte</ElmSep>
+            <SubElmSep>unsignedByte</SubElmSep>
+            <EBCDICFilter>short</EBCDICFilter>
+            <FTPasciiFilter>boolean</FTPasciiFilter>
+            <LowPassFilter>boolean</LowPassFilter>
+            <MailbagPassThrough>boolean</MailbagPassThrough>
+            <DeleteOnDownload>boolean</DeleteOnDownload>
+            <StripDirectedEnvelope>boolean</StripDirectedEnvelope>
+          </Config>
         </ECGridIDInfo>
         <ECGridIDInfo>
           <ECGridID>int</ECGridID>
@@ -334,22 +369,34 @@ Content-Length: length
             <LastTraffic>dateTime</LastTraffic>
             <RoutingGroup>ProductionA or ProductionB or Migration1 or Migration2 or NetOpsOnly1 or NetOpsOnly2 or ManagedFileTransfer or SuperHub or Test or Suspense1 or Suspense2 or Suspense3</RoutingGroup>
           </OwnerInfo>
+          <Config>
+            <InBoxTimeout>short</InBoxTimeout>
+            <SegTerm>unsignedByte</SegTerm>
+            <ElmSep>unsignedByte</ElmSep>
+            <SubElmSep>unsignedByte</SubElmSep>
+            <EBCDICFilter>short</EBCDICFilter>
+            <FTPasciiFilter>boolean</FTPasciiFilter>
+            <LowPassFilter>boolean</LowPassFilter>
+            <MailbagPassThrough>boolean</MailbagPassThrough>
+            <DeleteOnDownload>boolean</DeleteOnDownload>
+            <StripDirectedEnvelope>boolean</StripDirectedEnvelope>
+          </Config>
         </ECGridIDInfo>
       </TPListResult>
     </TPListResponse>
   </soap12:Body>
 </soap12:Envelope>
 ```
-
 ***
 
 ## HTTP GET
 
-The following is a sample HTTP GET request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample HTTP GET request and response.  The placeholders shown need to be replaced with actual values.
 
 ```HTTP
-GET /v3.2/prod/ecgridos.asmx/TPList?SessionID=string&ShowInactive=string HTTP/1.1
-Host: ecgridos.net
+GET /v4.1/prod/ECGridOS.asmx/TPList?SessionID=string&ShowInactive=string HTTP/1.1
+Host: os.ecgrid.io
+
 ```
 
 ```XML
@@ -358,7 +405,7 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<ArrayOfECGridIDInfo xmlns="http://ecgridos.net/">
+<ArrayOfECGridIDInfo xmlns="https://os.ecgrid.io/">
   <ECGridIDInfo>
     <ECGridID>int</ECGridID>
     <NetworkID>int</NetworkID>
@@ -406,6 +453,18 @@ Content-Length: length
       <LastTraffic>dateTime</LastTraffic>
       <RoutingGroup>ProductionA or ProductionB or Migration1 or Migration2 or NetOpsOnly1 or NetOpsOnly2 or ManagedFileTransfer or SuperHub or Test or Suspense1 or Suspense2 or Suspense3</RoutingGroup>
     </OwnerInfo>
+    <Config>
+      <InBoxTimeout>short</InBoxTimeout>
+      <SegTerm>unsignedByte</SegTerm>
+      <ElmSep>unsignedByte</ElmSep>
+      <SubElmSep>unsignedByte</SubElmSep>
+      <EBCDICFilter>short</EBCDICFilter>
+      <FTPasciiFilter>boolean</FTPasciiFilter>
+      <LowPassFilter>boolean</LowPassFilter>
+      <MailbagPassThrough>boolean</MailbagPassThrough>
+      <DeleteOnDownload>boolean</DeleteOnDownload>
+      <StripDirectedEnvelope>boolean</StripDirectedEnvelope>
+    </Config>
   </ECGridIDInfo>
   <ECGridIDInfo>
     <ECGridID>int</ECGridID>
@@ -454,19 +513,30 @@ Content-Length: length
       <LastTraffic>dateTime</LastTraffic>
       <RoutingGroup>ProductionA or ProductionB or Migration1 or Migration2 or NetOpsOnly1 or NetOpsOnly2 or ManagedFileTransfer or SuperHub or Test or Suspense1 or Suspense2 or Suspense3</RoutingGroup>
     </OwnerInfo>
+    <Config>
+      <InBoxTimeout>short</InBoxTimeout>
+      <SegTerm>unsignedByte</SegTerm>
+      <ElmSep>unsignedByte</ElmSep>
+      <SubElmSep>unsignedByte</SubElmSep>
+      <EBCDICFilter>short</EBCDICFilter>
+      <FTPasciiFilter>boolean</FTPasciiFilter>
+      <LowPassFilter>boolean</LowPassFilter>
+      <MailbagPassThrough>boolean</MailbagPassThrough>
+      <DeleteOnDownload>boolean</DeleteOnDownload>
+      <StripDirectedEnvelope>boolean</StripDirectedEnvelope>
+    </Config>
   </ECGridIDInfo>
 </ArrayOfECGridIDInfo>
 ```
-
 ***
 
 ## HTTP POST
 
-The following is a sample HTTP POST request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample HTTP POST request and response.  The placeholders shown need to be replaced with actual values.
 
 ```HTTP
-POST /v3.2/prod/ecgridos.asmx/TPList HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx/TPList HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: application/x-www-form-urlencoded
 Content-Length: length
 
@@ -479,7 +549,7 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<ArrayOfECGridIDInfo xmlns="http://ecgridos.net/">
+<ArrayOfECGridIDInfo xmlns="https://os.ecgrid.io/">
   <ECGridIDInfo>
     <ECGridID>int</ECGridID>
     <NetworkID>int</NetworkID>
@@ -527,6 +597,18 @@ Content-Length: length
       <LastTraffic>dateTime</LastTraffic>
       <RoutingGroup>ProductionA or ProductionB or Migration1 or Migration2 or NetOpsOnly1 or NetOpsOnly2 or ManagedFileTransfer or SuperHub or Test or Suspense1 or Suspense2 or Suspense3</RoutingGroup>
     </OwnerInfo>
+    <Config>
+      <InBoxTimeout>short</InBoxTimeout>
+      <SegTerm>unsignedByte</SegTerm>
+      <ElmSep>unsignedByte</ElmSep>
+      <SubElmSep>unsignedByte</SubElmSep>
+      <EBCDICFilter>short</EBCDICFilter>
+      <FTPasciiFilter>boolean</FTPasciiFilter>
+      <LowPassFilter>boolean</LowPassFilter>
+      <MailbagPassThrough>boolean</MailbagPassThrough>
+      <DeleteOnDownload>boolean</DeleteOnDownload>
+      <StripDirectedEnvelope>boolean</StripDirectedEnvelope>
+    </Config>
   </ECGridIDInfo>
   <ECGridIDInfo>
     <ECGridID>int</ECGridID>
@@ -575,6 +657,18 @@ Content-Length: length
       <LastTraffic>dateTime</LastTraffic>
       <RoutingGroup>ProductionA or ProductionB or Migration1 or Migration2 or NetOpsOnly1 or NetOpsOnly2 or ManagedFileTransfer or SuperHub or Test or Suspense1 or Suspense2 or Suspense3</RoutingGroup>
     </OwnerInfo>
+    <Config>
+      <InBoxTimeout>short</InBoxTimeout>
+      <SegTerm>unsignedByte</SegTerm>
+      <ElmSep>unsignedByte</ElmSep>
+      <SubElmSep>unsignedByte</SubElmSep>
+      <EBCDICFilter>short</EBCDICFilter>
+      <FTPasciiFilter>boolean</FTPasciiFilter>
+      <LowPassFilter>boolean</LowPassFilter>
+      <MailbagPassThrough>boolean</MailbagPassThrough>
+      <DeleteOnDownload>boolean</DeleteOnDownload>
+      <StripDirectedEnvelope>boolean</StripDirectedEnvelope>
+    </Config>
   </ECGridIDInfo>
 </ArrayOfECGridIDInfo>
 ```

@@ -2,41 +2,40 @@
 
 ***
 
-Create a User for a specified Network/Mailbox.
+Update a User account.
 
 ```C#
- public bool UserUpdate(string SessionID, 
-                        int UserID, 
-                        string FirstName, 
-                        string LastName, 
-                        string Company, 
-                        string EMail, 
-                        string Phone, 
-                        string CellPhone, 
-                        CellCarrier CellCarrier, 
-                        AuthLevel AuthLevel)
+  public boolean UserUpdate(string SessionID,
+                            int UserID,
+                            string FirstName,
+                            string LastName,
+                            string Company,
+                            string EMail,
+                            string Phone,
+                            string CellPhone,
+                            CellCarrier CellCarrier,
+                            AuthLevel AuthLevel)
 ```
 
 ***
 
-## Parameters:
-
+## Parameters
   * [SessionID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#sessionid) - String - GUID
   * [UserID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#userid) - Integer
   * [FirstName](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#firstname) - String
   * [LastName](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#lastname) - String
   * [Company](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#company) - String
-  * [EMail](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#email) - String
+  * [EMail](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#email) - string
   * [Phone](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#phone) - String
   * [CellPhone](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#cellphone) - String
-  * [CellCarrier](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#cellcarrier) - Short ENUM
-  * [AuthLevel](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#authlevel) - Short ENUM
+  * [CellCarrier](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#cellcarrier) - CellCarrier
+  * [AuthLevel](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#authlevel) - AuthLevel
 
 ***
 
 ## Returns
 
-   True if successful, false on failure. - Boolean
+   boolean
 
 ***
 
@@ -87,21 +86,21 @@ catch (Exception ex){ Console.WriteLine("Unhandled Exception: " + ex.ToString())
 
 ***
 
-## SOAP 1.1 
+## SOAP 1.1
 
-The following is a sample SOAP 1.1 request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample SOAP 1.1 request and response.  The placeholders shown need to be replaced with actual values.
 
 ```XML
-POST /v3.2/prod/ecgridos.asmx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: text/xml; charset=utf-8
 Content-Length: length
-SOAPAction: "http://ecgridos.net/UserUpdate"
+SOAPAction: "https://os.ecgrid.io/UserUpdate"
 
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <UserUpdate xmlns="http://ecgridos.net/">
+    <UserUpdate xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
       <UserID>int</UserID>
       <FirstName>string</FirstName>
@@ -125,29 +124,28 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <UserUpdateResponse xmlns="http://ecgridos.net/">
+    <UserUpdateResponse xmlns="https://os.ecgrid.io/">
       <UserUpdateResult>boolean</UserUpdateResult>
     </UserUpdateResponse>
   </soap:Body>
 </soap:Envelope>
 ```
-
 ***
 
 ## SOAP 1.2
 
-The following is a sample SOAP 1.2 request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample SOAP 1.2 request and response.  The placeholders shown need to be replaced with actual values.
 
 ```XML
-POST /v3.2/prod/ecgridos.asmx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: application/soap+xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <UserUpdate xmlns="http://ecgridos.net/">
+    <UserUpdate xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
       <UserID>int</UserID>
       <FirstName>string</FirstName>
@@ -171,22 +169,22 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <UserUpdateResponse xmlns="http://ecgridos.net/">
+    <UserUpdateResponse xmlns="https://os.ecgrid.io/">
       <UserUpdateResult>boolean</UserUpdateResult>
     </UserUpdateResponse>
   </soap12:Body>
 </soap12:Envelope>
 ```
-
 ***
 
 ## HTTP GET
 
-The following is a sample HTTP GET request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample HTTP GET request and response.  The placeholders shown need to be replaced with actual values.
 
 ```HTTP
-GET /v3.2/prod/ecgridos.asmx/UserUpdate?SessionID=string&UserID=string&FirstName=string&LastName=string&Company=string&EMail=string&Phone=string&CellPhone=string&CellCarrier=string&AuthLevel=string HTTP/1.1
-Host: ecgridos.net
+GET /v4.1/prod/ECGridOS.asmx/UserUpdate?SessionID=string&UserID=string&FirstName=string&LastName=string&Company=string&EMail=string&Phone=string&CellPhone=string&CellCarrier=string&AuthLevel=string HTTP/1.1
+Host: os.ecgrid.io
+
 ```
 
 ```XML
@@ -195,23 +193,21 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<boolean xmlns="http://ecgridos.net/">boolean</boolean>
+<boolean xmlns="https://os.ecgrid.io/">boolean</boolean>
 ```
-
 ***
 
 ## HTTP POST
 
-The following is a sample HTTP POST request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample HTTP POST request and response.  The placeholders shown need to be replaced with actual values.
 
 ```HTTP
-POST /v3.2/prod/ecgridos.asmx/UserUpdate HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx/UserUpdate HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: application/x-www-form-urlencoded
 Content-Length: length
 
 SessionID=string&UserID=string&FirstName=string&LastName=string&Company=string&EMail=string&Phone=string&CellPhone=string&CellCarrier=string&AuthLevel=string
-
 ```
 
 ```XML
@@ -220,7 +216,7 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<boolean xmlns="http://ecgridos.net/">boolean</boolean>
+<boolean xmlns="https://os.ecgrid.io/">boolean</boolean>
 ```
 
 ***

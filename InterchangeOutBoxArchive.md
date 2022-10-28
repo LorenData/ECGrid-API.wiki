@@ -1,27 +1,26 @@
 [Back To Common API Calls](https://github.com/LorenData/ECGridOS_API/wiki/Common-API-Calls)
 
 ***
+
 OutBox Interchange List for the Session Network/Mailbox.
 
 ```C#
-public InterchangeIDInfoCollection InterchangeOutBoxArchive(
-                                            string SessionID, 
-                                            System.DateTime BeginDate, 
-                                            System.DateTime EndDate, 
-                                            int ECGridIDFrom, 
-                                            int ECGridIDTo, 
-                                            string InterchangeControlID,
-                                            string PageNo,
-                                            string RecordsPerPage)
+  public short InterchangeOutBoxArchive(string SessionID,
+                                        dateTime BeginDate,
+                                        dateTime EndDate,
+                                        int ECGridIDFrom,
+                                        int ECGridIDTo,
+                                        string InterchangeControlID,
+                                        short PageNo,
+                                        short RecordsPerPage)
 ```
 
 ***
 
-## Parameters:
-
+## Parameters
   * [SessionID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#sessionid) - String - GUID
-  * [BeginDate](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#begindate) - DateTime
-  * [EndDate](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#enddate) - DateTime
+  * [BeginDate](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#begindate) - System.DateTime
+  * [EndDate](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#enddate) - System.DateTime
   * [ECGridIDFrom](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#ecgrididfrom) - Integer
   * [ECGridIDTo](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#ecgrididto) - Integer
   * [InterchangeControlID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#interchangecontrolid) - String
@@ -32,12 +31,7 @@ public InterchangeIDInfoCollection InterchangeOutBoxArchive(
 
 ## Returns
 
-   [InterchangeIDInfoCollection](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeIDInfoCollection)
-
-***
-
-## Remarks
-
+   short
 
 ***
 
@@ -83,21 +77,21 @@ catch (Exception ex){ Console.WriteLine("Unhandled Exception: " + ex.ToString())
 
 ***
 
-## SOAP 1.1 
+## SOAP 1.1
 
-The following is a sample SOAP 1.1 request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample SOAP 1.1 request and response.  The placeholders shown need to be replaced with actual values.
 
 ```XML
-POST /v3.2/prod/ecgridos.asmx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: text/xml; charset=utf-8
 Content-Length: length
-SOAPAction: "http://ecgridos.net/InterchangeOutBoxArchive"
+SOAPAction: "https://os.ecgrid.io/InterchangeOutBoxArchive"
 
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <InterchangeOutBoxArchive xmlns="http://ecgridos.net/">
+    <InterchangeOutBoxArchive xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
       <BeginDate>dateTime</BeginDate>
       <EndDate>dateTime</EndDate>
@@ -119,16 +113,16 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <InterchangeOutBoxArchiveResponse xmlns="http://ecgridos.net/">
+    <InterchangeOutBoxArchiveResponse xmlns="https://os.ecgrid.io/">
       <InterchangeOutBoxArchiveResult>
         <PageSize>short</PageSize>
         <PageNumber>short</PageNumber>
-        <Count>short</Count>
+        <Count>int</Count>
         <TotalRecords>int</TotalRecords>
         <TotalPages>short</TotalPages>
         <InterchangeIDInfoList>
           <InterchangeIDInfo>
-            <InterchangeID>long</InterchangeID>
+            <InterchangeID>int</InterchangeID>
             <InterchangeProcessDate>dateTime</InterchangeProcessDate>
             <NetworkIDFrom>int</NetworkIDFrom>
             <NetworkNameFrom>string</NetworkNameFrom>
@@ -136,10 +130,11 @@ Content-Length: length
             <NetworkIDTo>int</NetworkIDTo>
             <NetworkNameTo>string</NetworkNameTo>
             <MailboxIDTo>int</MailboxIDTo>
-            <Standard>X12 or EDIFACT or TRADACOMS or VDA or XML or TXT or PDF or Binary</Standard>
+            <Standard>X12 or EDIFACT or TRADACOMS or VDA or XML or TXT or PDF or Binary or PEPPOL</Standard>
             <Bytes>int</Bytes>
             <InterchangeControlID>string</InterchangeControlID>
             <InterchangeDateTime>dateTime</InterchangeDateTime>
+            <ArchiveDate>dateTime</ArchiveDate>
             <StatusDate>dateTime</StatusDate>
             <StatusCode>string</StatusCode>
             <StatusMessage>string</StatusMessage>
@@ -150,7 +145,7 @@ Content-Length: length
             <Parcels xsi:nil="true" />
           </InterchangeIDInfo>
           <InterchangeIDInfo>
-            <InterchangeID>long</InterchangeID>
+            <InterchangeID>int</InterchangeID>
             <InterchangeProcessDate>dateTime</InterchangeProcessDate>
             <NetworkIDFrom>int</NetworkIDFrom>
             <NetworkNameFrom>string</NetworkNameFrom>
@@ -158,10 +153,11 @@ Content-Length: length
             <NetworkIDTo>int</NetworkIDTo>
             <NetworkNameTo>string</NetworkNameTo>
             <MailboxIDTo>int</MailboxIDTo>
-            <Standard>X12 or EDIFACT or TRADACOMS or VDA or XML or TXT or PDF or Binary</Standard>
+            <Standard>X12 or EDIFACT or TRADACOMS or VDA or XML or TXT or PDF or Binary or PEPPOL</Standard>
             <Bytes>int</Bytes>
             <InterchangeControlID>string</InterchangeControlID>
             <InterchangeDateTime>dateTime</InterchangeDateTime>
+            <ArchiveDate>dateTime</ArchiveDate>
             <StatusDate>dateTime</StatusDate>
             <StatusCode>string</StatusCode>
             <StatusMessage>string</StatusMessage>
@@ -177,23 +173,22 @@ Content-Length: length
   </soap:Body>
 </soap:Envelope>
 ```
-
 ***
 
 ## SOAP 1.2
 
-The following is a sample SOAP 1.2 request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample SOAP 1.2 request and response.  The placeholders shown need to be replaced with actual values.
 
 ```XML
-POST /v3.2/prod/ecgridos.asmx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: application/soap+xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <InterchangeOutBoxArchive xmlns="http://ecgridos.net/">
+    <InterchangeOutBoxArchive xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
       <BeginDate>dateTime</BeginDate>
       <EndDate>dateTime</EndDate>
@@ -215,16 +210,16 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <InterchangeOutBoxArchiveResponse xmlns="http://ecgridos.net/">
+    <InterchangeOutBoxArchiveResponse xmlns="https://os.ecgrid.io/">
       <InterchangeOutBoxArchiveResult>
         <PageSize>short</PageSize>
         <PageNumber>short</PageNumber>
-        <Count>short</Count>
+        <Count>int</Count>
         <TotalRecords>int</TotalRecords>
         <TotalPages>short</TotalPages>
         <InterchangeIDInfoList>
           <InterchangeIDInfo>
-            <InterchangeID>long</InterchangeID>
+            <InterchangeID>int</InterchangeID>
             <InterchangeProcessDate>dateTime</InterchangeProcessDate>
             <NetworkIDFrom>int</NetworkIDFrom>
             <NetworkNameFrom>string</NetworkNameFrom>
@@ -232,10 +227,11 @@ Content-Length: length
             <NetworkIDTo>int</NetworkIDTo>
             <NetworkNameTo>string</NetworkNameTo>
             <MailboxIDTo>int</MailboxIDTo>
-            <Standard>X12 or EDIFACT or TRADACOMS or VDA or XML or TXT or PDF or Binary</Standard>
+            <Standard>X12 or EDIFACT or TRADACOMS or VDA or XML or TXT or PDF or Binary or PEPPOL</Standard>
             <Bytes>int</Bytes>
             <InterchangeControlID>string</InterchangeControlID>
             <InterchangeDateTime>dateTime</InterchangeDateTime>
+            <ArchiveDate>dateTime</ArchiveDate>
             <StatusDate>dateTime</StatusDate>
             <StatusCode>string</StatusCode>
             <StatusMessage>string</StatusMessage>
@@ -246,7 +242,7 @@ Content-Length: length
             <Parcels xsi:nil="true" />
           </InterchangeIDInfo>
           <InterchangeIDInfo>
-            <InterchangeID>long</InterchangeID>
+            <InterchangeID>int</InterchangeID>
             <InterchangeProcessDate>dateTime</InterchangeProcessDate>
             <NetworkIDFrom>int</NetworkIDFrom>
             <NetworkNameFrom>string</NetworkNameFrom>
@@ -254,10 +250,11 @@ Content-Length: length
             <NetworkIDTo>int</NetworkIDTo>
             <NetworkNameTo>string</NetworkNameTo>
             <MailboxIDTo>int</MailboxIDTo>
-            <Standard>X12 or EDIFACT or TRADACOMS or VDA or XML or TXT or PDF or Binary</Standard>
+            <Standard>X12 or EDIFACT or TRADACOMS or VDA or XML or TXT or PDF or Binary or PEPPOL</Standard>
             <Bytes>int</Bytes>
             <InterchangeControlID>string</InterchangeControlID>
             <InterchangeDateTime>dateTime</InterchangeDateTime>
+            <ArchiveDate>dateTime</ArchiveDate>
             <StatusDate>dateTime</StatusDate>
             <StatusCode>string</StatusCode>
             <StatusMessage>string</StatusMessage>
@@ -273,16 +270,16 @@ Content-Length: length
   </soap12:Body>
 </soap12:Envelope>
 ```
-
 ***
 
 ## HTTP GET
 
-The following is a sample HTTP GET request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample HTTP GET request and response.  The placeholders shown need to be replaced with actual values.
 
 ```HTTP
-GET /v3.2/prod/ecgridos.asmx/InterchangeOutBoxArchive?SessionID=string&BeginDate=string&EndDate=string&ECGridIDFrom=string&ECGridIDTo=string&InterchangeControlID=string&PageNo=string&RecordsPerPage=string HTTP/1.1
-Host: ecgridos.net
+GET /v4.1/prod/ECGridOS.asmx/InterchangeOutBoxArchive?SessionID=string&BeginDate=string&EndDate=string&ECGridIDFrom=string&ECGridIDTo=string&InterchangeControlID=string&PageNo=string&RecordsPerPage=string HTTP/1.1
+Host: os.ecgrid.io
+
 ```
 
 ```XML
@@ -291,15 +288,15 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<InterchangeIDInfoCollection xmlns="http://ecgridos.net/">
+<InterchangeIDInfoCollection xmlns="https://os.ecgrid.io/">
   <PageSize>short</PageSize>
   <PageNumber>short</PageNumber>
-  <Count>short</Count>
+  <Count>int</Count>
   <TotalRecords>int</TotalRecords>
   <TotalPages>short</TotalPages>
   <InterchangeIDInfoList>
     <InterchangeIDInfo>
-      <InterchangeID>long</InterchangeID>
+      <InterchangeID>int</InterchangeID>
       <InterchangeProcessDate>dateTime</InterchangeProcessDate>
       <NetworkIDFrom>int</NetworkIDFrom>
       <NetworkNameFrom>string</NetworkNameFrom>
@@ -307,10 +304,11 @@ Content-Length: length
       <NetworkIDTo>int</NetworkIDTo>
       <NetworkNameTo>string</NetworkNameTo>
       <MailboxIDTo>int</MailboxIDTo>
-      <Standard>X12 or EDIFACT or TRADACOMS or VDA or XML or TXT or PDF or Binary</Standard>
+      <Standard>X12 or EDIFACT or TRADACOMS or VDA or XML or TXT or PDF or Binary or PEPPOL</Standard>
       <Bytes>int</Bytes>
       <InterchangeControlID>string</InterchangeControlID>
       <InterchangeDateTime>dateTime</InterchangeDateTime>
+      <ArchiveDate>dateTime</ArchiveDate>
       <StatusDate>dateTime</StatusDate>
       <StatusCode>string</StatusCode>
       <StatusMessage>string</StatusMessage>
@@ -331,6 +329,7 @@ Content-Length: length
         <UseType>Undefined or Test or Production or TestAndProduction</UseType>
         <Owner d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
         <OwnerInfo d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
+        <Config d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
       </TPFrom>
       <TPTo>
         <ECGridID>int</ECGridID>
@@ -347,6 +346,7 @@ Content-Length: length
         <UseType>Undefined or Test or Production or TestAndProduction</UseType>
         <Owner d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
         <OwnerInfo d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
+        <Config d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
       </TPTo>
       <Parcels>
         <ParcelIDInfo d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
@@ -354,7 +354,7 @@ Content-Length: length
       </Parcels>
     </InterchangeIDInfo>
     <InterchangeIDInfo>
-      <InterchangeID>long</InterchangeID>
+      <InterchangeID>int</InterchangeID>
       <InterchangeProcessDate>dateTime</InterchangeProcessDate>
       <NetworkIDFrom>int</NetworkIDFrom>
       <NetworkNameFrom>string</NetworkNameFrom>
@@ -362,10 +362,11 @@ Content-Length: length
       <NetworkIDTo>int</NetworkIDTo>
       <NetworkNameTo>string</NetworkNameTo>
       <MailboxIDTo>int</MailboxIDTo>
-      <Standard>X12 or EDIFACT or TRADACOMS or VDA or XML or TXT or PDF or Binary</Standard>
+      <Standard>X12 or EDIFACT or TRADACOMS or VDA or XML or TXT or PDF or Binary or PEPPOL</Standard>
       <Bytes>int</Bytes>
       <InterchangeControlID>string</InterchangeControlID>
       <InterchangeDateTime>dateTime</InterchangeDateTime>
+      <ArchiveDate>dateTime</ArchiveDate>
       <StatusDate>dateTime</StatusDate>
       <StatusCode>string</StatusCode>
       <StatusMessage>string</StatusMessage>
@@ -386,6 +387,7 @@ Content-Length: length
         <UseType>Undefined or Test or Production or TestAndProduction</UseType>
         <Owner d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
         <OwnerInfo d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
+        <Config d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
       </TPFrom>
       <TPTo>
         <ECGridID>int</ECGridID>
@@ -402,6 +404,7 @@ Content-Length: length
         <UseType>Undefined or Test or Production or TestAndProduction</UseType>
         <Owner d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
         <OwnerInfo d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
+        <Config d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
       </TPTo>
       <Parcels>
         <ParcelIDInfo d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
@@ -411,16 +414,15 @@ Content-Length: length
   </InterchangeIDInfoList>
 </InterchangeIDInfoCollection>
 ```
-
 ***
 
 ## HTTP POST
 
-The following is a sample HTTP POST request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample HTTP POST request and response.  The placeholders shown need to be replaced with actual values.
 
 ```HTTP
-POST /v3.2/prod/ecgridos.asmx/InterchangeOutBoxArchive HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx/InterchangeOutBoxArchive HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: application/x-www-form-urlencoded
 Content-Length: length
 
@@ -433,15 +435,15 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<InterchangeIDInfoCollection xmlns="http://ecgridos.net/">
+<InterchangeIDInfoCollection xmlns="https://os.ecgrid.io/">
   <PageSize>short</PageSize>
   <PageNumber>short</PageNumber>
-  <Count>short</Count>
+  <Count>int</Count>
   <TotalRecords>int</TotalRecords>
   <TotalPages>short</TotalPages>
   <InterchangeIDInfoList>
     <InterchangeIDInfo>
-      <InterchangeID>long</InterchangeID>
+      <InterchangeID>int</InterchangeID>
       <InterchangeProcessDate>dateTime</InterchangeProcessDate>
       <NetworkIDFrom>int</NetworkIDFrom>
       <NetworkNameFrom>string</NetworkNameFrom>
@@ -449,10 +451,11 @@ Content-Length: length
       <NetworkIDTo>int</NetworkIDTo>
       <NetworkNameTo>string</NetworkNameTo>
       <MailboxIDTo>int</MailboxIDTo>
-      <Standard>X12 or EDIFACT or TRADACOMS or VDA or XML or TXT or PDF or Binary</Standard>
+      <Standard>X12 or EDIFACT or TRADACOMS or VDA or XML or TXT or PDF or Binary or PEPPOL</Standard>
       <Bytes>int</Bytes>
       <InterchangeControlID>string</InterchangeControlID>
       <InterchangeDateTime>dateTime</InterchangeDateTime>
+      <ArchiveDate>dateTime</ArchiveDate>
       <StatusDate>dateTime</StatusDate>
       <StatusCode>string</StatusCode>
       <StatusMessage>string</StatusMessage>
@@ -473,6 +476,7 @@ Content-Length: length
         <UseType>Undefined or Test or Production or TestAndProduction</UseType>
         <Owner d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
         <OwnerInfo d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
+        <Config d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
       </TPFrom>
       <TPTo>
         <ECGridID>int</ECGridID>
@@ -489,6 +493,7 @@ Content-Length: length
         <UseType>Undefined or Test or Production or TestAndProduction</UseType>
         <Owner d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
         <OwnerInfo d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
+        <Config d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
       </TPTo>
       <Parcels>
         <ParcelIDInfo d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
@@ -496,7 +501,7 @@ Content-Length: length
       </Parcels>
     </InterchangeIDInfo>
     <InterchangeIDInfo>
-      <InterchangeID>long</InterchangeID>
+      <InterchangeID>int</InterchangeID>
       <InterchangeProcessDate>dateTime</InterchangeProcessDate>
       <NetworkIDFrom>int</NetworkIDFrom>
       <NetworkNameFrom>string</NetworkNameFrom>
@@ -504,10 +509,11 @@ Content-Length: length
       <NetworkIDTo>int</NetworkIDTo>
       <NetworkNameTo>string</NetworkNameTo>
       <MailboxIDTo>int</MailboxIDTo>
-      <Standard>X12 or EDIFACT or TRADACOMS or VDA or XML or TXT or PDF or Binary</Standard>
+      <Standard>X12 or EDIFACT or TRADACOMS or VDA or XML or TXT or PDF or Binary or PEPPOL</Standard>
       <Bytes>int</Bytes>
       <InterchangeControlID>string</InterchangeControlID>
       <InterchangeDateTime>dateTime</InterchangeDateTime>
+      <ArchiveDate>dateTime</ArchiveDate>
       <StatusDate>dateTime</StatusDate>
       <StatusCode>string</StatusCode>
       <StatusMessage>string</StatusMessage>
@@ -528,6 +534,7 @@ Content-Length: length
         <UseType>Undefined or Test or Production or TestAndProduction</UseType>
         <Owner d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
         <OwnerInfo d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
+        <Config d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
       </TPFrom>
       <TPTo>
         <ECGridID>int</ECGridID>
@@ -544,6 +551,7 @@ Content-Length: length
         <UseType>Undefined or Test or Production or TestAndProduction</UseType>
         <Owner d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
         <OwnerInfo d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
+        <Config d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
       </TPTo>
       <Parcels>
         <ParcelIDInfo d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />

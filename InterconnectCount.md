@@ -5,13 +5,13 @@
 Count of Interconnects by status for the Session Network/Mailbox.
 
 ```C#
-public System.Data.DataSet InterconnectCount(string SessionID, short MaxDays)
+  public DataSet InterconnectCount(string SessionID,
+                                   short MaxDays)
 ```
 
 ***
 
-## Parameters:
-
+## Parameters
   * [SessionID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#sessionid) - String - GUID
   * [MaxDays](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#maxdays) - Short
 
@@ -19,12 +19,7 @@ public System.Data.DataSet InterconnectCount(string SessionID, short MaxDays)
 
 ## Returns
 
-   System.Data.DataSet
-
-***
-
-## Remarks
-
+   [DataSet](https://github.com/LorenData/ECGridOS_API/wiki/DataSet)
 
 ***
 
@@ -76,21 +71,21 @@ catch (Exception ex){ Console.WriteLine("Unhandled Exception: " + ex.ToString())
 
 ***
 
-## SOAP 1.1 
+## SOAP 1.1
 
-The following is a sample SOAP 1.1 request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample SOAP 1.1 request and response.  The placeholders shown need to be replaced with actual values.
 
 ```XML
-POST /v3.2/prod/ecgridos.asmx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: text/xml; charset=utf-8
 Content-Length: length
-SOAPAction: "http://ecgridos.net/InterconnectCount"
+SOAPAction: "https://os.ecgrid.io/InterconnectCount"
 
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <InterconnectCount xmlns="http://ecgridos.net/">
+    <InterconnectCount xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
       <MaxDays>short</MaxDays>
     </InterconnectCount>
@@ -106,30 +101,29 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <InterconnectCountResponse xmlns="http://ecgridos.net/">
+    <InterconnectCountResponse xmlns="https://os.ecgrid.io/">
       <InterconnectCountResult>
         <xsd:schema>schema</xsd:schema>xml</InterconnectCountResult>
     </InterconnectCountResponse>
   </soap:Body>
 </soap:Envelope>
 ```
-
 ***
 
 ## SOAP 1.2
 
-The following is a sample SOAP 1.2 request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample SOAP 1.2 request and response.  The placeholders shown need to be replaced with actual values.
 
 ```XML
-POST /v3.2/prod/ecgridos.asmx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: application/soap+xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <InterconnectCount xmlns="http://ecgridos.net/">
+    <InterconnectCount xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
       <MaxDays>short</MaxDays>
     </InterconnectCount>
@@ -145,23 +139,23 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <InterconnectCountResponse xmlns="http://ecgridos.net/">
+    <InterconnectCountResponse xmlns="https://os.ecgrid.io/">
       <InterconnectCountResult>
         <xsd:schema>schema</xsd:schema>xml</InterconnectCountResult>
     </InterconnectCountResponse>
   </soap12:Body>
 </soap12:Envelope>
 ```
-
 ***
 
 ## HTTP GET
 
-The following is a sample HTTP GET request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample HTTP GET request and response.  The placeholders shown need to be replaced with actual values.
 
 ```HTTP
-GET /v3.2/prod/ecgridos.asmx/InterconnectCount?SessionID=string&MaxDays=string HTTP/1.1
-Host: ecgridos.net
+GET /v4.1/prod/ECGridOS.asmx/InterconnectCount?SessionID=string&MaxDays=string HTTP/1.1
+Host: os.ecgrid.io
+
 ```
 
 ```XML
@@ -170,19 +164,18 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<DataSet xmlns="http://ecgridos.net/">
-<schema xmlns="http://www.w3.org/2001/XMLSchema">schema</schema>xml</DataSet>
+<DataSet xmlns="https://os.ecgrid.io/">
+  <schema xmlns="http://www.w3.org/2001/XMLSchema">schema</schema>xml</DataSet>
 ```
-
 ***
 
 ## HTTP POST
 
-The following is a sample HTTP POST request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample HTTP POST request and response.  The placeholders shown need to be replaced with actual values.
 
 ```HTTP
-POST /v3.2/prod/ecgridos.asmx/InterconnectCount HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx/InterconnectCount HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: application/x-www-form-urlencoded
 Content-Length: length
 
@@ -195,8 +188,8 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<DataSet xmlns="http://ecgridos.net/">
-<schema xmlns="http://www.w3.org/2001/XMLSchema">schema</schema>xml</DataSet>
+<DataSet xmlns="https://os.ecgrid.io/">
+  <schema xmlns="http://www.w3.org/2001/XMLSchema">schema</schema>xml</DataSet>
 ```
 
 ***

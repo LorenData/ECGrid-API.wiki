@@ -2,38 +2,40 @@
 
 ***
 
-Add a new Carbon Copy which is billed to a specified Network/Mailbox. 
+Add a Carbon Copy which is billed to a specified Network/Mailbox.
 
 ```C#
-public int CarbonCopyAddEx(
-                         string SessionID, 
-                         int NetworkID, 
-                         int MailboxID, 
-                         int ECGridIDFrom, 
-                         int ECGridIDTo, 
-                         int ECGridIDCCFrom, 
-                         int ECGridIDCCTo, 
-                         string TransactionSet)
+  public int CarbonCopyAddEx(string SessionID,
+                             int NetworkID,
+                             int MailboxID,
+                             int ECGridIDFrom,
+                             int ECGridIDTo,
+                             int ECGridIDCCFrom,
+                             int ECGridIDCCTo,
+                             string GSFrom,
+                             string GSTo,
+                             string TransactionSet)
 ```
 
 ***
 
-## Parameters:
-
+## Parameters
   * [SessionID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#sessionid) - String - GUID
   * [NetworkID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#networkid) - Integer
   * [MailboxID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#mailboxid) - Integer
   * [ECGridIDFrom](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#ecgrididfrom) - Integer
   * [ECGridIDTo](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#ecgrididto) - Integer
   * [ECGridIDCCFrom](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#ecgrididccfrom) - Integer
-  * [ECGridIDCCTo](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#ecgrididccto) - Integer 
-  * [TransactionSet](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#transactionset) - String(0,20)
+  * [ECGridIDCCTo](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#ecgrididccto) - Integer
+  * [GSFrom](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#gsfrom) - string
+  * [GSTo](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#gsto) - string
+  * [TransactionSet](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#transactionset) - String
 
 ***
 
 ## Returns
 
-  CarbonCopyID - The value assigned to a specific Carbon Copy entry. - Integer
+   int
 
 ***
 
@@ -92,21 +94,21 @@ catch (Exception ex){ Console.WriteLine("Unhandled Exception: " + ex.ToString())
 
 ***
 
-## SOAP 1.1 
+## SOAP 1.1
 
-The following is a sample SOAP 1.1 request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample SOAP 1.1 request and response.  The placeholders shown need to be replaced with actual values.
 
 ```XML
-POST /v3.2/prod/ecgridos.asmx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: text/xml; charset=utf-8
 Content-Length: length
-SOAPAction: "http://ecgridos.net/CarbonCopyAddEx"
+SOAPAction: "https://os.ecgrid.io/CarbonCopyAddEx"
 
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <CarbonCopyAddEx xmlns="http://ecgridos.net/">
+    <CarbonCopyAddEx xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
       <NetworkID>int</NetworkID>
       <MailboxID>int</MailboxID>
@@ -114,6 +116,8 @@ SOAPAction: "http://ecgridos.net/CarbonCopyAddEx"
       <ECGridIDTo>int</ECGridIDTo>
       <ECGridIDCCFrom>int</ECGridIDCCFrom>
       <ECGridIDCCTo>int</ECGridIDCCTo>
+      <GSFrom>string</GSFrom>
+      <GSTo>string</GSTo>
       <TransactionSet>string</TransactionSet>
     </CarbonCopyAddEx>
   </soap:Body>
@@ -128,29 +132,28 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <CarbonCopyAddExResponse xmlns="http://ecgridos.net/">
+    <CarbonCopyAddExResponse xmlns="https://os.ecgrid.io/">
       <CarbonCopyAddExResult>int</CarbonCopyAddExResult>
     </CarbonCopyAddExResponse>
   </soap:Body>
 </soap:Envelope>
 ```
-
 ***
 
 ## SOAP 1.2
 
-The following is a sample SOAP 1.2 request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample SOAP 1.2 request and response.  The placeholders shown need to be replaced with actual values.
 
 ```XML
-POST /v3.2/prod/ecgridos.asmx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: application/soap+xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <CarbonCopyAddEx xmlns="http://ecgridos.net/">
+    <CarbonCopyAddEx xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
       <NetworkID>int</NetworkID>
       <MailboxID>int</MailboxID>
@@ -158,6 +161,8 @@ Content-Length: length
       <ECGridIDTo>int</ECGridIDTo>
       <ECGridIDCCFrom>int</ECGridIDCCFrom>
       <ECGridIDCCTo>int</ECGridIDCCTo>
+      <GSFrom>string</GSFrom>
+      <GSTo>string</GSTo>
       <TransactionSet>string</TransactionSet>
     </CarbonCopyAddEx>
   </soap12:Body>
@@ -172,22 +177,22 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <CarbonCopyAddExResponse xmlns="http://ecgridos.net/">
+    <CarbonCopyAddExResponse xmlns="https://os.ecgrid.io/">
       <CarbonCopyAddExResult>int</CarbonCopyAddExResult>
     </CarbonCopyAddExResponse>
   </soap12:Body>
 </soap12:Envelope>
 ```
-
 ***
 
 ## HTTP GET
 
-The following is a sample HTTP GET request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample HTTP GET request and response.  The placeholders shown need to be replaced with actual values.
 
 ```HTTP
-GET /v3.2/prod/ecgridos.asmx/CarbonCopyAddEx?SessionID=string&NetworkID=string&MailboxID=string&ECGridIDFrom=string&ECGridIDTo=string&ECGridIDCCFrom=string&ECGridIDCCTo=string&TransactionSet=string HTTP/1.1
-Host: ecgridos.net
+GET /v4.1/prod/ECGridOS.asmx/CarbonCopyAddEx?SessionID=string&NetworkID=string&MailboxID=string&ECGridIDFrom=string&ECGridIDTo=string&ECGridIDCCFrom=string&ECGridIDCCTo=string&GSFrom=string&GSTo=string&TransactionSet=string HTTP/1.1
+Host: os.ecgrid.io
+
 ```
 
 ```XML
@@ -196,22 +201,21 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<int xmlns="http://ecgridos.net/">int</int>
+<int xmlns="https://os.ecgrid.io/">int</int>
 ```
-
 ***
 
 ## HTTP POST
 
-The following is a sample HTTP POST request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample HTTP POST request and response.  The placeholders shown need to be replaced with actual values.
 
 ```HTTP
-POST /v3.2/prod/ecgridos.asmx/CarbonCopyAddEx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx/CarbonCopyAddEx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: application/x-www-form-urlencoded
 Content-Length: length
 
-SessionID=string&NetworkID=string&MailboxID=string&ECGridIDFrom=string&ECGridIDTo=string&ECGridIDCCFrom=string&ECGridIDCCTo=string&TransactionSet=string
+SessionID=string&NetworkID=string&MailboxID=string&ECGridIDFrom=string&ECGridIDTo=string&ECGridIDCCFrom=string&ECGridIDCCTo=string&GSFrom=string&GSTo=string&TransactionSet=string
 ```
 
 ```XML
@@ -220,7 +224,7 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<int xmlns="http://ecgridos.net/">int</int>
+<int xmlns="https://os.ecgrid.io/">int</int>
 ```
 
 ***

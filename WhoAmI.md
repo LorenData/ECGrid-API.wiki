@@ -5,20 +5,19 @@
 Returns current session information.
 
 ```C#
- public SessionInfo WhoAmI(string SessionID)
+  public string WhoAmI(string SessionID)
 ```
 
 ***
 
-## Parameters:
-
+## Parameters
   * [SessionID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#sessionid) - String - GUID
 
 ***
 
 ## Returns
 
-   [SessionInfo](https://github.com/LorenData/ECGridOS_API/wiki/SessionInfo)
+   string
 
 ***
 
@@ -60,21 +59,21 @@ catch (Exception ex){ Console.WriteLine("Unhandled Exception: " + ex.ToString())
 
 ***
 
-## SOAP 1.1 
+## SOAP 1.1
 
-The following is a sample SOAP 1.1 request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample SOAP 1.1 request and response.  The placeholders shown need to be replaced with actual values.
 
 ```XML
-POST /v3.2/prod/ecgridos.asmx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: text/xml; charset=utf-8
 Content-Length: length
-SOAPAction: "http://ecgridos.net/WhoAmI"
+SOAPAction: "https://os.ecgrid.io/WhoAmI"
 
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <WhoAmI xmlns="http://ecgridos.net/">
+    <WhoAmI xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
     </WhoAmI>
   </soap:Body>
@@ -89,7 +88,7 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <WhoAmIResponse xmlns="http://ecgridos.net/">
+    <WhoAmIResponse xmlns="https://os.ecgrid.io/">
       <WhoAmIResult>
         <ECGridOSVersion>string</ECGridOSVersion>
         <SessionID>string</SessionID>
@@ -114,23 +113,22 @@ Content-Length: length
   </soap:Body>
 </soap:Envelope>
 ```
-
 ***
 
 ## SOAP 1.2
 
-The following is a sample SOAP 1.2 request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample SOAP 1.2 request and response.  The placeholders shown need to be replaced with actual values.
 
 ```XML
-POST /v3.2/prod/ecgridos.asmx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: application/soap+xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <WhoAmI xmlns="http://ecgridos.net/">
+    <WhoAmI xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
     </WhoAmI>
   </soap12:Body>
@@ -145,7 +143,7 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <WhoAmIResponse xmlns="http://ecgridos.net/">
+    <WhoAmIResponse xmlns="https://os.ecgrid.io/">
       <WhoAmIResult>
         <ECGridOSVersion>string</ECGridOSVersion>
         <SessionID>string</SessionID>
@@ -170,16 +168,16 @@ Content-Length: length
   </soap12:Body>
 </soap12:Envelope>
 ```
-
 ***
 
 ## HTTP GET
 
-The following is a sample HTTP GET request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample HTTP GET request and response.  The placeholders shown need to be replaced with actual values.
 
 ```HTTP
-GET /v3.2/prod/ecgridos.asmx/WhoAmI?SessionID=string HTTP/1.1
-Host: ecgridos.net
+GET /v4.1/prod/ECGridOS.asmx/WhoAmI?SessionID=string HTTP/1.1
+Host: os.ecgrid.io
+
 ```
 
 ```XML
@@ -188,7 +186,7 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<SessionInfo xmlns="http://ecgridos.net/">
+<SessionInfo xmlns="https://os.ecgrid.io/">
   <ECGridOSVersion>string</ECGridOSVersion>
   <SessionID>string</SessionID>
   <SessionEventID>int</SessionEventID>
@@ -209,16 +207,15 @@ Content-Length: length
   <ip>string</ip>
 </SessionInfo>
 ```
-
 ***
 
 ## HTTP POST
 
-The following is a sample HTTP POST request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample HTTP POST request and response.  The placeholders shown need to be replaced with actual values.
 
 ```HTTP
-POST /v3.2/prod/ecgridos.asmx/WhoAmI HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx/WhoAmI HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: application/x-www-form-urlencoded
 Content-Length: length
 
@@ -231,7 +228,7 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<SessionInfo xmlns="http://ecgridos.net/">
+<SessionInfo xmlns="https://os.ecgrid.io/">
   <ECGridOSVersion>string</ECGridOSVersion>
   <SessionID>string</SessionID>
   <SessionEventID>int</SessionEventID>

@@ -5,24 +5,19 @@
 List of Parcels which are in process for the session Network/Mailbox.
 
 ```C#
- public ParcelIDInfoCollection ParcelOutBoxInProcess(string SessionID)
+  public short ParcelOutBoxInProcess(string SessionID)
 ```
 
 ***
 
-## Parameters:
-
+## Parameters
   * [SessionID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#sessionid) - String - GUID
 
 ***
 
 ## Returns
 
-   [ParcelIDInfoCollection](https://github.com/LorenData/ECGridOS_API/wiki/ParcelIDInfoCollection)
-
-***
-
-## Remarks
+   short
 
 ***
 
@@ -72,21 +67,21 @@ catch (Exception ex){ Console.WriteLine("Unhandled Exception: " + ex.ToString())
 
 ***
 
-## SOAP 1.1 
+## SOAP 1.1
 
-The following is a sample SOAP 1.1 request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample SOAP 1.1 request and response.  The placeholders shown need to be replaced with actual values.
 
 ```XML
-POST /v3.2/prod/ecgridos.asmx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: text/xml; charset=utf-8
 Content-Length: length
-SOAPAction: "http://ecgridos.net/ParcelOutBoxInProcess"
+SOAPAction: "https://os.ecgrid.io/ParcelOutBoxInProcess"
 
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <ParcelOutBoxInProcess xmlns="http://ecgridos.net/">
+    <ParcelOutBoxInProcess xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
     </ParcelOutBoxInProcess>
   </soap:Body>
@@ -101,16 +96,15 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
   <soap:Body>
-    <ParcelOutBoxInProcessResponse xmlns="http://ecgridos.net/">
+    <ParcelOutBoxInProcessResponse xmlns="https://os.ecgrid.io/">
       <ParcelOutBoxInProcessResult>
         <PageSize>short</PageSize>
         <PageNumber>short</PageNumber>
-        <Count>short</Count>
+        <Count>int</Count>
         <TotalRecords>int</TotalRecords>
         <TotalPages>short</TotalPages>
         <ParcelIDInfoList>
           <ParcelIDInfo>
-            <ParcelID>long</ParcelID>
             <ParcelBytes>int</ParcelBytes>
             <ParcelDate>dateTime</ParcelDate>
             <ActualBytes>int</ActualBytes>
@@ -124,19 +118,20 @@ Content-Length: length
             <MailboxNameTo>string</MailboxNameTo>
             <FileName>string</FileName>
             <MailbagControlID>string</MailbagControlID>
+            <ArchiveDate>dateTime</ArchiveDate>
             <StatusDate>dateTime</StatusDate>
             <StatusCode>string</StatusCode>
             <StatusMessage>string</StatusMessage>
             <LocalStatus>short</LocalStatus>
             <LocalStatusDate>dateTime</LocalStatusDate>
-            <Valid>Pending or Invalid or Valid or ValidPartialRouted or ValidNoneRouted</Valid>
+            <Valid>Pending or Invalid or Valid or PartialValid or ValidNoneRouted or Duplicate or ZeroByte or VallidRouted or ValidPartialRouted or ValidNoneRoutedx</Valid>
             <Acknowledgment>string</Acknowledgment>
             <Direction>NoDir or OutBox or InBox</Direction>
             <Interchanges xsi:nil="true" />
             <Log xsi:nil="true" />
+            <ParcelID>long</ParcelID>
           </ParcelIDInfo>
           <ParcelIDInfo>
-            <ParcelID>long</ParcelID>
             <ParcelBytes>int</ParcelBytes>
             <ParcelDate>dateTime</ParcelDate>
             <ActualBytes>int</ActualBytes>
@@ -150,16 +145,18 @@ Content-Length: length
             <MailboxNameTo>string</MailboxNameTo>
             <FileName>string</FileName>
             <MailbagControlID>string</MailbagControlID>
+            <ArchiveDate>dateTime</ArchiveDate>
             <StatusDate>dateTime</StatusDate>
             <StatusCode>string</StatusCode>
             <StatusMessage>string</StatusMessage>
             <LocalStatus>short</LocalStatus>
             <LocalStatusDate>dateTime</LocalStatusDate>
-            <Valid>Pending or Invalid or Valid or ValidPartialRouted or ValidNoneRouted</Valid>
+            <Valid>Pending or Invalid or Valid or PartialValid or ValidNoneRouted or Duplicate or ZeroByte or VallidRouted or ValidPartialRouted or ValidNoneRoutedx</Valid>
             <Acknowledgment>string</Acknowledgment>
             <Direction>NoDir or OutBox or InBox</Direction>
             <Interchanges xsi:nil="true" />
             <Log xsi:nil="true" />
+            <ParcelID>long</ParcelID>
           </ParcelIDInfo>
         </ParcelIDInfoList>
       </ParcelOutBoxInProcessResult>
@@ -167,23 +164,22 @@ Content-Length: length
   </soap:Body>
 </soap:Envelope>
 ```
-
 ***
 
 ## SOAP 1.2
 
-The following is a sample SOAP 1.2 request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample SOAP 1.2 request and response.  The placeholders shown need to be replaced with actual values.
 
 ```XML
-POST /v3.2/prod/ecgridos.asmx HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: application/soap+xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <ParcelOutBoxInProcess xmlns="http://ecgridos.net/">
+    <ParcelOutBoxInProcess xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
     </ParcelOutBoxInProcess>
   </soap12:Body>
@@ -198,16 +194,15 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <soap12:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap12="http://www.w3.org/2003/05/soap-envelope">
   <soap12:Body>
-    <ParcelOutBoxInProcessResponse xmlns="http://ecgridos.net/">
+    <ParcelOutBoxInProcessResponse xmlns="https://os.ecgrid.io/">
       <ParcelOutBoxInProcessResult>
         <PageSize>short</PageSize>
         <PageNumber>short</PageNumber>
-        <Count>short</Count>
+        <Count>int</Count>
         <TotalRecords>int</TotalRecords>
         <TotalPages>short</TotalPages>
         <ParcelIDInfoList>
           <ParcelIDInfo>
-            <ParcelID>long</ParcelID>
             <ParcelBytes>int</ParcelBytes>
             <ParcelDate>dateTime</ParcelDate>
             <ActualBytes>int</ActualBytes>
@@ -221,19 +216,20 @@ Content-Length: length
             <MailboxNameTo>string</MailboxNameTo>
             <FileName>string</FileName>
             <MailbagControlID>string</MailbagControlID>
+            <ArchiveDate>dateTime</ArchiveDate>
             <StatusDate>dateTime</StatusDate>
             <StatusCode>string</StatusCode>
             <StatusMessage>string</StatusMessage>
             <LocalStatus>short</LocalStatus>
             <LocalStatusDate>dateTime</LocalStatusDate>
-            <Valid>Pending or Invalid or Valid or ValidPartialRouted or ValidNoneRouted</Valid>
+            <Valid>Pending or Invalid or Valid or PartialValid or ValidNoneRouted or Duplicate or ZeroByte or VallidRouted or ValidPartialRouted or ValidNoneRoutedx</Valid>
             <Acknowledgment>string</Acknowledgment>
             <Direction>NoDir or OutBox or InBox</Direction>
             <Interchanges xsi:nil="true" />
             <Log xsi:nil="true" />
+            <ParcelID>long</ParcelID>
           </ParcelIDInfo>
           <ParcelIDInfo>
-            <ParcelID>long</ParcelID>
             <ParcelBytes>int</ParcelBytes>
             <ParcelDate>dateTime</ParcelDate>
             <ActualBytes>int</ActualBytes>
@@ -247,16 +243,18 @@ Content-Length: length
             <MailboxNameTo>string</MailboxNameTo>
             <FileName>string</FileName>
             <MailbagControlID>string</MailbagControlID>
+            <ArchiveDate>dateTime</ArchiveDate>
             <StatusDate>dateTime</StatusDate>
             <StatusCode>string</StatusCode>
             <StatusMessage>string</StatusMessage>
             <LocalStatus>short</LocalStatus>
             <LocalStatusDate>dateTime</LocalStatusDate>
-            <Valid>Pending or Invalid or Valid or ValidPartialRouted or ValidNoneRouted</Valid>
+            <Valid>Pending or Invalid or Valid or PartialValid or ValidNoneRouted or Duplicate or ZeroByte or VallidRouted or ValidPartialRouted or ValidNoneRoutedx</Valid>
             <Acknowledgment>string</Acknowledgment>
             <Direction>NoDir or OutBox or InBox</Direction>
             <Interchanges xsi:nil="true" />
             <Log xsi:nil="true" />
+            <ParcelID>long</ParcelID>
           </ParcelIDInfo>
         </ParcelIDInfoList>
       </ParcelOutBoxInProcessResult>
@@ -264,16 +262,16 @@ Content-Length: length
   </soap12:Body>
 </soap12:Envelope>
 ```
-
 ***
 
 ## HTTP GET
 
-The following is a sample HTTP GET request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample HTTP GET request and response.  The placeholders shown need to be replaced with actual values.
 
 ```HTTP
-GET /v3.2/prod/ecgridos.asmx/ParcelOutBoxInProcess?SessionID=string HTTP/1.1
-Host: ecgridos.net
+GET /v4.1/prod/ECGridOS.asmx/ParcelOutBoxInProcess?SessionID=string HTTP/1.1
+Host: os.ecgrid.io
+
 ```
 
 ```XML
@@ -282,15 +280,14 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<ParcelIDInfoCollection xmlns="http://ecgridos.net/">
+<ParcelIDInfoCollection xmlns="https://os.ecgrid.io/">
   <PageSize>short</PageSize>
   <PageNumber>short</PageNumber>
-  <Count>short</Count>
+  <Count>int</Count>
   <TotalRecords>int</TotalRecords>
   <TotalPages>short</TotalPages>
   <ParcelIDInfoList>
     <ParcelIDInfo>
-      <ParcelID>long</ParcelID>
       <ParcelBytes>int</ParcelBytes>
       <ParcelDate>dateTime</ParcelDate>
       <ActualBytes>int</ActualBytes>
@@ -304,12 +301,13 @@ Content-Length: length
       <MailboxNameTo>string</MailboxNameTo>
       <FileName>string</FileName>
       <MailbagControlID>string</MailbagControlID>
+      <ArchiveDate>dateTime</ArchiveDate>
       <StatusDate>dateTime</StatusDate>
       <StatusCode>string</StatusCode>
       <StatusMessage>string</StatusMessage>
       <LocalStatus>short</LocalStatus>
       <LocalStatusDate>dateTime</LocalStatusDate>
-      <Valid>Pending or Invalid or Valid or ValidPartialRouted or ValidNoneRouted</Valid>
+      <Valid>Pending or Invalid or Valid or PartialValid or ValidNoneRouted or Duplicate or ZeroByte or VallidRouted or ValidPartialRouted or ValidNoneRoutedx</Valid>
       <Acknowledgment>string</Acknowledgment>
       <Direction>NoDir or OutBox or InBox</Direction>
       <Interchanges>
@@ -320,9 +318,9 @@ Content-Length: length
         <ManifestInfo d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
         <ManifestInfo d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
       </Log>
+      <ParcelID>long</ParcelID>
     </ParcelIDInfo>
     <ParcelIDInfo>
-      <ParcelID>long</ParcelID>
       <ParcelBytes>int</ParcelBytes>
       <ParcelDate>dateTime</ParcelDate>
       <ActualBytes>int</ActualBytes>
@@ -336,12 +334,13 @@ Content-Length: length
       <MailboxNameTo>string</MailboxNameTo>
       <FileName>string</FileName>
       <MailbagControlID>string</MailbagControlID>
+      <ArchiveDate>dateTime</ArchiveDate>
       <StatusDate>dateTime</StatusDate>
       <StatusCode>string</StatusCode>
       <StatusMessage>string</StatusMessage>
       <LocalStatus>short</LocalStatus>
       <LocalStatusDate>dateTime</LocalStatusDate>
-      <Valid>Pending or Invalid or Valid or ValidPartialRouted or ValidNoneRouted</Valid>
+      <Valid>Pending or Invalid or Valid or PartialValid or ValidNoneRouted or Duplicate or ZeroByte or VallidRouted or ValidPartialRouted or ValidNoneRoutedx</Valid>
       <Acknowledgment>string</Acknowledgment>
       <Direction>NoDir or OutBox or InBox</Direction>
       <Interchanges>
@@ -352,20 +351,20 @@ Content-Length: length
         <ManifestInfo d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
         <ManifestInfo d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
       </Log>
+      <ParcelID>long</ParcelID>
     </ParcelIDInfo>
   </ParcelIDInfoList>
 </ParcelIDInfoCollection>
 ```
-
 ***
 
 ## HTTP POST
 
-The following is a sample HTTP POST request and response. The placeholders shown need to be replaced with actual values.
+The following is a sample HTTP POST request and response.  The placeholders shown need to be replaced with actual values.
 
 ```HTTP
-POST /v3.2/prod/ecgridos.asmx/ParcelOutBoxInProcess HTTP/1.1
-Host: ecgridos.net
+POST /v4.1/prod/ECGridOS.asmx/ParcelOutBoxInProcess HTTP/1.1
+Host: os.ecgrid.io
 Content-Type: application/x-www-form-urlencoded
 Content-Length: length
 
@@ -378,15 +377,14 @@ Content-Type: text/xml; charset=utf-8
 Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
-<ParcelIDInfoCollection xmlns="http://ecgridos.net/">
+<ParcelIDInfoCollection xmlns="https://os.ecgrid.io/">
   <PageSize>short</PageSize>
   <PageNumber>short</PageNumber>
-  <Count>short</Count>
+  <Count>int</Count>
   <TotalRecords>int</TotalRecords>
   <TotalPages>short</TotalPages>
   <ParcelIDInfoList>
     <ParcelIDInfo>
-      <ParcelID>long</ParcelID>
       <ParcelBytes>int</ParcelBytes>
       <ParcelDate>dateTime</ParcelDate>
       <ActualBytes>int</ActualBytes>
@@ -400,12 +398,13 @@ Content-Length: length
       <MailboxNameTo>string</MailboxNameTo>
       <FileName>string</FileName>
       <MailbagControlID>string</MailbagControlID>
+      <ArchiveDate>dateTime</ArchiveDate>
       <StatusDate>dateTime</StatusDate>
       <StatusCode>string</StatusCode>
       <StatusMessage>string</StatusMessage>
       <LocalStatus>short</LocalStatus>
       <LocalStatusDate>dateTime</LocalStatusDate>
-      <Valid>Pending or Invalid or Valid or ValidPartialRouted or ValidNoneRouted</Valid>
+      <Valid>Pending or Invalid or Valid or PartialValid or ValidNoneRouted or Duplicate or ZeroByte or VallidRouted or ValidPartialRouted or ValidNoneRoutedx</Valid>
       <Acknowledgment>string</Acknowledgment>
       <Direction>NoDir or OutBox or InBox</Direction>
       <Interchanges>
@@ -416,9 +415,9 @@ Content-Length: length
         <ManifestInfo d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
         <ManifestInfo d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
       </Log>
+      <ParcelID>long</ParcelID>
     </ParcelIDInfo>
     <ParcelIDInfo>
-      <ParcelID>long</ParcelID>
       <ParcelBytes>int</ParcelBytes>
       <ParcelDate>dateTime</ParcelDate>
       <ActualBytes>int</ActualBytes>
@@ -432,12 +431,13 @@ Content-Length: length
       <MailboxNameTo>string</MailboxNameTo>
       <FileName>string</FileName>
       <MailbagControlID>string</MailbagControlID>
+      <ArchiveDate>dateTime</ArchiveDate>
       <StatusDate>dateTime</StatusDate>
       <StatusCode>string</StatusCode>
       <StatusMessage>string</StatusMessage>
       <LocalStatus>short</LocalStatus>
       <LocalStatusDate>dateTime</LocalStatusDate>
-      <Valid>Pending or Invalid or Valid or ValidPartialRouted or ValidNoneRouted</Valid>
+      <Valid>Pending or Invalid or Valid or PartialValid or ValidNoneRouted or Duplicate or ZeroByte or VallidRouted or ValidPartialRouted or ValidNoneRoutedx</Valid>
       <Acknowledgment>string</Acknowledgment>
       <Direction>NoDir or OutBox or InBox</Direction>
       <Interchanges>
@@ -448,6 +448,7 @@ Content-Length: length
         <ManifestInfo d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
         <ManifestInfo d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
       </Log>
+      <ParcelID>long</ParcelID>
     </ParcelIDInfo>
   </ParcelIDInfoList>
 </ParcelIDInfoCollection>
