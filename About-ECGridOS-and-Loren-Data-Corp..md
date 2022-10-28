@@ -31,8 +31,6 @@ business seamlessly across all Electronic Commerce Service Providers.
 
 Conceived specifically to service the infrastructure needs of major service providers, ECGrid focuses primarily on network interconnects, routing and reporting. Value added end-user services such as translation, mapping and application integration are the domain of ECGrid's customers.
 
-Currently, ECGrid supports over 20,000 local trading partners and over 110 network and service provider connections.
-
 By not competing for end-users, ECGrid has established itself as non-competitive provider of high-quality interconnect services.
 
 ## ECGridOS™ v2
@@ -60,6 +58,15 @@ The next version of ECGridOS provides you with a more robust set of features pro
 * Build AS2 right into you system, setup new connections as needed without ever leaving your application.
 * If you want the power of Asynchronous programming this is the version for you. Many of the most common operations now support asynchronous calls.
 * Over 225 different operations you can perform right from your own application.
+
+## ECGridOS™ v4
+**Refined Efficiency**
+
+The current version of ECGridOS has been streamlined for fast and efficient processing and routing.
+
+* Communication specific calls have been consolidated
+* Data upload feature have been refined and expanded for base64 strings
+* Call list has been stabilized with all deprecated calls and pending calls removed
 
 ***
 
