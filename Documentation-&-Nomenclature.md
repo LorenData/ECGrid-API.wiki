@@ -41,7 +41,7 @@ ECGridOS makes extensive use of Objects to return complex information, and to gu
 
 ## Uploading & Downloading Files
 
-When uploading and downloading files Byte Arrays are used: byte(). The .NET Framework automatically converts this data type into BASE64 encoding for transport. A convenient web site for on-line ASCII to BASE64 conversion is located at [http://www.paulschou.com/tools/xlate/](http://www.paulschou.com/tools/xlate/).
+When uploading and downloading files Byte Arrays or Base64 strings are used. this allows for easy programmatic data sending and receiving with out having to use the file system if you so choose. 
 
 ***
 
