@@ -170,6 +170,36 @@ public class OkHttpExample {
 
 ***
 
+JS
+```JS
+var axios = require('axios');
+var convert = require("xml-js");
+var FormData = require('form-data');
+
+var data = new FormData();
+data.append('SessionID', UserAPIKey);
+
+var config = {
+  method: 'post',
+  url: ecgridOS_BaseURL + 'WhoAmI',
+  headers: { 
+    'Content-Type': 'application/x-www-form-urlencoded'
+  },
+  data : data
+};
+
+axios(config)
+.then(function (response) {
+  console.log(JSON.stringify(response.data));
+  console.log(JSON.parse(convert.xml2json(response.data, { compact: true, spaces: 2 })));
+})
+.catch(function (error) {
+  console.log(error);
+});
+```
+
+***
+
 PHP
 ```PHP
 use \GuzzleHttp\Exception\RequestException;
