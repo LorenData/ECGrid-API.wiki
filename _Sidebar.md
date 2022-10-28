@@ -16,7 +16,7 @@
 
 [**Getting Started with ECGridOS and HTTP Connections**](https://github.com/LorenData/ECGridOS_API/wiki/Getting-Started-with-ECGridOS-and-HTTP-Connections)
 
-[**Getting Started with ECGridOS and Visual Studio SOAP Connections**](https://github.com/LorenData/ECGridOS_API/wiki/Getting-Started-with-ECGridOS-and-Visual-Studio)
+[**Getting Started with ECGridOS and Visual Studio SOAP Connections**](https://github.com/LorenData/ECGridOS_API/wiki/Getting-Started-with-ECGridOS-and-Visual-Studio-SOAP-Connections)
 
 [**ECGridOS API Calls**](https://github.com/LorenData/ECGridOS_API/wiki/ECGridOS-API-Calls)
 * [Asynchronous API Calls - Events](https://github.com/LorenData/ECGridOS_API/wiki/Asynchronous-API-Calls---Events)
