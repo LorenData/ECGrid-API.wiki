@@ -8,49 +8,117 @@
 
     List of all Pending CallBackQueue records for Specified Network/Mailbox.
 ***
-### [CarbonCopyActivate](https://github.com/LorenData/ECGridOS_API/wiki/CarbonCopyActivate)
+### [CallBackFailedList](https://github.com/LorenData/ECGridOS_API/wiki/CallBackFailedList)
 
-    Activate a suspended Carbon Copy.
+    List of Failed CallBackQueue records for session Network/Mailbox.
 ***
-### [CarbonCopyAdd](https://github.com/LorenData/ECGridOS_API/wiki/CarbonCopyAdd)
+### [CallBackFailedListEx](https://github.com/LorenData/ECGridOS_API/wiki/CallBackFailedListEx)
 
-    Add a Carbon Copy which is billed to the Session Network/Mailbox.
+    List of Failed CallBackQueue records for Specified Network/Mailbox.
 ***
-### [CarbonCopyAddEx](https://github.com/LorenData/ECGridOS_API/wiki/CarbonCopyAddEx)
+### [ReportMonthly](https://github.com/LorenData/ECGridOS_API/wiki/ReportMonthly)
 
-    Add a Carbon Copy which is billed to a specified Network/Mailbox.
+    Selected Monthly Report for the Session Network/Mailbox.
 ***
-### [CarbonCopyInfo](https://github.com/LorenData/ECGridOS_API/wiki/CarbonCopyInfo)
+### [ReportMonthlyEx](https://github.com/LorenData/ECGridOS_API/wiki/ReportMonthlyEx)
 
-    Detail for a Carbon Copy.
+    Selected Monthly Report for a specified Network/Mailbox.
 ***
-### [CarbonCopyList](https://github.com/LorenData/ECGridOS_API/wiki/CarbonCopyList)
+### [ReportTrafficStats](https://github.com/LorenData/ECGridOS_API/wiki/ReportTrafficStats)
 
-    List of Carbon Copy configurations for the Session Network/Mailbox.
+    Statistical Traffic Report for a period of time for the Session Network/Mailbox.
 ***
-### [CarbonCopyListEx](https://github.com/LorenData/ECGridOS_API/wiki/CarbonCopyListEx)
+### [ReportTrafficStatsEx](https://github.com/LorenData/ECGridOS_API/wiki/ReportTrafficStatsEx)
 
-    List of Carbon Copy configurations for a specified Network/Mailbox.
+    Statistical Traffic Report for a period of time for a specified Network/Mailbox.
 ***
-### [CarbonCopySuspend](https://github.com/LorenData/ECGridOS_API/wiki/CarbonCopySuspend)
+### [ReportTrafficStatsPublic](https://github.com/LorenData/ECGridOS_API/wiki/ReportTrafficStatsPublic)
 
-    Suspend an active Carbon Copy.
+    Statistical Public System-Wide Traffic Report for Last 72 Hours.
 ***
-### [CarbonCopyTerminate](https://github.com/LorenData/ECGridOS_API/wiki/CarbonCopyTerminate)
+### [ReportInstantStats](https://github.com/LorenData/ECGridOS_API/wiki/ReportInstantStats)
 
-    Terminate a Carbon Copy.
+    Instant Statistics for the Session Network/Mailbox.
 ***
-### [CertAddPrivate](https://github.com/LorenData/ECGridOS_API/wiki/CertAddPrivate)
+### [ReportInstantStatsEx](https://github.com/LorenData/ECGridOS_API/wiki/ReportInstantStatsEx)
 
-    Add a new Private AS2 Certificate.
+    Instant Statistics for a specified Network/Mailbox.
 ***
-### [CertAddPrivateA](https://github.com/LorenData/ECGridOS_API/wiki/CertAddPrivateA)
+### [ReportMailboxStats](https://github.com/LorenData/ECGridOS_API/wiki/ReportMailboxStats)
 
-    Add a new Private Comm Certificate.
+    Mailbox Parcel Statistics for the Session Network/Mailbox.
+***
+### [ReportMailboxStatsEx](https://github.com/LorenData/ECGridOS_API/wiki/ReportMailboxStatsEx)
+
+    Mailbox Parcel Statistics for the specified Network/Mailbox.
+***
+### [ReportMailboxInterchangeStats](https://github.com/LorenData/ECGridOS_API/wiki/ReportMailboxInterchangeStats)
+
+    Mailbox Interchange Statistics for the Session Network/Mailbox.
+***
+### [ReportMailboxInterchangeStatsEx](https://github.com/LorenData/ECGridOS_API/wiki/ReportMailboxInterchangeStatsEx)
+
+    Mailbox Interchange Statistics for the specified Network/Mailbox.
+***
+### [ReportInterchangeStats](https://github.com/LorenData/ECGridOS_API/wiki/ReportInterchangeStats)
+
+    Interchange Statistics for the Session Network/Mailbox.
+***
+### [ReportInterchangeStatsEx](https://github.com/LorenData/ECGridOS_API/wiki/ReportInterchangeStatsEx)
+
+    Interchange Statistics for the specified Network/Mailbox.
+***
+### [CommAdd](https://github.com/LorenData/ECGridOS_API/wiki/CommAdd)
+
+    Add a new Communication Connection.
+***
+### [CommSetPair](https://github.com/LorenData/ECGridOS_API/wiki/CommSetPair)
+
+    Set the Comm Identifier pair for two ECGridIDs.
+***
+### [CommPair](https://github.com/LorenData/ECGridOS_API/wiki/CommPair)
+
+    Find the Comm ID pair for two ECGridIDs.
+***
+### [CommUpdate](https://github.com/LorenData/ECGridOS_API/wiki/CommUpdate)
+
+    Update an Comm Connection.
+***
+### [CommList](https://github.com/LorenData/ECGridOS_API/wiki/CommList)
+
+    List Communication Profiles for Session Network/Mailbox.
+***
+### [CommListEx](https://github.com/LorenData/ECGridOS_API/wiki/CommListEx)
+
+    List Communications Profiles for specified Network/Mailbox.
+***
+### [CommFind](https://github.com/LorenData/ECGridOS_API/wiki/CommFind)
+
+    Find Communication Profiles by Identifier.
+***
+### [CommInfo](https://github.com/LorenData/ECGridOS_API/wiki/CommInfo)
+
+    Get Comm Profile by CommID.
+***
+### [CommSetStatus](https://github.com/LorenData/ECGridOS_API/wiki/CommSetStatus)
+
+    Set AS2 Connection Status.
+***
+### [CertificateAddPublic](https://github.com/LorenData/ECGridOS_API/wiki/CertificateAddPublic)
+
+    Add a new Public Certificate.
 ***
 ### [CertificateAddPublicA](https://github.com/LorenData/ECGridOS_API/wiki/CertificateAddPublicA)
 
     Add a new Public Certificate.
+***
+### [CertAddPrivate](https://github.com/LorenData/ECGridOS_API/wiki/CertAddPrivate)
+
+    Add a new Private AS2 Certificate.</font>
+***
+### [CertAddPrivateA](https://github.com/LorenData/ECGridOS_API/wiki/CertAddPrivateA)
+
+    Add a new Private Comm Certificate.</font>
 ***
 ### [CertificateCreatePrivate](https://github.com/LorenData/ECGridOS_API/wiki/CertificateCreatePrivate)
 
@@ -64,49 +132,125 @@
 
     Terminate a Certificate.
 ***
-### [ChangePassword](https://github.com/LorenData/ECGridOS_API/wiki/ChangePassword)
-
-    Use to change password of current User Account. Effective immediately.
-***
 ### [CommDefaultMailbox](https://github.com/LorenData/ECGridOS_API/wiki/CommDefaultMailbox)
 
     Set CommID as Default for a Mailbox.
 ***
-### [CommPair](https://github.com/LorenData/ECGridOS_API/wiki/CommPair)
+### [NowUTC](https://github.com/LorenData/ECGridOS_API/wiki/NowUTC)
 
-    Find the Comm ID pair for two ECGridIDs.
-***
-### [CommSetPair](https://github.com/LorenData/ECGridOS_API/wiki/CommSetPair)
-
-    Set the Comm Identifier pair for two ECGridIDs.
-***
-### [CommSetStatus](https://github.com/LorenData/ECGridOS_API/wiki/CommSetStatus)
-
-    Set AS2 Connection Status.
-***
-### [CommUpdate](https://github.com/LorenData/ECGridOS_API/wiki/CommUpdate)
-
-    Update an Comm Connection.
-***
-### [GenerateAPIKey](https://github.com/LorenData/ECGridOS_API/wiki/GenerateAPIKey)
-
-    Generate a persistent APIKey for a specified UserID
-***
-### [GeneratePassword](https://github.com/LorenData/ECGridOS_API/wiki/GeneratePassword)
-
-    Generate a random password.
-***
-### [InterchangeCancel](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeCancel)
-
-    Cancel an Interchange.
+    Current UTC Date/Time.
 ***
 ### [InterchangeDate](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeDate)
 
     Get Date from EDI Envelope (ISA or UNB)
 ***
-### [InterchangeHeaderInfoB](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeHeaderInfoB)
+### [Version](https://github.com/LorenData/ECGridOS_API/wiki/Version)
 
-    Get Interchange Info from EDI Envelope (ISA or UNB)
+    ECGridOS Version.
+***
+### [X400Format](https://github.com/LorenData/ECGridOS_API/wiki/X400Format)
+
+    Convert X.400 Address Elements into Compatible ECGrid Format.
+***
+### [ParcelUploadExA](https://github.com/LorenData/ECGridOS_API/wiki/ParcelUploadExA)
+
+    Upload an X12, EDIFACT, Tradacoms or VDA Parcel to the Specified Network/Mailbox OutBox with Base64String.
+***
+### [ParcelUpdateStatus](https://github.com/LorenData/ECGridOS_API/wiki/ParcelUpdateStatus)
+
+    Update Parcel Status.
+***
+### [ParcelUpdateLocalStatus](https://github.com/LorenData/ECGridOS_API/wiki/ParcelUpdateLocalStatus)
+
+    Update Parcel Local Status, a user defined variable.
+***
+### [ParcelUploadMft](https://github.com/LorenData/ECGridOS_API/wiki/ParcelUploadMft)
+
+    Managed File Transfer (MFT, non-EDI data) upload to the OutBox with Base64Array.
+***
+### [ParcelUploadMftA](https://github.com/LorenData/ECGridOS_API/wiki/ParcelUploadMftA)
+
+    Managed File Transfer (MFT, non-EDI data) upload to the OutBox with Base64String.
+***
+### [ParcelTest](https://github.com/LorenData/ECGridOS_API/wiki/ParcelTest)
+
+    Send a test Parcel.
+***
+### [ParcelSetMailbagControlID](https://github.com/LorenData/ECGridOS_API/wiki/ParcelSetMailbagControlID)
+
+    Set MailbagControlID (e.g. X12.56 MailbagID or AS2-MessageID) for Parcel.
+***
+### [ParcelFindMailbagControlID](https://github.com/LorenData/ECGridOS_API/wiki/ParcelFindMailbagControlID)
+
+    Find Parcel by sender MailbagControlID (e.g. X12.56 MailbagID or AS2-MessageID).
+***
+### [ParcelFindMailbagControlIDTo](https://github.com/LorenData/ECGridOS_API/wiki/ParcelFindMailbagControlIDTo)
+
+    Find Parcel by receiver MailbagControlID (e.g. X12.56 MailbagID or AS2-MessageID).
+***
+### [ParcelManifest](https://github.com/LorenData/ECGridOS_API/wiki/ParcelManifest)
+
+    List the Transaction Manifest for a Parcel.
+***
+### [InterchangeManifest](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeManifest)
+
+    A complete end-to-end transaction Manifest for a specific Interchange.
+***
+### [ParcelNoteList](https://github.com/LorenData/ECGridOS_API/wiki/ParcelNoteList)
+
+    List the system generated Notes for a Parcel.
+***
+### [ParcelInBoxArchive](https://github.com/LorenData/ECGridOS_API/wiki/ParcelInBoxArchive)
+
+    InBox Archive Collection for the Session Network/Mailbox.
+***
+### [ParcelInBoxArchiveEx](https://github.com/LorenData/ECGridOS_API/wiki/ParcelInBoxArchiveEx)
+
+    InBox Archive Collection for a specified Network/Mailbox.
+***
+### [ParcelInBoxArchiveExShort](https://github.com/LorenData/ECGridOS_API/wiki/ParcelInBoxArchiveExShort)
+
+    InBox Archive Collection for a specified Network/Mailbox - short form.
+***
+### [ParcelInBoxArchiveDescEx](https://github.com/LorenData/ECGridOS_API/wiki/ParcelInBoxArchiveDescEx)
+
+    InBox Archive Collection for a specified Network/Mailbox in DESC order
+***
+### [ParcelOutBoxArchive](https://github.com/LorenData/ECGridOS_API/wiki/ParcelOutBoxArchive)
+
+    OutBox Archive Collection for the Session Network/Mailbox.
+***
+### [ParcelOutBoxArchiveEx](https://github.com/LorenData/ECGridOS_API/wiki/ParcelOutBoxArchiveEx)
+
+    OutBox Archive Collection for a specified Network/Mailbox.
+***
+### [ParcelOutBoxArchiveExShort](https://github.com/LorenData/ECGridOS_API/wiki/ParcelOutBoxArchiveExShort)
+
+    OutBox Archive Collection for a specified Network/Mailbox - short form.
+***
+### [ParcelOutBoxArchiveDescEx](https://github.com/LorenData/ECGridOS_API/wiki/ParcelOutBoxArchiveDescEx)
+
+    OutBox Archive Collection for a specified Network/Mailbox in DESC order
+***
+### [ParcelOutBoxError](https://github.com/LorenData/ECGridOS_API/wiki/ParcelOutBoxError)
+
+    List of Parcels which could not be processed for the Session Network/Mailbox.
+***
+### [ParcelOutBoxErrorEx](https://github.com/LorenData/ECGridOS_API/wiki/ParcelOutBoxErrorEx)
+
+    List of Parcels which could not be processed for a specified Network/Mailbox.
+***
+### [ParcelOutBoxInProcess](https://github.com/LorenData/ECGridOS_API/wiki/ParcelOutBoxInProcess)
+
+    List of Parcels which are in process for the session Network/Mailbox.
+***
+### [ParcelOutBoxInProcessEx](https://github.com/LorenData/ECGridOS_API/wiki/ParcelOutBoxInProcessEx)
+
+    List of Parcels which are in process for a specified Network/Mailbox.
+***
+### [InterchangeInfo](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeInfo)
+
+    Interchange information by InterchangeID.
 ***
 ### [InterchangeInBox](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeInBox)
 
@@ -116,37 +260,13 @@
 
     InBox Interchange List for the Session Network/Mailbox.
 ***
-### [InterchangeInBoxArchiveEx](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeInBoxArchiveEx)
-
-    InBox Interchange List for a specified Network/Mailbox.
-***
-### [InterchangeInBoxBlocked](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeInBoxBlocked)
-
-    InBox Interchange Blocked List for the Session Network/Mailbox.
-***
-### [InterchangeInBoxBlockedEx](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeInBoxBlockedEx)
-
-    InBox Interchange Blocked List for a specified Network/Mailbox.
-***
 ### [InterchangeInBoxEx](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeInBoxEx)
 
     InBox Interchange List for a specified Network/Mailbox.
 ***
-### [InterchangeInBoxPending](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeInBoxPending)
+### [InterchangeInBoxArchiveEx](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeInBoxArchiveEx)
 
-    OutBox Interchange Pending List for a specified Network/Mailbox.
-***
-### [InterchangeInBoxPendingEx](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeInBoxPendingEx)
-
-    InBox Interchange Pending List for a specified Network/Mailbox.
-***
-### [InterchangeInfo](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeInfo)
-
-    Interchange information by InterchangeID.
-***
-### [InterchangeManifest](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeManifest)
-
-    A complete end-to-end transaction Manifest for a specific Interchange.
+    InBox Interchange List for a specified Network/Mailbox.
 ***
 ### [InterchangeOutBox](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeOutBox)
 
@@ -156,29 +276,13 @@
 
     OutBox Interchange List for the Session Network/Mailbox.
 ***
-### [InterchangeOutBoxArchiveEx](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeOutBoxArchiveEx)
-
-    OutBox Interchange List for a specified Network/Mailbox.
-***
-### [InterchangeOutBoxBlocked](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeOutBoxBlocked)
-
-    OutBox Interchange Blocked List for the Session Network/Mailbox.
-***
-### [InterchangeOutBoxBlockedEx](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeOutBoxBlockedEx)
-
-    OutBox Interchange Blocked List for a specified Network/Mailbox.
-***
 ### [InterchangeOutBoxEx](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeOutBoxEx)
 
     OutBox Interchange List for a specified Network/Mailbox.
 ***
-### [InterchangeOutBoxNoRoute](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeOutBoxNoRoute)
+### [InterchangeOutBoxArchiveEx](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeOutBoxArchiveEx)
 
-    Unroutable Interchanges for the Session Network/Mailbox.
-***
-### [InterchangeOutBoxNoRouteEx](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeOutBoxNoRouteEx)
-
-    Unroutable Interchanges for a specified Network/Mailbox.
+    OutBox Interchange List for a specified Network/Mailbox.
 ***
 ### [InterchangeOutBoxPending](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeOutBoxPending)
 
@@ -188,25 +292,205 @@
 
     OutBox Interchange Pending List for a specified Network/Mailbox.
 ***
+### [InterchangeInBoxPending](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeInBoxPending)
+
+    OutBox Interchange Pending List for a specified Network/Mailbox.
+***
+### [InterchangeInBoxPendingEx](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeInBoxPendingEx)
+
+    InBox Interchange Pending List for a specified Network/Mailbox.
+***
+### [InterchangeInBoxBlocked](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeInBoxBlocked)
+
+    InBox Interchange Blocked List for the Session Network/Mailbox.
+***
+### [InterchangeInBoxBlockedEx](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeInBoxBlockedEx)
+
+    InBox Interchange Blocked List for a specified Network/Mailbox.
+***
+### [InterchangeOutBoxBlocked](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeOutBoxBlocked)
+
+    OutBox Interchange Blocked List for the Session Network/Mailbox.
+***
+### [InterchangeOutBoxBlockedEx](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeOutBoxBlockedEx)
+
+    OutBox Interchange Blocked List for a specified Network/Mailbox.
+***
+### [InterchangeHeaderInfo](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeHeaderInfo)
+
+    Get Interchange Info from EDI Envelope (ISA or UNB).</font>
+***
+### [InterchangeHeaderInfoB](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeHeaderInfoB)
+
+    Get Interchange Info from EDI Envelope (ISA or UNB)
+***
+### [InterchangeOutBoxNoRoute](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeOutBoxNoRoute)
+
+    Unroutable Interchanges for the Session Network/Mailbox.
+***
+### [InterchangeOutBoxNoRouteEx](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeOutBoxNoRouteEx)
+
+    Unroutable Interchanges for a specified Network/Mailbox.
+***
 ### [InterchangeResend](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeResend)
 
     Resend and Interchange, allows for rerouting.
+***
+### [InterchangeCancel](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeCancel)
+
+    Cancel an Interchange.
+***
+### [CallBackEventInfo](https://github.com/LorenData/ECGridOS_API/wiki/CallBackEventInfo)
+
+    List CallBack Event by CallBackEventID
+***
+### [CallBackEventListEx](https://github.com/LorenData/ECGridOS_API/wiki/CallBackEventListEx)
+
+    List CallBack Events for a specified Network/Mailbox
+***
+### [CallBackAddEx](https://github.com/LorenData/ECGridOS_API/wiki/CallBackAddEx)
+
+    Create a CallBack Event for a specified Network/Mailbox.
+***
+### [CallBackEventSetStatus](https://github.com/LorenData/ECGridOS_API/wiki/CallBackEventSetStatus)
+
+    Set the status of a CallBackEvent.
+***
+### [CallBackQueueInfo](https://github.com/LorenData/ECGridOS_API/wiki/CallBackQueueInfo)
+
+    Information for a a specific CallBackQueueID.
+***
+### [CallBackTest](https://github.com/LorenData/ECGridOS_API/wiki/CallBackTest)
+
+    Create a test call for a specific CallBackEventID.
+***
+### [CallBackPendingList](https://github.com/LorenData/ECGridOS_API/wiki/CallBackPendingList)
+
+    List of all Pending CallBackQueue records for session Network/Mailbox.
+***
+### [CallBackPendingListEx](https://github.com/LorenData/ECGridOS_API/wiki/CallBackPendingListEx)
+
+    List of all Pending CallBackQueue records for Specified Network/Mailbox.
+***
+### [MailboxDescription](https://github.com/LorenData/ECGridOS_API/wiki/MailboxDescription)
+
+    Update a Mailbox Description value.
+***
+### [MailboxUse](https://github.com/LorenData/ECGridOS_API/wiki/MailboxUse)
+
+    Update a Mailbox Description value.
+***
+### [MailboxList](https://github.com/LorenData/ECGridOS_API/wiki/MailboxList)
+
+    Get a list of Mailboxes for the Session Network.
+***
+### [MailboxListEx](https://github.com/LorenData/ECGridOS_API/wiki/MailboxListEx)
+
+    Get a list of Mailboxes for a specified Network.
+***
+### [TPAdd](https://github.com/LorenData/ECGridOS_API/wiki/TPAdd)
+
+    Add a Trading Partner ID to the Session Network/Mailbox.
+***
+### [TPAddVAN](https://github.com/LorenData/ECGridOS_API/wiki/TPAddVAN)
+
+    Add a Trading Partner ID to a Value Added Network (VAN) connection.
+***
+### [TPAddEx](https://github.com/LorenData/ECGridOS_API/wiki/TPAddEx)
+
+    Add a Trading Partner ID to specified Network/Mailbox.
+***
+### [TPMove](https://github.com/LorenData/ECGridOS_API/wiki/TPMove)
+
+    Move a single Trading Partner ID from a Network/Mailbox to the Session Network/Mailbox.
+***
+### [TPMoveMailbox](https://github.com/LorenData/ECGridOS_API/wiki/TPMoveMailbox)
+
+    Move a single Trading Partner ID to a different Mailbox on the same Network.
+***
+### [TPMoveEx](https://github.com/LorenData/ECGridOS_API/wiki/TPMoveEx)
+
+    Move a single Trading Partner ID from a Network/Mailbox to a specified Network/Mailbox.
+***
+### [TPUpdateDescription](https://github.com/LorenData/ECGridOS_API/wiki/TPUpdateDescription)
+
+    Update an ECGridID entry's Description.
+***
+### [TPUpdateDataEMail](https://github.com/LorenData/ECGridOS_API/wiki/TPUpdateDataEMail)
+
+    Update an ECGridID entry's EMail Address for Data.
+***
+### [TPActivate](https://github.com/LorenData/ECGridOS_API/wiki/TPActivate)
+
+    Activate a suspended ECGridID entry.
+***
+### [TPSuspend](https://github.com/LorenData/ECGridOS_API/wiki/TPSuspend)
+
+    Suspend an active ECGridID entry.
+***
+### [TPTerminate](https://github.com/LorenData/ECGridOS_API/wiki/TPTerminate)
+
+    Terminate an ECGridID entry.
+***
+### [TPSetRoutingGroup](https://github.com/LorenData/ECGridOS_API/wiki/TPSetRoutingGroup)
+
+    Suspend an active ECGridID entry.
+***
+### [TPInfo](https://github.com/LorenData/ECGridOS_API/wiki/TPInfo)
+
+    Detail for an ECGridID.
+***
+### [TPSearch](https://github.com/LorenData/ECGridOS_API/wiki/TPSearch)
+
+    Finds matching ECGridID(s) for specified X12 or EDIFACT Qualifier/ID pair in the session Network/Mailbox.
+***
+### [TPSearchEx](https://github.com/LorenData/ECGridOS_API/wiki/TPSearchEx)
+
+    Finds matching ECGridID(s) for specified X12 or EDIFACT Qualifier/ID pair in a specified Network/Mailbox.
+***
+### [TPList](https://github.com/LorenData/ECGridOS_API/wiki/TPList)
+
+    List all Trading Partners in the Session Network/Mailbox.
+***
+### [TPListEx](https://github.com/LorenData/ECGridOS_API/wiki/TPListEx)
+
+    List all Trading Partners in a specified Network/Mailbox.
+***
+### [TPListExPaged](https://github.com/LorenData/ECGridOS_API/wiki/TPListExPaged)
+
+    List all Trading Partners in a specified Network/Mailbox with Paging.
+***
+### [TPListByOwner](https://github.com/LorenData/ECGridOS_API/wiki/TPListByOwner)
+
+    List Trading Partners by Owner UserID.
+***
+### [TPFindEx](https://github.com/LorenData/ECGridOS_API/wiki/TPFindEx)
+
+    Find Trading Partners by Description in a specified Network/Mailbox.
+***
+### [TPGetMailboxDefault](https://github.com/LorenData/ECGridOS_API/wiki/TPGetMailboxDefault)
+
+    Gets the default ECGridID for a mailbox.
+***
+### [TPSetMailboxDefault](https://github.com/LorenData/ECGridOS_API/wiki/TPSetMailboxDefault)
+
+    Sets an ECGridID as the default in its mailbox (must be X12 ISA compatible).
+***
+### [TPSetOwner](https://github.com/LorenData/ECGridOS_API/wiki/TPSetOwner)
+
+    Update an ECGridID entry's Owner (OwnerUserID=0 to remove owner).
 ***
 ### [InterconnectAdd](https://github.com/LorenData/ECGridOS_API/wiki/InterconnectAdd)
 
     Create a new Interconnect Request.
 ***
+### [InterconnectNote](https://github.com/LorenData/ECGridOS_API/wiki/InterconnectNote)
+
+    Add a Note to an Interconnect Request.
+***
 ### [InterconnectCancel](https://github.com/LorenData/ECGridOS_API/wiki/InterconnectCancel)
 
     Cancel an Interconnect Request.
-***
-### [InterconnectCount](https://github.com/LorenData/ECGridOS_API/wiki/InterconnectCount)
-
-    Count of Interconnects by status for the Session Network/Mailbox.
-***
-### [InterconnectCountEx](https://github.com/LorenData/ECGridOS_API/wiki/InterconnectCountEx)
-
-    Count of Interconnects by status for a specified Network/Mailbox.
 ***
 ### [InterconnectInfo](https://github.com/LorenData/ECGridOS_API/wiki/InterconnectInfo)
 
@@ -215,6 +499,10 @@
 ### [InterconnectInfoGUID](https://github.com/LorenData/ECGridOS_API/wiki/InterconnectInfoGUID)
 
     Detail for an Interconnect.
+***
+### [InterconnectNoteList](https://github.com/LorenData/ECGridOS_API/wiki/InterconnectNoteList)
+
+    Notes for an Interconnect.
 ***
 ### [InterconnectListByECGridID](https://github.com/LorenData/ECGridOS_API/wiki/InterconnectListByECGridID)
 
@@ -228,77 +516,13 @@
 
     Listing of Interconnects for a specific Status for the session Network/Mailbox. May be limited in scope by ECGridID and maximum number of days old.
 ***
-### [InterconnectNote](https://github.com/LorenData/ECGridOS_API/wiki/InterconnectNote)
+### [InterconnectCount](https://github.com/LorenData/ECGridOS_API/wiki/InterconnectCount)
 
-    Add a Note to an Interconnect Request.
+    Count of Interconnects by status for the Session Network/Mailbox.
 ***
-### [InterconnectNoteList](https://github.com/LorenData/ECGridOS_API/wiki/InterconnectNoteList)
+### [InterconnectCountEx](https://github.com/LorenData/ECGridOS_API/wiki/InterconnectCountEx)
 
-    Notes for an Interconnect.
-***
-### [MailboxActivate](https://github.com/LorenData/ECGridOS_API/wiki/MailboxActivate)
-
-    Activate a suspended Mailbox.
-***
-### [MailboxAdd](https://github.com/LorenData/ECGridOS_API/wiki/MailboxAdd)
-
-    Add a Mailbox to the Session Network.
-***
-### [MailboxAddEx](https://github.com/LorenData/ECGridOS_API/wiki/MailboxAddEx)
-
-    Add a Mailbox to a specified Network.
-***
-### [MailboxDeleteOnDownload](https://github.com/LorenData/ECGridOS_API/wiki/MailboxDeleteOnDownload)
-
-    Change the DeleteOnDownload configuration of a specified Mailbox.
-***
-### [MailboxDescription](https://github.com/LorenData/ECGridOS_API/wiki/MailboxDescription)
-
-    Update a Mailbox Description value.
-***
-### [MailboxInBoxTimeout](https://github.com/LorenData/ECGridOS_API/wiki/MailboxInBoxTimeout)
-
-    Update a Mailbox InBox Timeout notification value.
-***
-### [MailboxInfo](https://github.com/LorenData/ECGridOS_API/wiki/MailboxInfo)
-
-    Detail for a Mailbox.
-***
-### [MailboxList](https://github.com/LorenData/ECGridOS_API/wiki/MailboxList)
-
-    Get a list of Mailboxes for the Session Network.
-***
-### [MailboxListEx](https://github.com/LorenData/ECGridOS_API/wiki/MailboxListEx)
-
-    Get a list of Mailboxes for a specified Network.
-***
-### [MailboxManaged](https://github.com/LorenData/ECGridOS_API/wiki/MailboxManaged)
-
-    Change the Managed Status of a specified Mailbox.
-***
-### [MailboxName](https://github.com/LorenData/ECGridOS_API/wiki/MailboxName)
-
-    Update a Mailbox Name.
-***
-### [MailboxSetContact](https://github.com/LorenData/ECGridOS_API/wiki/MailboxSetContact)
-
-    Update Specified Mailbox Contact.
-***
-### [MailboxSuspend](https://github.com/LorenData/ECGridOS_API/wiki/MailboxSuspend)
-
-    Suspend an active Mailbox.
-***
-### [MailboxTerminate](https://github.com/LorenData/ECGridOS_API/wiki/MailboxTerminate)
-
-    Terminate a Mailbox.
-***
-### [MailboxUse](https://github.com/LorenData/ECGridOS_API/wiki/MailboxUse)
-
-    Update a Mailbox Description value.
-***
-### [MailboxX12Delimiters](https://github.com/LorenData/ECGridOS_API/wiki/MailboxX12Delimiters)
-
-    Update a Mailbox override values for Segment Terminator, Element Separator and Subelement Separator.
+    Count of Interconnects by status for a specified Network/Mailbox.
 ***
 ### [MigrationAdd](https://github.com/LorenData/ECGridOS_API/wiki/MigrationAdd)
 
@@ -308,466 +532,21 @@
 
     Add a Migration List for specified network/mailbox.
 ***
-### [NetworkGetContact](https://github.com/LorenData/ECGridOS_API/wiki/NetworkGetContact)
+### [MigrationList](https://github.com/LorenData/ECGridOS_API/wiki/MigrationList)
 
-    Get Specified Network Contact Info.
+    Migration List for session network/mailbox.
 ***
-### [NetworkInfo](https://github.com/LorenData/ECGridOS_API/wiki/NetworkInfo)
+### [MigrationListEx](https://github.com/LorenData/ECGridOS_API/wiki/MigrationListEx)
 
-    Details for a specific Network.
+    Migration List for specified network/mailbox.
 ***
-### [NetworkInfoWithLog](https://github.com/LorenData/ECGridOS_API/wiki/NetworkInfoWithLog)
+### [MigrationInfo](https://github.com/LorenData/ECGridOS_API/wiki/MigrationInfo)
 
-    Details for a specific Network wtih Log.
+    Detail for an Migration.
 ***
-### [NetworkList](https://github.com/LorenData/ECGridOS_API/wiki/NetworkList)
+### [MigrationAddTP](https://github.com/LorenData/ECGridOS_API/wiki/MigrationAddTP)
 
-    List Networks, optionally filter by Name.
-***
-### [NetworkOutageList](https://github.com/LorenData/ECGridOS_API/wiki/NetworkOutageList)
-
-    List of Network Outages.
-***
-### [NetworkRootDeleteOnDownload](https://github.com/LorenData/ECGridOS_API/wiki/NetworkRootDeleteOnDownload)
-
-    Change the DeleteOnDownload configuration of a specified Network Root Mailbox.
-***
-### [NetworkSetContact](https://github.com/LorenData/ECGridOS_API/wiki/NetworkSetContact)
-
-    Update Specified Network Contact.
-***
-### [NetworkSetWebsite](https://github.com/LorenData/ECGridOS_API/wiki/NetworkSetWebsite)
-
-    Update Specified Network Website.
-***
-### [NetworkStatusSummary](https://github.com/LorenData/ECGridOS_API/wiki/NetworkStatusSummary)
-
-    A Summary List of Network Status.
-***
-### [NetworkUpdate](https://github.com/LorenData/ECGridOS_API/wiki/NetworkUpdate)
-
-    Update a Network Infromation.
-***
-### [NetworkX12Delimiters](https://github.com/LorenData/ECGridOS_API/wiki/NetworkX12Delimiters)
-
-    Update a Network override values for Segment Terminator, Element Separator and Subelement Separator.
-***
-### [NowUTC](https://github.com/LorenData/ECGridOS_API/wiki/NowUTC)
-
-    Current UTC Date/Time.
-***
-### [ParcelAcknowledgmentNote](https://github.com/LorenData/ECGridOS_API/wiki/ParcelAcknowledgmentNote)
-
-    Add Acknowledgment Note for Parcel Note.
-***
-### [ParcelDownload](https://github.com/LorenData/ECGridOS_API/wiki/ParcelDownload)
-
-    Download Parcel from InBox or Archive as Base64Array.
-***
-### [ParcelDownloadA](https://github.com/LorenData/ECGridOS_API/wiki/ParcelDownloadA)
-
-    Download Parcel from InBox or Archive as Base64String.
-***
-### [ParcelDownloadCancel](https://github.com/LorenData/ECGridOS_API/wiki/ParcelDownloadCancel)
-
-    Cancel Download of Parcel from InBox and remove it.
-***
-### [ParcelDownloadConfirm](https://github.com/LorenData/ECGridOS_API/wiki/ParcelDownloadConfirm)
-
-    Confirm Download of Parcel from InBox and remove it.
-***
-### [ParcelDownloadConfirmPendingAck](https://github.com/LorenData/ECGridOS_API/wiki/ParcelDownloadConfirmPendingAck)
-
-    Confirm Download of Parcel wtih Pending Acknowledgment from InBox and remove it.
-***
-### [ParcelDownloadNoUpdate](https://github.com/LorenData/ECGridOS_API/wiki/ParcelDownloadNoUpdate)
-
-    Download Parcel from InBox or Archive without updating status with Base64Array.
-***
-### [ParcelDownloadNoUpdateA](https://github.com/LorenData/ECGridOS_API/wiki/ParcelDownloadNoUpdateA)
-
-    Download Parcel from InBox or Archive without updating status with Base64String.
-***
-### [ParcelDownloadReset](https://github.com/LorenData/ECGridOS_API/wiki/ParcelDownloadReset)
-
-    Reset Download of Parcel and restore to InBox.
-***
-### [ParcelDownloadS3](https://github.com/LorenData/ECGridOS_API/wiki/ParcelDownloadS3)
-
-    Download Parcel from InBox or Archive.
-***
-### [ParcelFindMailbagControlID](https://github.com/LorenData/ECGridOS_API/wiki/ParcelFindMailbagControlID)
-
-    Find Parcel by sender MailbagControlID (e.g. X12.56 MailbagID or AS2-MessageID).
-***
-### [ParcelFindMailbagControlIDTo](https://github.com/LorenData/ECGridOS_API/wiki/ParcelFindMailbagControlIDTo)
-
-    Find Parcel by receiver MailbagControlID (e.g. X12.56 MailbagID or AS2-MessageID).
-***
-### [ParcelInBox](https://github.com/LorenData/ECGridOS_API/wiki/ParcelInBox)
-
-    Current InBox for the Session Network/Mailbox.
-***
-### [ParcelInBoxArchive](https://github.com/LorenData/ECGridOS_API/wiki/ParcelInBoxArchive)
-
-    InBox Archive Collection for the Session Network/Mailbox.
-***
-### [ParcelInBoxArchiveDescEx](https://github.com/LorenData/ECGridOS_API/wiki/ParcelInBoxArchiveDescEx)
-
-    InBox Archive Collection for a specified Network/Mailbox in DESC order
-***
-### [ParcelInBoxArchiveEx](https://github.com/LorenData/ECGridOS_API/wiki/ParcelInBoxArchiveEx)
-
-    InBox Archive Collection for a specified Network/Mailbox.
-***
-### [ParcelInBoxArchiveExShort](https://github.com/LorenData/ECGridOS_API/wiki/ParcelInBoxArchiveExShort)
-
-    InBox Archive Collection for a specified Network/Mailbox - short form.
-***
-### [ParcelInBoxEx](https://github.com/LorenData/ECGridOS_API/wiki/ParcelInBoxEx)
-
-    Current InBox for a specified Network/Mailbox.
-***
-### [ParcelInBoxExShort](https://github.com/LorenData/ECGridOS_API/wiki/ParcelInBoxExShort)
-
-    Current InBox for a specified Network/Mailbox - short form.
-***
-### [ParcelInfo](https://github.com/LorenData/ECGridOS_API/wiki/ParcelInfo)
-
-    Parcel Meta Information.
-***
-### [ParcelManifest](https://github.com/LorenData/ECGridOS_API/wiki/ParcelManifest)
-
-    List the Transaction Manifest for a Parcel.
-***
-### [ParcelNoteList](https://github.com/LorenData/ECGridOS_API/wiki/ParcelNoteList)
-
-    List the system generated Notes for a Parcel.
-***
-### [ParcelOutBoxArchive](https://github.com/LorenData/ECGridOS_API/wiki/ParcelOutBoxArchive)
-
-    OutBox Archive Collection for the Session Network/Mailbox.
-***
-### [ParcelOutBoxArchiveDescEx](https://github.com/LorenData/ECGridOS_API/wiki/ParcelOutBoxArchiveDescEx)
-
-    OutBox Archive Collection for a specified Network/Mailbox in DESC order
-***
-### [ParcelOutBoxArchiveEx](https://github.com/LorenData/ECGridOS_API/wiki/ParcelOutBoxArchiveEx)
-
-    OutBox Archive Collection for a specified Network/Mailbox.
-***
-### [ParcelOutBoxArchiveExShort](https://github.com/LorenData/ECGridOS_API/wiki/ParcelOutBoxArchiveExShort)
-
-    OutBox Archive Collection for a specified Network/Mailbox - short form.
-***
-### [ParcelOutBoxError](https://github.com/LorenData/ECGridOS_API/wiki/ParcelOutBoxError)
-
-    List of Parcels which could not be processed for the Session Network/Mailbox.
-***
-### [ParcelOutBoxErrorEx](https://github.com/LorenData/ECGridOS_API/wiki/ParcelOutBoxErrorEx)
-
-    List of Parcels which could not be processed for a specified Network/Mailbox.
-***
-### [ParcelOutBoxInProcess](https://github.com/LorenData/ECGridOS_API/wiki/ParcelOutBoxInProcess)
-
-    List of Parcels which are in process for the session Network/Mailbox.
-***
-### [ParcelOutBoxInProcessEx](https://github.com/LorenData/ECGridOS_API/wiki/ParcelOutBoxInProcessEx)
-
-    List of Parcels which are in process for a specified Network/Mailbox.
-***
-### [ParcelResend](https://github.com/LorenData/ECGridOS_API/wiki/ParcelResend)
-
-    Resend Parcel from Internal Router.
-Requires NetOps authorization.
-***
-### [ParcelSetMailbagControlID](https://github.com/LorenData/ECGridOS_API/wiki/ParcelSetMailbagControlID)
-
-    Set MailbagControlID (e.g. X12.56 MailbagID or AS2-MessageID) for Parcel.
-***
-### [ParcelTest](https://github.com/LorenData/ECGridOS_API/wiki/ParcelTest)
-
-    Send a test Parcel.
-***
-### [ParcelUpdateLocalStatus](https://github.com/LorenData/ECGridOS_API/wiki/ParcelUpdateLocalStatus)
-
-    Update Parcel Local Status, a user defined variable.
-***
-### [ParcelUpdateStatus](https://github.com/LorenData/ECGridOS_API/wiki/ParcelUpdateStatus)
-
-    Update Parcel Status.
-***
-### [ParcelUpload](https://github.com/LorenData/ECGridOS_API/wiki/ParcelUpload)
-
-    Upload an X12, EDIFACT, Tradacoms or VDA Parcel to the OutBox with Base64Array.
-***
-### [ParcelUploadA](https://github.com/LorenData/ECGridOS_API/wiki/ParcelUploadA)
-
-    Upload an X12, EDIFACT, Tradacoms or VDA Parcel to the OutBox with Base64String.
-***
-### [ParcelUploadExA](https://github.com/LorenData/ECGridOS_API/wiki/ParcelUploadExA)
-
-    Upload an X12, EDIFACT, Tradacoms or VDA Parcel to the Specified Network/Mailbox OutBox with Base64String.
-***
-### [ParcelUploadMft](https://github.com/LorenData/ECGridOS_API/wiki/ParcelUploadMft)
-
-    Managed File Transfer (MFT, non-EDI data) upload to the OutBox with Base64Array.
-***
-### [ParcelUploadMftA](https://github.com/LorenData/ECGridOS_API/wiki/ParcelUploadMftA)
-
-    Managed File Transfer (MFT, non-EDI data) upload to the OutBox with Base64String.
-***
-### [ReportInstantStats](https://github.com/LorenData/ECGridOS_API/wiki/ReportInstantStats)
-
-    Instant Statistics for the Session Network/Mailbox.
-***
-### [ReportInstantStatsEx](https://github.com/LorenData/ECGridOS_API/wiki/ReportInstantStatsEx)
-
-    Instant Statistics for a specified Network/Mailbox.
-***
-### [ReportInterchangeStats](https://github.com/LorenData/ECGridOS_API/wiki/ReportInterchangeStats)
-
-    Interchange Statistics for the Session Network/Mailbox.
-***
-### [ReportInterchangeStatsEx](https://github.com/LorenData/ECGridOS_API/wiki/ReportInterchangeStatsEx)
-
-    Interchange Statistics for the specified Network/Mailbox.
-***
-### [ReportMailboxInterchangeStats](https://github.com/LorenData/ECGridOS_API/wiki/ReportMailboxInterchangeStats)
-
-    Mailbox Interchange Statistics for the Session Network/Mailbox.
-***
-### [ReportMailboxInterchangeStatsEx](https://github.com/LorenData/ECGridOS_API/wiki/ReportMailboxInterchangeStatsEx)
-
-    Mailbox Interchange Statistics for the specified Network/Mailbox.
-***
-### [ReportMailboxStats](https://github.com/LorenData/ECGridOS_API/wiki/ReportMailboxStats)
-
-    Mailbox Parcel Statistics for the Session Network/Mailbox.
-***
-### [ReportMailboxStatsEx](https://github.com/LorenData/ECGridOS_API/wiki/ReportMailboxStatsEx)
-
-    Mailbox Parcel Statistics for the specified Network/Mailbox.
-***
-### [ReportMonthly](https://github.com/LorenData/ECGridOS_API/wiki/ReportMonthly)
-
-    Selected Monthly Report for the Session Network/Mailbox.
-***
-### [ReportMonthlyEx](https://github.com/LorenData/ECGridOS_API/wiki/ReportMonthlyEx)
-
-    Selected Monthly Report for a specified Network/Mailbox.
-***
-### [ReportTrafficStats](https://github.com/LorenData/ECGridOS_API/wiki/ReportTrafficStats)
-
-    Statistical Traffic Report for a period of time for the Session Network/Mailbox.
-***
-### [ReportTrafficStatsEx](https://github.com/LorenData/ECGridOS_API/wiki/ReportTrafficStatsEx)
-
-    Statistical Traffic Report for a period of time for a specified Network/Mailbox.
-***
-### [ReportTrafficStatsPublic](https://github.com/LorenData/ECGridOS_API/wiki/ReportTrafficStatsPublic)
-
-    Statistical Public System-Wide Traffic Report for Last 72 Hours.
-***
-### [SessionLog](https://github.com/LorenData/ECGridOS_API/wiki/SessionLog)
-
-    Get a Session Log for the Session User.
-***
-### [SessionLogCurrent](https://github.com/LorenData/ECGridOS_API/wiki/SessionLogCurrent)
-
-    Get a Session Log for the Current Session.
-***
-### [SessionLogEx](https://github.com/LorenData/ECGridOS_API/wiki/SessionLogEx)
-
-    Get a Session Log for a specified User.
-***
-### [StatusList](https://github.com/LorenData/ECGridOS_API/wiki/StatusList)
-
-    Returns list of all System Status codes.
-***
-### [TPActivate](https://github.com/LorenData/ECGridOS_API/wiki/TPActivate)
-
-    Activate a suspended ECGridID entry.
-***
-### [TPAdd](https://github.com/LorenData/ECGridOS_API/wiki/TPAdd)
-
-    Add a Trading Partner ID to the Session Network/Mailbox.
-***
-### [TPAddEx](https://github.com/LorenData/ECGridOS_API/wiki/TPAddEx)
-
-    Add a Trading Partner ID to specified Network/Mailbox.
-***
-### [TPAddVAN](https://github.com/LorenData/ECGridOS_API/wiki/TPAddVAN)
-
-    Add a Trading Partner ID to a Value Added Network (VAN) connection.
-***
-### [TPFindEx](https://github.com/LorenData/ECGridOS_API/wiki/TPFindEx)
-
-    Find Trading Partners by Description in a specified Network/Mailbox.
-***
-### [TPGetMailboxDefault](https://github.com/LorenData/ECGridOS_API/wiki/TPGetMailboxDefault)
-
-    Gets the default ECGridID for a mailbox.
-***
-### [TPInfo](https://github.com/LorenData/ECGridOS_API/wiki/TPInfo)
-
-    Detail for an ECGridID.
-***
-### [TPList](https://github.com/LorenData/ECGridOS_API/wiki/TPList)
-
-    List all Trading Partners in the Session Network/Mailbox.
-***
-### [TPListByOwner](https://github.com/LorenData/ECGridOS_API/wiki/TPListByOwner)
-
-    List Trading Partners by Owner UserID.
-***
-### [TPListEx](https://github.com/LorenData/ECGridOS_API/wiki/TPListEx)
-
-    List all Trading Partners in a specified Network/Mailbox.
-***
-### [TPListExPaged](https://github.com/LorenData/ECGridOS_API/wiki/TPListExPaged)
-
-    List all Trading Partners in a specified Network/Mailbox with Paging.
-***
-### [TPMove](https://github.com/LorenData/ECGridOS_API/wiki/TPMove)
-
-    Move a single Trading Partner ID from a Network/Mailbox to the Session Network/Mailbox.
-***
-### [TPMoveEx](https://github.com/LorenData/ECGridOS_API/wiki/TPMoveEx)
-
-    Move a single Trading Partner ID from a Network/Mailbox to a specified Network/Mailbox.
-***
-### [TPMoveMailbox](https://github.com/LorenData/ECGridOS_API/wiki/TPMoveMailbox)
-
-    Move a single Trading Partner ID to a different Mailbox on the same Network.
-***
-### [TPSearch](https://github.com/LorenData/ECGridOS_API/wiki/TPSearch)
-
-    Finds matching ECGridID(s) for specified X12 or EDIFACT Qualifier/ID pair in the session Network/Mailbox.
-***
-### [TPSearchEx](https://github.com/LorenData/ECGridOS_API/wiki/TPSearchEx)
-
-    Finds matching ECGridID(s) for specified X12 or EDIFACT Qualifier/ID pair in a specified Network/Mailbox.
-***
-### [TPSetMailboxDefault](https://github.com/LorenData/ECGridOS_API/wiki/TPSetMailboxDefault)
-
-    Sets an ECGridID as the default in its mailbox (must be X12 ISA compatible).
-***
-### [TPSetOwner](https://github.com/LorenData/ECGridOS_API/wiki/TPSetOwner)
-
-    Update an ECGridID entry's Owner (OwnerUserID=0 to remove owner).
-***
-### [TPSetRoutingGroup](https://github.com/LorenData/ECGridOS_API/wiki/TPSetRoutingGroup)
-
-    Suspend an active ECGridID entry.
-***
-### [TPSuspend](https://github.com/LorenData/ECGridOS_API/wiki/TPSuspend)
-
-    Suspend an active ECGridID entry.
-***
-### [TPTerminate](https://github.com/LorenData/ECGridOS_API/wiki/TPTerminate)
-
-    Terminate an ECGridID entry.
-***
-### [TPUpdateDataEMail](https://github.com/LorenData/ECGridOS_API/wiki/TPUpdateDataEMail)
-
-    Update an ECGridID entry's EMail Address for Data.
-***
-### [TPUpdateDescription](https://github.com/LorenData/ECGridOS_API/wiki/TPUpdateDescription)
-
-    Update an ECGridID entry's Description.
-***
-### [UserActivate](https://github.com/LorenData/ECGridOS_API/wiki/UserActivate)
-
-    Activate a suspended User.
-***
-### [UserAdd](https://github.com/LorenData/ECGridOS_API/wiki/UserAdd)
-
-    Create a User for the Session Network and a specified Mailbox.
-***
-### [UserAddEx](https://github.com/LorenData/ECGridOS_API/wiki/UserAddEx)
-
-    Create a User for a specified Network/Mailbox.
-***
-### [UserGetAPIKey](https://github.com/LorenData/ECGridOS_API/wiki/UserGetAPIKey)
-
-    Retrieve a persistent APIKey for a specified UserID
-***
-### [UserInfo](https://github.com/LorenData/ECGridOS_API/wiki/UserInfo)
-
-    Detail for a specified User.
-***
-### [UserInfobyLogin](https://github.com/LorenData/ECGridOS_API/wiki/UserInfobyLogin)
-
-    Detail for a specified User by LoginName.
-***
-### [UserList](https://github.com/LorenData/ECGridOS_API/wiki/UserList)
-
-    Get a list of Users for the Session Network/Mailbox.
-***
-### [UserListEx](https://github.com/LorenData/ECGridOS_API/wiki/UserListEx)
-
-    Get a list of Users for a specified Network/Mailbox.
-***
-### [UserListLockedOut](https://github.com/LorenData/ECGridOS_API/wiki/UserListLockedOut)
-
-    Get a list of Locked Out Users for a specified Network/Mailbox.
-***
-### [UserListLockedOutEx](https://github.com/LorenData/ECGridOS_API/wiki/UserListLockedOutEx)
-
-    Get a list of Locked Out Users for a specified Network/Mailbox.
-***
-### [UserPassword](https://github.com/LorenData/ECGridOS_API/wiki/UserPassword)
-
-    Update a User's security information.
-***
-### [UserReset](https://github.com/LorenData/ECGridOS_API/wiki/UserReset)
-
-    Reset a user's GraceLogins and OpenSessions count.
-***
-### [UserSendSMS](https://github.com/LorenData/ECGridOS_API/wiki/UserSendSMS)
-
-    Send an SMS to a User.
-***
-### [UserSetAuthLevel](https://github.com/LorenData/ECGridOS_API/wiki/UserSetAuthLevel)
-
-    Change a User's Authorizaton Level.
-***
-### [UserSetMaxSessions](https://github.com/LorenData/ECGridOS_API/wiki/UserSetMaxSessions)
-
-    Change a User's Maximum Sessions.
-***
-### [UserSetNetworkMailbox](https://github.com/LorenData/ECGridOS_API/wiki/UserSetNetworkMailbox)
-
-    Change a User's Network/Mailbox.
-***
-### [UserSuspend](https://github.com/LorenData/ECGridOS_API/wiki/UserSuspend)
-
-    Suspend a User.
-***
-### [UserTerminate](https://github.com/LorenData/ECGridOS_API/wiki/UserTerminate)
-
-    Terminate a User.
-***
-### [UserUpdate](https://github.com/LorenData/ECGridOS_API/wiki/UserUpdate)
-
-    Update a User account.
-***
-### [Version](https://github.com/LorenData/ECGridOS_API/wiki/Version)
-
-    ECGridOS Version.
-***
-### [WhoAmI](https://github.com/LorenData/ECGridOS_API/wiki/WhoAmI)
-
-    Returns current session information.
-***
-### [X400Format](https://github.com/LorenData/ECGridOS_API/wiki/X400Format)
-
-    Convert X.400 Address Elements into Compatible ECGrid Format.
-***
-### [CarbonCopyActivate](https://github.com/LorenData/ECGridOS_API/wiki/CarbonCopyActivate)
-
-    Activate a suspended Carbon Copy.
+    Add TP to Migration List.
 ***
 ### [CarbonCopyAdd](https://github.com/LorenData/ECGridOS_API/wiki/CarbonCopyAdd)
 
@@ -776,6 +555,18 @@ Requires NetOps authorization.
 ### [CarbonCopyAddEx](https://github.com/LorenData/ECGridOS_API/wiki/CarbonCopyAddEx)
 
     Add a Carbon Copy which is billed to a specified Network/Mailbox.
+***
+### [CarbonCopyActivate](https://github.com/LorenData/ECGridOS_API/wiki/CarbonCopyActivate)
+
+    Activate a suspended Carbon Copy.
+***
+### [CarbonCopySuspend](https://github.com/LorenData/ECGridOS_API/wiki/CarbonCopySuspend)
+
+    Suspend an active Carbon Copy.
+***
+### [CarbonCopyTerminate](https://github.com/LorenData/ECGridOS_API/wiki/CarbonCopyTerminate)
+
+    Terminate a Carbon Copy.
 ***
 ### [CarbonCopyInfo](https://github.com/LorenData/ECGridOS_API/wiki/CarbonCopyInfo)
 
@@ -789,567 +580,101 @@ Requires NetOps authorization.
 
     List of Carbon Copy configurations for a specified Network/Mailbox.
 ***
-### [CarbonCopySuspend](https://github.com/LorenData/ECGridOS_API/wiki/CarbonCopySuspend)
-
-    Suspend an active Carbon Copy.
-***
-### [CarbonCopyTerminate](https://github.com/LorenData/ECGridOS_API/wiki/CarbonCopyTerminate)
-
-    Terminate a Carbon Copy.
-***
-### [ChangePassword](https://github.com/LorenData/ECGridOS_API/wiki/ChangePassword)
-
-    Use to change password of current User Account. Effective immediately.
-***
-### [GenerateAPIKey](https://github.com/LorenData/ECGridOS_API/wiki/GenerateAPIKey)
-
-    Generate a persistent APIKey for a specified UserID.
-***
-### [GeneratePassword](https://github.com/LorenData/ECGridOS_API/wiki/GeneratePassword)
-
-    Generate a random password.
-***
-### [InterchangeCancel](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeCancel)
-
-    Cancel an Interchange.
-***
-### [InterchangeDate](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeDate)
-
-    Get Date from EDI Envelope (ISA or UNB).
-***
-### [InterchangeHeaderInfoB](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeHeaderInfoB)
-
-    Get Interchange Info from EDI Envelope (ISA or UNB).
-***
-### [InterchangeInBox](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeInBox)
-
-    InBox Interchange List for the Session Network/Mailbox.
-***
-### [InterchangeInBoxArchive](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeInBoxArchive)
-
-    InBox Interchange List for the Session Network/Mailbox.
-***
-### [InterchangeInBoxArchiveEx](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeInBoxArchiveEx)
-
-    InBox Interchange List for a specified Network/Mailbox.
-***
-### [InterchangeInBoxEx](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeInBoxEx)
-
-    InBox Interchange List for a specified Network/Mailbox.
-***
-### [InterchangeInBoxPending](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeInBoxPending)
-
-    InBox Interchange Pending List for a specified Network/Mailbox.
-***
-### [InterchangeInBoxPendingEx](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeInBoxPendingEx)
-
-    InBox Interchange Pending List for a specified Network/Mailbox.
-***
-### [InterchangeInfo](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeInfo)
-
-    Interchange information by InterchangeID.
-***
-### [InterchangeManifest](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeManifest)
-
-    A complete end-to-end transaction Manifest for a specific Interchange.
-***
-### [InterchangeOutBox](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeOutBox)
-
-    OutBox Interchange List for the Session Network/Mailbox.
-***
-### [InterchangeOutBoxArchive](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeOutBoxArchive)
-
-    OutBox Interchange List for the Session Network/Mailbox.
-***
-### [InterchangeOutBoxArchiveEx](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeOutBoxArchiveEx)
-
-    OutBox Interchange List for a specified Network/Mailbox.
-***
-### [InterchangeOutBoxEx](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeOutBoxEx)
-
-    OutBox Interchange List for a specified Network/Mailbox.
-***
-### [InterchangeOutBoxNoRoute](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeOutBoxNoRoute)
-
-    Unroutable Interchanges for the Session Network/Mailbox.
-***
-### [InterchangeOutBoxNoRouteEx](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeOutBoxNoRouteEx)
-
-    Unroutable Interchanges for a specified Network/Mailbox.
-***
-### [InterchangeOutBoxPending](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeOutBoxPending)
-
-    OutBox Interchange Pending List for a session Network/Mailbox.
-***
-### [InterchangeOutBoxPendingEx](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeOutBoxPendingEx)
-
-    OutBox Interchange Pending List for a specified Network/Mailbox.
-***
-### [InterchangeResend](https://github.com/LorenData/ECGridOS_API/wiki/InterchangeResend)
-
-    Resend and Interchange, allows for rerouting.
-***
-### [InterconnectAdd](https://github.com/LorenData/ECGridOS_API/wiki/InterconnectAdd)
-
-    Create a new Interconnect Request.
-***
-### [InterconnectAssignNetOps](https://github.com/LorenData/ECGridOS_API/wiki/InterconnectAssignNetOps)
-
-_\*\*\* Requires NetOps authorization. \*\*\*_
-
-    Assigns NetOps staff to Interconnect Request.
-***
-### [InterconnectCancel](https://github.com/LorenData/ECGridOS_API/wiki/InterconnectCancel)
-
-    Cancel an Interconnect Request.
-***
-### [InterconnectCount](https://github.com/LorenData/ECGridOS_API/wiki/InterconnectCount)
-
-    Count of Interconnects by status for the Session Network/Mailbox.
-***
-### [InterconnectCountEx](https://github.com/LorenData/ECGridOS_API/wiki/InterconnectCountEx)
-
-    Count of Interconnects by status for a specified Network/Mailbox.
-***
-### [InterconnectInfo](https://github.com/LorenData/ECGridOS_API/wiki/InterconnectInfo)
-
-    Detail for an Interconnect.
-***
-### [InterconnectInfoGUID](https://github.com/LorenData/ECGridOS_API/wiki/InterconnectInfoGUID)
-
-    Detail for an Interconnect.
-***
-### [InterconnectListByECGridID](https://github.com/LorenData/ECGridOS_API/wiki/InterconnectListByECGridID)
-
-    Listing of Interconnects for an ECGridID with optional trading partner pair. If ECGridID2=0, then match all for ECGridID1.
-***
-### [InterconnectListByStatus](https://github.com/LorenData/ECGridOS_API/wiki/InterconnectListByStatus)
-
-    Listing of Interconnects for a specific Status for the session Network/Mailbox. May be limited in scope by ECGridID and maximum number of days old.
-***
-### [InterconnectListByStatusEx](https://github.com/LorenData/ECGridOS_API/wiki/InterconnectListByStatusEx)
-
-    Listing of Interconnects for a specific Status for the session Network/Mailbox. May be limited in scope by ECGridID and maximum number of days old.
-***
-### [InterconnectNote](https://github.com/LorenData/ECGridOS_API/wiki/InterconnectNote)
-
-    Add a Note to an Interconnect Request.
-***
-### [InterconnectNoteList](https://github.com/LorenData/ECGridOS_API/wiki/InterconnectNoteList)
-
-    Notes for an Interconnect.
-***
-### [InterconnectUpdate](https://github.com/LorenData/ECGridOS_API/wiki/InterconnectUpdate)
-
-_\*\*\* Requires NetOps authorization. \*\*\*_
-
-    Update Status of an Interconnect Request.
-***
-### [MailboxActivate](https://github.com/LorenData/ECGridOS_API/wiki/MailboxActivate)
-
-    Activate a suspended Mailbox.
-***
-### [MailboxAdd](https://github.com/LorenData/ECGridOS_API/wiki/MailboxAdd)
-
-    Add a Mailbox to the Session Network.
-***
-### [MailboxAddEx](https://github.com/LorenData/ECGridOS_API/wiki/MailboxAddEx)
-
-    Add a Mailbox to a specified Network.
-***
-### [MailboxDescription](https://github.com/LorenData/ECGridOS_API/wiki/MailboxDescription)
-
-    Update a Mailbox Description value.
-***
-### [MailboxInBoxTimeout](https://github.com/LorenData/ECGridOS_API/wiki/MailboxInBoxTimeout)
-
-    Update a Mailbox InBox Timeout notification value.
-***
-### [MailboxInfo](https://github.com/LorenData/ECGridOS_API/wiki/MailboxInfo)
-
-    Detail for a Mailbox.
-***
-### [MailboxList](https://github.com/LorenData/ECGridOS_API/wiki/MailboxList)
-
-    Get a list of Mailboxes for the Session Network.
-***
-### [MailboxListEx](https://github.com/LorenData/ECGridOS_API/wiki/MailboxListEx)
-
-    Get a list of Mailboxes for a specified Network.
-***
-### [MailboxManaged](https://github.com/LorenData/ECGridOS_API/wiki/MailboxManaged)
-
-    Change the Managed Status of a specified Mailbox.
-***
-### [MailboxName](https://github.com/LorenData/ECGridOS_API/wiki/MailboxName)
-
-    Update a Mailbox Name.
-***
-### [MailboxSetContact](https://github.com/LorenData/ECGridOS_API/wiki/MailboxSetContact)
-
-    Update Specified Mailbox Contact.
-***
-### [MailboxSuspend](https://github.com/LorenData/ECGridOS_API/wiki/MailboxSuspend)
-
-    Suspend an active Mailbox.
-***
-### [MailboxTerminate](https://github.com/LorenData/ECGridOS_API/wiki/MailboxTerminate)
-
-    Terminate a Mailbox.
-***
-### [MailboxUse](https://github.com/LorenData/ECGridOS_API/wiki/MailboxUse)
-
-    Update a Mailbox Description value.
-***
-### [MailboxX12Delimiters](https://github.com/LorenData/ECGridOS_API/wiki/MailboxX12Delimiters)
-
-    Update a Mailbox override values for Segment Terminator, Element Separator and Subelement Separator.
-***
-### [NetworkAdd](https://github.com/LorenData/ECGridOS_API/wiki/NetworkAdd)
-
-_\*\*\* Requires NetOps authorization. \*\*\*_
-
-    Add a Network to ECGrid.
-***
-### [NetworkBackupAllConfigs](https://github.com/LorenData/ECGridOS_API/wiki/NetworkBackupAllConfigs)
-
-_\*\*\* TechOps Authorization Required. \*\*\*_
-
-    Backup all Network Configurations to Database.
-***
-### [NetworkGetContact](https://github.com/LorenData/ECGridOS_API/wiki/NetworkGetContact)
-
-    Get Specified Network Contact Info.
-***
-### [NetworkInfo](https://github.com/LorenData/ECGridOS_API/wiki/NetworkInfo)
-
-    Details for a specific Network.
-***
-### [NetworkInfoWithLog](https://github.com/LorenData/ECGridOS_API/wiki/NetworkInfoWithLog)
-
-    Details for a specific Network wtih Log.
-***
-### [NetworkList](https://github.com/LorenData/ECGridOS_API/wiki/NetworkList)
-
-    List Networks, optionally filter by Name.
-***
-### [NetworkOutageList](https://github.com/LorenData/ECGridOS_API/wiki/NetworkOutageList)
-
-    List of Network Outages.
-***
-### [NetworkRestart](https://github.com/LorenData/ECGridOS_API/wiki/NetworkRestart)
-
-_\*\*\* TechOps Authorization Required. \*\*\*_
-
-    Restart a Network Process.
-***
-### [NetworkSetContact](https://github.com/LorenData/ECGridOS_API/wiki/NetworkSetContact)
-
-    Update Specified Network Contact.
-***
-### [NetworkSetStatus](https://github.com/LorenData/ECGridOS_API/wiki/NetworkSetStatus)
-
-_\*\*\* TechOps Authorization Required. \*\*\*_
-
-    Set Network Status.
-***
-### [NetworkSetWebsite](https://github.com/LorenData/ECGridOS_API/wiki/NetworkSetWebsite)
-
-    Update Specified Network Website.
-***
-### [NetworkStart](https://github.com/LorenData/ECGridOS_API/wiki/NetworkStart)
-
-_\*\*\* TechOps Authorization Required. \*\*\*_
-
-    Start a Network Process.
-***
-### [NetworkStatusSummary](https://github.com/LorenData/ECGridOS_API/wiki/NetworkStatusSummary)
-
-    A Summary List of Network Status.
-***
-### [NetworkStop](https://github.com/LorenData/ECGridOS_API/wiki/NetworkStop)
-
-_\*\*\* TechOps Authorization Required. \*\*\*_
-
-    Stop a Network Process.
-***
-### [NetworkX12Delimiters](https://github.com/LorenData/ECGridOS_API/wiki/NetworkX12Delimiters)
-
-    Update a Network override values for Segment Terminator, Element Separator and Subelement Separator.
-***
-### [NowUTC](https://github.com/LorenData/ECGridOS_API/wiki/NowUTC)
-
-    Current UTC Date/Time.
-***
-### [ParcelAcknowledgmentNote](https://github.com/LorenData/ECGridOS_API/wiki/ParcelAcknowledgmentNote)
-
-    Add Acknowledgment Note for Parcel Note.
-***
-### [ParcelDownload](https://github.com/LorenData/ECGridOS_API/wiki/ParcelDownload)
-
-    Download Parcel from InBox or Archive.
-***
-### [ParcelDownloadCancel](https://github.com/LorenData/ECGridOS_API/wiki/ParcelDownloadCancel)
-
-    Cancel Download of Parcel from InBox and remove it.
-***
-### [ParcelDownloadConfirm](https://github.com/LorenData/ECGridOS_API/wiki/ParcelDownloadConfirm)
-
-    Confirm Download of Parcel from InBox and remove it.
-***
-### [ParcelDownloadConfirmPendingAck](https://github.com/LorenData/ECGridOS_API/wiki/ParcelDownloadConfirmPendingAck)
-
-    Confirm Download of Parcel wtih Pending Acknowledgment from InBox and remove it.
-***
-### [ParcelDownloadGZip](https://github.com/LorenData/ECGridOS_API/wiki/ParcelDownloadGZip)
-
-    Download Parcel from InBox or Archive with GZip compression.
-***
-### [ParcelDownloadNoUpdate](https://github.com/LorenData/ECGridOS_API/wiki/ParcelDownloadNoUpdate)
-
-    Download Parcel from InBox or Archive without updating status.
-***
-### [ParcelDownloadReset](https://github.com/LorenData/ECGridOS_API/wiki/ParcelDownloadReset)
-
-    Reset Download of Parcel and restore to InBox.
-***
 ### [ParcelInBox](https://github.com/LorenData/ECGridOS_API/wiki/ParcelInBox)
 
     Current InBox for the Session Network/Mailbox.
-***
-### [ParcelInBoxArchive](https://github.com/LorenData/ECGridOS_API/wiki/ParcelInBoxArchive)
-
-    InBox Archive Collection for the Session Network/Mailbox.
-***
-### [ParcelInBoxArchiveDescEx](https://github.com/LorenData/ECGridOS_API/wiki/ParcelInBoxArchiveDescEx)
-
-    InBox Archive Collection for a specified Network/Mailbox in DESC order - v3.2 only.
-***
-### [ParcelInBoxArchiveEx](https://github.com/LorenData/ECGridOS_API/wiki/ParcelInBoxArchiveEx)
-
-    InBox Archive Collection for a specified Network/Mailbox.
 ***
 ### [ParcelInBoxEx](https://github.com/LorenData/ECGridOS_API/wiki/ParcelInBoxEx)
 
     Current InBox for a specified Network/Mailbox.
 ***
+### [ParcelInBoxExShort](https://github.com/LorenData/ECGridOS_API/wiki/ParcelInBoxExShort)
+
+    Current InBox for a specified Network/Mailbox - short form.
+***
 ### [ParcelInfo](https://github.com/LorenData/ECGridOS_API/wiki/ParcelInfo)
 
-    List of Interchanges in a Parcel.
+    Parcel Meta Information.
 ***
-### [ParcelManifest](https://github.com/LorenData/ECGridOS_API/wiki/ParcelManifest)
+### [ParcelDownload](https://github.com/LorenData/ECGridOS_API/wiki/ParcelDownload)
 
-    List the Transaction Manifest for a Parcel.
+    Download Parcel from InBox or Archive as Base64Array.
 ***
-### [ParcelNoteList](https://github.com/LorenData/ECGridOS_API/wiki/ParcelNoteList)
+### [ParcelDownloadA](https://github.com/LorenData/ECGridOS_API/wiki/ParcelDownloadA)
 
-    List the system generated Notes for a Parcel.
+    Download Parcel from InBox or Archive as Base64String.
 ***
-### [ParcelOutBoxArchive](https://github.com/LorenData/ECGridOS_API/wiki/ParcelOutBoxArchive)
+### [ParcelDownloadS3](https://github.com/LorenData/ECGridOS_API/wiki/ParcelDownloadS3)
 
-    OutBox Archive Collection for the Session Network/Mailbox.
+    Download Parcel from InBox or Archive.
 ***
-### [ParcelOutBoxArchiveDescEx](https://github.com/LorenData/ECGridOS_API/wiki/ParcelOutBoxArchiveDescEx)
+### [ParcelDownloadNoUpdate](https://github.com/LorenData/ECGridOS_API/wiki/ParcelDownloadNoUpdate)
 
-    OutBox Archive Collection for a specified Network/Mailbox in DESC order - v3.2 only.
+    Download Parcel from InBox or Archive without updating status with Base64Array.
 ***
-### [ParcelOutBoxArchiveEx](https://github.com/LorenData/ECGridOS_API/wiki/ParcelOutBoxArchiveEx)
+### [ParcelDownloadNoUpdateA](https://github.com/LorenData/ECGridOS_API/wiki/ParcelDownloadNoUpdateA)
 
-    OutBox Archive Collection for a specified Network/Mailbox.
+    Download Parcel from InBox or Archive without updating status with Base64String.
 ***
-### [ParcelOutBoxError](https://github.com/LorenData/ECGridOS_API/wiki/ParcelOutBoxError)
+### [ParcelDownloadConfirm](https://github.com/LorenData/ECGridOS_API/wiki/ParcelDownloadConfirm)
 
-    List of Parcels which could not be processed for the Session Network/Mailbox.
+    Confirm Download of Parcel from InBox and remove it.
 ***
-### [ParcelOutBoxErrorEx](https://github.com/LorenData/ECGridOS_API/wiki/ParcelOutBoxErrorEx)
+### [ParcelAcknowledgmentNote](https://github.com/LorenData/ECGridOS_API/wiki/ParcelAcknowledgmentNote)
 
-    List of Parcels which could not be processed for a specified Network/Mailbox.
+    Add Acknowledgment Note for Parcel Note.
 ***
-### [ParcelOutBoxInProcess](https://github.com/LorenData/ECGridOS_API/wiki/ParcelOutBoxInProcess)
+### [ParcelDownloadCancel](https://github.com/LorenData/ECGridOS_API/wiki/ParcelDownloadCancel)
 
-    List of Parcels which are in process for the session Network/Mailbox.
+    Cancel Download of Parcel from InBox and remove it.
 ***
-### [ParcelOutBoxInProcessEx](https://github.com/LorenData/ECGridOS_API/wiki/ParcelOutBoxInProcessEx)
+### [ParcelDownloadConfirmPendingAck](https://github.com/LorenData/ECGridOS_API/wiki/ParcelDownloadConfirmPendingAck)
 
-    List of Parcels which are in process for a specified Network/Mailbox.
+    Confirm Download of Parcel wtih Pending Acknowledgment from InBox and remove it.
+***
+### [ParcelDownloadReset](https://github.com/LorenData/ECGridOS_API/wiki/ParcelDownloadReset)
+
+    Reset Download of Parcel and restore to InBox.
 ***
 ### [ParcelResend](https://github.com/LorenData/ECGridOS_API/wiki/ParcelResend)
 
-_\*\*\* Requires NetOps authorization. \*\*\*_
-
-    Resend Parcel from Internal Router.
-***
-### [ParcelSetMailbagControlID](https://github.com/LorenData/ECGridOS_API/wiki/ParcelSetMailbagControlID)
-
-    Set MailbagControlID (e.g. X12.56 MailbagID or AS2-MessageID) for Parcel.
-***
-### [ParcelTest](https://github.com/LorenData/ECGridOS_API/wiki/ParcelTest)
-
-    Send a test Parcel.
-***
-### [ParcelUpdateLocalStatus](https://github.com/LorenData/ECGridOS_API/wiki/ParcelUpdateLocalStatus)
-
-    Update Parcel Local Status, a user defined variable.
-***
-### [ParcelUpdateStatus](https://github.com/LorenData/ECGridOS_API/wiki/ParcelUpdateStatus)
-
-    Update Parcel Status.
+    Resend Parcel from Internal Router.<br /><b>Requires NetOps authorization.</b>
 ***
 ### [ParcelUpload](https://github.com/LorenData/ECGridOS_API/wiki/ParcelUpload)
 
-    Upload an X12 or EDIFACT Parcel to the OutBox.
+    Upload an X12, EDIFACT, Tradacoms or VDA Parcel to the OutBox with Base64Array.
 ***
-### [ParcelUploadDirected](https://github.com/LorenData/ECGridOS_API/wiki/ParcelUploadDirected)
+### [ParcelUploadA](https://github.com/LorenData/ECGridOS_API/wiki/ParcelUploadA)
 
-    Upload any format Parcel to the OutBox.
+    Upload an X12, EDIFACT, Tradacoms or VDA Parcel to the OutBox with Base64String.
 ***
-### [ParcelUploadDirectedGZip](https://github.com/LorenData/ECGridOS_API/wiki/ParcelUploadDirectedGZip)
+### [ParcelUploadEx](https://github.com/LorenData/ECGridOS_API/wiki/ParcelUploadEx)
 
-    Upload any format Parcel to the OutBox with GZip compression.
+    Upload an X12, EDIFACT, Tradacoms or VDA Parcel to the Specified Network/Mailbox OutBox with Base64Array.
 ***
-### [ParcelUploadExA](https://github.com/LorenData/ECGridOS_API/wiki/ParcelUploadExA)
+### [Login](https://github.com/LorenData/ECGridOS_API/wiki/Login)
 
-    Upload an X12 or EDIFACT Parcel to the Specified Network/Mailbox OutBox.
+    Required first call in order to establish a session.
 ***
-### [ParcelUploadGZip](https://github.com/LorenData/ECGridOS_API/wiki/ParcelUploadGZip)
+### [GenerateAPIKey](https://github.com/LorenData/ECGridOS_API/wiki/GenerateAPIKey)
 
-    Upload an X12 or EDIFACT Parcel to the OutBox with GZip Compression.
+    Generate a persistent APIKey for a specified UserID
 ***
-### [ReportInstantStats](https://github.com/LorenData/ECGridOS_API/wiki/ReportInstantStats)
+### [GeneratePassword](https://github.com/LorenData/ECGridOS_API/wiki/GeneratePassword)
 
-    Instant Statistics for the Session Network/Mailbox.
+    Generate a random password.
 ***
-### [ReportInstantStatsEx](https://github.com/LorenData/ECGridOS_API/wiki/ReportInstantStatsEx)
+### [Logout](https://github.com/LorenData/ECGridOS_API/wiki/Logout)
 
-    Instant Statistics for a specified Network/Mailbox.
+    Required final call to close a session.
 ***
-### [ReportMonthly](https://github.com/LorenData/ECGridOS_API/wiki/ReportMonthly)
+### [ChangePassword](https://github.com/LorenData/ECGridOS_API/wiki/ChangePassword)
 
-    Selected Monthly Report for the Session Network/Mailbox.
+    Use to change password of current User Account. Effective immediately.
 ***
-### [ReportMonthlyEx](https://github.com/LorenData/ECGridOS_API/wiki/ReportMonthlyEx)
+### [WhoAmI](https://github.com/LorenData/ECGridOS_API/wiki/WhoAmI)
 
-    Selected Monthly Report for a specified Network/Mailbox.
-***
-### [ReportTrafficStats](https://github.com/LorenData/ECGridOS_API/wiki/ReportTrafficStats)
-
-    Statistical Traffic Report for a period of time for the Session Network/Mailbox.
-***
-### [ReportTrafficStatsEx](https://github.com/LorenData/ECGridOS_API/wiki/ReportTrafficStatsEx)
-
-    Statistical Traffic Report for a period of time for a specified Network/Mailbox.
-***
-### [ReportTrafficStatsPublic](https://github.com/LorenData/ECGridOS_API/wiki/ReportTrafficStatsPublic)
-
-    Statistical Public System-Wide Traffic Report for Last 72 Hours.
-***
-### [SessionLog](https://github.com/LorenData/ECGridOS_API/wiki/SessionLog)
-
-    Get a Session Log for the Session User.
-***
-### [SessionLogCurrent](https://github.com/LorenData/ECGridOS_API/wiki/SessionLogCurrent)
-
-    Get a Session Log for the Current Session.
-***
-### [SessionLogEx](https://github.com/LorenData/ECGridOS_API/wiki/SessionLogEx)
-
-    Get a Session Log for a specified User.
-***
-### [TPActivate](https://github.com/LorenData/ECGridOS_API/wiki/TPActivate)
-
-    Activate a suspended ECGridID entry.
-***
-### [TPAdd](https://github.com/LorenData/ECGridOS_API/wiki/TPAdd)
-
-    Add a Trading Partner ID to the Session Network/Mailbox.
-***
-### [TPAddEx](https://github.com/LorenData/ECGridOS_API/wiki/TPAddEx)
-
-    Add a Trading Partner ID to specified Network/Mailbox.
-***
-### [TPAddVAN](https://github.com/LorenData/ECGridOS_API/wiki/TPAddVAN)
-
-    Add a Trading Partner ID to a Value Added Network (VAN) connection.
-***
-### [TPFindEx](https://github.com/LorenData/ECGridOS_API/wiki/TPFindEx)
-
-    Find Trading Partners by Description in a specified Network/Mailbox.
-***
-### [TPGetMailboxDefault](https://github.com/LorenData/ECGridOS_API/wiki/TPGetMailboxDefault)
-
-    Gets the default ECGridID for a mailbox.
-***
-### [TPInfo](https://github.com/LorenData/ECGridOS_API/wiki/TPInfo)
-
-    Detail for an ECGridID.
-***
-### [TPList](https://github.com/LorenData/ECGridOS_API/wiki/TPList)
-
-    List all Trading Partners in the Session Network/Mailbox.
-***
-### [TPListByOwner](https://github.com/LorenData/ECGridOS_API/wiki/TPListByOwner)
-
-    List Trading Partners by Owner UserID.
-***
-### [TPListEx](https://github.com/LorenData/ECGridOS_API/wiki/TPListEx)
-
-    List all Trading Partners in a specified Network/Mailbox.
-***
-### [TPListExPaged](https://github.com/LorenData/ECGridOS_API/wiki/TPListExPaged)
-
-    List all Trading Partners in a specified Network/Mailbox with Paging.
-***
-### [TPMove](https://github.com/LorenData/ECGridOS_API/wiki/TPMove)
-
-    Move a single Trading Partner ID from a Network/Mailbox to the Session Network/Mailbox.
-***
-### [TPMoveEx](https://github.com/LorenData/ECGridOS_API/wiki/TPMoveEx)
-
-    Move a single Trading Partner ID from a Network/Mailbox to a specified Network/Mailbox.
-***
-### [TPMoveMailbox](https://github.com/LorenData/ECGridOS_API/wiki/TPMoveMailbox)
-
-    Move a single Trading Partner ID to a different Mailbox on the same Network.
-***
-### [TPSearch](https://github.com/LorenData/ECGridOS_API/wiki/TPSearch)
-
-    Finds matching ECGridID(s) for specified X12 or EDIFACT Qualifier/ID pair in the session Network/Mailbox.
-***
-### [TPSearchEx](https://github.com/LorenData/ECGridOS_API/wiki/TPSearchEx)
-
-    Finds matching ECGridID(s) for specified X12 or EDIFACT Qualifier/ID pair in a specified Network/Mailbox.
-***
-### [TPSetMailboxDefault](https://github.com/LorenData/ECGridOS_API/wiki/TPSetMailboxDefault)
-
-    Sets an ECGridID as the default in its mailbox.
-***
-### [TPSetOwner](https://github.com/LorenData/ECGridOS_API/wiki/TPSetOwner)
-
-    Update an ECGridID entry's Owner (OwnerUserID=0 to remove owner).
-***
-### [TPSetRoutingGroup](https://github.com/LorenData/ECGridOS_API/wiki/TPSetRoutingGroup)
-
-    Suspend an active ECGridID entry.
-***
-### [TPSuspend](https://github.com/LorenData/ECGridOS_API/wiki/TPSuspend)
-
-    Suspend an active ECGridID entry.
-***
-### [TPTerminate](https://github.com/LorenData/ECGridOS_API/wiki/TPTerminate)
-
-    Terminate an ECGridID entry.
-***
-### [TPUpdateDataEMail](https://github.com/LorenData/ECGridOS_API/wiki/TPUpdateDataEMail)
-
-    Update an ECGridID entry's EMail Address for Data.
-***
-### [TPUpdateDescription](https://github.com/LorenData/ECGridOS_API/wiki/TPUpdateDescription)
-
-    Update an ECGridID entry's Description.
-***
-### [UserActivate](https://github.com/LorenData/ECGridOS_API/wiki/UserActivate)
-
-    Activate a suspended User.
+    Returns current session information.
 ***
 ### [UserAdd](https://github.com/LorenData/ECGridOS_API/wiki/UserAdd)
 
@@ -1359,13 +684,41 @@ _\*\*\* Requires NetOps authorization. \*\*\*_
 
     Create a User for a specified Network/Mailbox.
 ***
-### [UserGetAPIKey](https://github.com/LorenData/ECGridOS_API/wiki/UserGetAPIKey)
-
-    Retrieve a persistent APIKey for a specified UserID.
-***
 ### [UserInfo](https://github.com/LorenData/ECGridOS_API/wiki/UserInfo)
 
     Detail for a specified User.
+***
+### [UserInfobyLogin](https://github.com/LorenData/ECGridOS_API/wiki/UserInfobyLogin)
+
+    Detail for a specified User by LoginName.
+***
+### [UserUpdate](https://github.com/LorenData/ECGridOS_API/wiki/UserUpdate)
+
+    Update a User account.
+***
+### [UserPassword](https://github.com/LorenData/ECGridOS_API/wiki/UserPassword)
+
+    Update a User's security information.
+***
+### [UserActivate](https://github.com/LorenData/ECGridOS_API/wiki/UserActivate)
+
+    Activate a suspended User.
+***
+### [UserSuspend](https://github.com/LorenData/ECGridOS_API/wiki/UserSuspend)
+
+    Suspend a User.
+***
+### [UserTerminate](https://github.com/LorenData/ECGridOS_API/wiki/UserTerminate)
+
+    Terminate a User.
+***
+### [UserSendSMS](https://github.com/LorenData/ECGridOS_API/wiki/UserSendSMS)
+
+    Send an SMS to a User.
+***
+### [UserReset](https://github.com/LorenData/ECGridOS_API/wiki/UserReset)
+
+    Reset a user's GraceLogins and OpenSessions count.
 ***
 ### [UserList](https://github.com/LorenData/ECGridOS_API/wiki/UserList)
 
@@ -1383,55 +736,145 @@ _\*\*\* Requires NetOps authorization. \*\*\*_
 
     Get a list of Locked Out Users for a specified Network/Mailbox.
 ***
-### [UserPassword](https://github.com/LorenData/ECGridOS_API/wiki/UserPassword)
+### [UserSetNetworkMailbox](https://github.com/LorenData/ECGridOS_API/wiki/UserSetNetworkMailbox)
 
-    Update a User's security information.
-***
-### [UserReset](https://github.com/LorenData/ECGridOS_API/wiki/UserReset)
-
-    Reset a user's GraceLogins and OpenSessions count.
-***
-### [UserResetAll](https://github.com/LorenData/ECGridOS_API/wiki/UserResetAll)
-
-_\*\*\* Requires Root authorization. \*\*\*_
-
-    Reset all locked out users after timeout.
-***
-### [UserSendSMS](https://github.com/LorenData/ECGridOS_API/wiki/UserSendSMS)
-
-    Send an SMS to a User.
+    Change a User's Network/Mailbox.
 ***
 ### [UserSetAuthLevel](https://github.com/LorenData/ECGridOS_API/wiki/UserSetAuthLevel)
 
     Change a User's Authorizaton Level.
 ***
-### [UserSetNetworkMailbox](https://github.com/LorenData/ECGridOS_API/wiki/UserSetNetworkMailbox)
+### [UserSetMaxSessions](https://github.com/LorenData/ECGridOS_API/wiki/UserSetMaxSessions)
 
-    Change a User's Network/Mailbox.
+    Change a User's Maximum Sessions.
 ***
-### [UserSuspend](https://github.com/LorenData/ECGridOS_API/wiki/UserSuspend)
+### [UserGetAPIKey](https://github.com/LorenData/ECGridOS_API/wiki/UserGetAPIKey)
 
-    Suspend a User.
+    Retrieve a persistent APIKey for a specified UserID
 ***
-### [UserTerminate](https://github.com/LorenData/ECGridOS_API/wiki/UserTerminate)
+### [SessionLogCurrent](https://github.com/LorenData/ECGridOS_API/wiki/SessionLogCurrent)
 
-    Terminate a User.
+    Get a Session Log for the Current Session.
 ***
-### [UserUpdate](https://github.com/LorenData/ECGridOS_API/wiki/UserUpdate)
+### [SessionLog](https://github.com/LorenData/ECGridOS_API/wiki/SessionLog)
 
-    Update a User account.
+    Get a Session Log for the Session User.
 ***
-### [Version](https://github.com/LorenData/ECGridOS_API/wiki/Version)
+### [SessionLogEx](https://github.com/LorenData/ECGridOS_API/wiki/SessionLogEx)
 
-    ECGridOS Version.
+    Get a Session Log for a specified User.
 ***
-### [WhoAmI](https://github.com/LorenData/ECGridOS_API/wiki/WhoAmI)
+### [KeyGet](https://github.com/LorenData/ECGridOS_API/wiki/KeyGet)
 
-    Returns current session information.
+    Get a Persistent Key Value Attached to an Object.
 ***
-### [X400Format](https://github.com/LorenData/ECGridOS_API/wiki/X400Format)
+### [KeyList](https://github.com/LorenData/ECGridOS_API/wiki/KeyList)
 
-    Convert X.400 Address Elements into Compatible ECGrid Format.
+    Get a list of all Persistent Key Values Attached to an Object.
 ***
+### [KeySet](https://github.com/LorenData/ECGridOS_API/wiki/KeySet)
+
+    Set a Persistent Key Value Attached to an Object.
+***
+### [KeyRemove](https://github.com/LorenData/ECGridOS_API/wiki/KeyRemove)
+
+    Remove a Persistent Key Value Attached to an Object.
+***
+### [StatusList](https://github.com/LorenData/ECGridOS_API/wiki/StatusList)
+
+    Returns list of all System Status codes.
+***
+### [NetworkInfo](https://github.com/LorenData/ECGridOS_API/wiki/NetworkInfo)
+
+    Details for a specific Network.
+***
+### [NetworkInfoWithLog](https://github.com/LorenData/ECGridOS_API/wiki/NetworkInfoWithLog)
+
+    Details for a specific Network wtih Log.
+***
+### [NetworkList](https://github.com/LorenData/ECGridOS_API/wiki/NetworkList)
+
+    List Networks, optionally filter by Name.
+***
+### [NetworkStatusSummary](https://github.com/LorenData/ECGridOS_API/wiki/NetworkStatusSummary)
+
+    A Summary List of Network Status.
+***
+### [NetworkOutageList](https://github.com/LorenData/ECGridOS_API/wiki/NetworkOutageList)
+
+    List of Network Outages.
+***
+### [NetworkUpdate](https://github.com/LorenData/ECGridOS_API/wiki/NetworkUpdate)
+
+    Update a Network Infromation.
+***
+### [NetworkSetContact](https://github.com/LorenData/ECGridOS_API/wiki/NetworkSetContact)
+
+    Update Specified Network Contact.
+***
+### [NetworkGetContact](https://github.com/LorenData/ECGridOS_API/wiki/NetworkGetContact)
+
+    Get Specified Network Contact Info.
+***
+### [NetworkSetWebsite](https://github.com/LorenData/ECGridOS_API/wiki/NetworkSetWebsite)
+
+    Update Specified Network Website.
+***
+### [NetworkX12Delimiters](https://github.com/LorenData/ECGridOS_API/wiki/NetworkX12Delimiters)
+
+    Update a Network override values for Segment Terminator, Element Separator and Subelement Separator.
+***
+### [NetworkRootDeleteOnDownload](https://github.com/LorenData/ECGridOS_API/wiki/NetworkRootDeleteOnDownload)
+
+    Change the DeleteOnDownload configuration of a specified Network Root Mailbox.
+***
+### [MailboxAdd](https://github.com/LorenData/ECGridOS_API/wiki/MailboxAdd)
+
+    Add a Mailbox to the Session Network.
+***
+### [MailboxAddEx](https://github.com/LorenData/ECGridOS_API/wiki/MailboxAddEx)
+
+    Add a Mailbox to a specified Network.
+***
+### [MailboxActivate](https://github.com/LorenData/ECGridOS_API/wiki/MailboxActivate)
+
+    Activate a suspended Mailbox.
+***
+### [MailboxSuspend](https://github.com/LorenData/ECGridOS_API/wiki/MailboxSuspend)
+
+    Suspend an active Mailbox.
+***
+### [MailboxTerminate](https://github.com/LorenData/ECGridOS_API/wiki/MailboxTerminate)
+
+    Terminate a Mailbox.
+***
+### [MailboxManaged](https://github.com/LorenData/ECGridOS_API/wiki/MailboxManaged)
+
+    Change the Managed Status of a specified Mailbox.
+***
+### [MailboxDeleteOnDownload](https://github.com/LorenData/ECGridOS_API/wiki/MailboxDeleteOnDownload)
+
+    Change the DeleteOnDownload configuration of a specified Mailbox.
+***
+### [MailboxInfo](https://github.com/LorenData/ECGridOS_API/wiki/MailboxInfo)
+
+    Detail for a Mailbox.
+***
+### [MailboxName](https://github.com/LorenData/ECGridOS_API/wiki/MailboxName)
+
+    Update a Mailbox Name.
+***
+### [MailboxSetContact](https://github.com/LorenData/ECGridOS_API/wiki/MailboxSetContact)
+
+    Update Specified Mailbox Contact.
+***
+### [MailboxX12Delimiters](https://github.com/LorenData/ECGridOS_API/wiki/MailboxX12Delimiters)
+
+    Update a Mailbox override values for Segment Terminator, Element Separator and Subelement Separator.
+***
+### [MailboxInBoxTimeout](https://github.com/LorenData/ECGridOS_API/wiki/MailboxInBoxTimeout)
+
+    Update a Mailbox InBox Timeout notification value.
+
 
 [Back To API Calls Home](https://github.com/LorenData/ECGridOS_API/wiki/ECGridOS-API-Calls)
