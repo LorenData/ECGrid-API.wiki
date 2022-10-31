@@ -21,7 +21,7 @@
 [**ECGridOS API Calls**](https://github.com/LorenData/ECGridOS_API/wiki/ECGridOS-API-Calls)
 * [Asynchronous API Calls - Events](https://github.com/LorenData/ECGridOS_API/wiki/Asynchronous-API-Calls---Events)
 * [Asynchronous API Calls - Task\Async\Await](https://github.com/LorenData/ECGridOS_API/wiki/Asynchronous-API-Calls---Task-Async-Await)
-* [API Calls](https://github.com/LorenData/ECGridOS_API/wiki/Common-API-Calls) - _Full Definitions Available_
+* [API Calls](https://github.com/LorenData/ECGridOS_API/wiki/API-Calls) - _Full Definitions Available_
 
 [**Appendix**](https://github.com/LorenData/ECGridOS_API/wiki/Appendix)
 * [Status Levels](https://github.com/LorenData/ECGridOS_API/wiki/Status-Levels)
