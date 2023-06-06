@@ -380,10 +380,6 @@
 
     Suspend an active Mailbox.
 ***
-### [MailboxTerminate](https://github.com/LorenData/ECGridOS_API/wiki/MailboxTerminate)
-
-    Terminate a Mailbox.
-***
 ### [MailboxUse](https://github.com/LorenData/ECGridOS_API/wiki/MailboxUse)
 
     Update a Mailbox Description value.
