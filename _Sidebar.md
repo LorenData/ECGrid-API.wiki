@@ -21,7 +21,7 @@
 * [Parcels, Interchanges & Mailbags](https://github.com/LorenData/ECGridOS_API/wiki/Parcels,-Interchanges-&-Mailbags)
 * [Carbon Copies](https://github.com/LorenData/ECGridOS_API/wiki/Carbon-Copies)
 
-[**ECGridOS API Calls**](https://github.com/LorenData/ECGridOS_API/wiki/ECGridOS-API-Calls)
+**ECGridOS API Calls**
 * [API Calls](https://github.com/LorenData/ECGridOS_API/wiki/API-Calls) - _Full Definitions Available_
 * [Asynchronous API Calls - Events](https://github.com/LorenData/ECGridOS_API/wiki/Asynchronous-API-Calls---Events)
 * [Asynchronous API Calls - Task\Async\Await](https://github.com/LorenData/ECGridOS_API/wiki/Asynchronous-API-Calls---Task-Async-Await)
