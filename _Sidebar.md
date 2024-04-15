@@ -14,15 +14,15 @@
 * [Parcels, Interchanges & Mailbags](https://github.com/LorenData/ECGridOS_API/wiki/Parcels,-Interchanges-&-Mailbags)
 * [Carbon Copies](https://github.com/LorenData/ECGridOS_API/wiki/Carbon-Copies)
 
-Getting Started
+**Getting Started**
 
-*[**Getting Started - Basics**](https://support.ecgrid.com/en/support/solutions/articles/6000271712-ecgridos-api-getting-started)
+* [**Getting Started - Basics**](https://support.ecgrid.com/en/support/solutions/articles/6000271712-ecgridos-api-getting-started)
 
-*[**Getting Started - Extended Capabilities**](https://support.ecgrid.com/en/support/solutions/articles/6000271768-ecgridos-api-getting-started-extended-capabilities)
+* [**Getting Started - Extended Capabilities**](https://support.ecgrid.com/en/support/solutions/articles/6000271768-ecgridos-api-getting-started-extended-capabilities)
 
-*[**HTTP Connections**](https://github.com/LorenData/ECGridOS_API/wiki/Getting-Started-with-ECGridOS-and-HTTP-Connections)
+* [**HTTP Connections**](https://github.com/LorenData/ECGridOS_API/wiki/Getting-Started-with-ECGridOS-and-HTTP-Connections)
 
-*[**Visual Studio SOAP Connections**](https://github.com/LorenData/ECGridOS_API/wiki/Getting-Started-with-ECGridOS-and-Visual-Studio-SOAP-Connections)
+* [**Visual Studio SOAP Connections**](https://github.com/LorenData/ECGridOS_API/wiki/Getting-Started-with-ECGridOS-and-Visual-Studio-SOAP-Connections)
 
 
 [**ECGridOS API Calls**](https://github.com/LorenData/ECGridOS_API/wiki/ECGridOS-API-Calls)
