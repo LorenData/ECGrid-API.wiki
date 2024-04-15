@@ -1,4 +1,4 @@
-[**Home**](https://github.com/LorenData/ECGridOS_API/wiki)
+[**Home**](https://github.com/LorenData/ECGrid-API/)
 
 [**ECGridOS Wiki**](https://github.com/LorenData/ECGrid-API/wiki)
 * [About ECGridOS and Loren Data Corp.](https://github.com/LorenData/ECGridOS_API/wiki/About-ECGridOS-and-Loren-Data-Corp.)
