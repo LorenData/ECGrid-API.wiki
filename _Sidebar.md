@@ -14,9 +14,9 @@
 * [Parcels, Interchanges & Mailbags](https://github.com/LorenData/ECGridOS_API/wiki/Parcels,-Interchanges-&-Mailbags)
 * [Carbon Copies](https://github.com/LorenData/ECGridOS_API/wiki/Carbon-Copies)
 
-[**Getting Started with ECGridOS and HTTP Connections**](https://github.com/LorenData/ECGridOS_API/wiki/Getting-Started-with-ECGridOS-and-HTTP-Connections)
+[**HTTP Connections**](https://github.com/LorenData/ECGridOS_API/wiki/Getting-Started-with-ECGridOS-and-HTTP-Connections)
 
-[**Getting Started with ECGridOS and Visual Studio SOAP Connections**](https://github.com/LorenData/ECGridOS_API/wiki/Getting-Started-with-ECGridOS-and-Visual-Studio-SOAP-Connections)
+[**Visual Studio SOAP Connections**](https://github.com/LorenData/ECGridOS_API/wiki/Getting-Started-with-ECGridOS-and-Visual-Studio-SOAP-Connections)
 
 [**ECGridOS API Calls**](https://github.com/LorenData/ECGridOS_API/wiki/ECGridOS-API-Calls)
 * [Asynchronous API Calls - Events](https://github.com/LorenData/ECGridOS_API/wiki/Asynchronous-API-Calls---Events)
