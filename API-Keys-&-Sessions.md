@@ -28,4 +28,4 @@ Many ECGridOS functions have a standard and Ex format (e.g. ParcelInBox and Parc
 
 ***
 
-[Back To ECGridOS User's Guide Home](https://github.com/LorenData/ECGridOS_API/wiki/ECGridOS-User's-Guide)
+[Back To ECGridOS Wiki](https://github.com/LorenData/ECGrid-API/wiki/ECGridOS-Wiki)
