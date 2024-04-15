@@ -10,7 +10,6 @@
 [**ECGridOS Wiki**](https://github.com/LorenData/ECGrid-API/wiki)
 * [About ECGridOS and Loren Data Corp.](https://github.com/LorenData/ECGridOS_API/wiki/About-ECGridOS-and-Loren-Data-Corp.)
 * [Documentation & Nomenclature](https://github.com/LorenData/ECGridOS_API/wiki/Documentation-&-Nomenclature)
-* [ECGridOS Support](https://github.com/LorenData/ECGridOS_API/wiki/ECGridOS-Support)
 * [Using Web Services](https://github.com/LorenData/ECGridOS_API/wiki/Using-Web-Services)
 * [Networks & Mailboxes](https://github.com/LorenData/ECGridOS_API/wiki/Networks-&-Mailboxes)
    * [Value Added Networks](https://github.com/LorenData/ECGridOS_API/wiki/Value-Added-Networks)
