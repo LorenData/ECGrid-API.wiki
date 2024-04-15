@@ -7,7 +7,7 @@
 * [**HTTP Connections**](https://github.com/LorenData/ECGridOS_API/wiki/Getting-Started-with-ECGridOS-and-HTTP-Connections)
 * [**Visual Studio SOAP Connections**](https://github.com/LorenData/ECGridOS_API/wiki/Getting-Started-with-ECGridOS-and-Visual-Studio-SOAP-Connections)
 
-[**ECGridOS Wiki**](https://github.com/LorenData/ECGrid-API/wiki)
+[**ECGridOS Wiki**](https://github.com/LorenData/ECGrid-API/wiki/ECGridOS-Wiki)
 * [About ECGridOS and Loren Data Corp.](https://github.com/LorenData/ECGridOS_API/wiki/About-ECGridOS-and-Loren-Data-Corp.)
 * [Documentation & Nomenclature](https://github.com/LorenData/ECGridOS_API/wiki/Documentation-&-Nomenclature)
 * [Using Web Services](https://github.com/LorenData/ECGridOS_API/wiki/Using-Web-Services)
