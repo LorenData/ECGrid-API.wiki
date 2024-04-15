@@ -1,5 +1,12 @@
 [**Home**](https://github.com/LorenData/ECGrid-API/)
 
+**Getting Started**
+
+* [**Getting Started - Basics**](https://support.ecgrid.com/en/support/solutions/articles/6000271712-ecgridos-api-getting-started)
+* [**Getting Started - Extended Capabilities**](https://support.ecgrid.com/en/support/solutions/articles/6000271768-ecgridos-api-getting-started-extended-capabilities)
+* [**HTTP Connections**](https://github.com/LorenData/ECGridOS_API/wiki/Getting-Started-with-ECGridOS-and-HTTP-Connections)
+* [**Visual Studio SOAP Connections**](https://github.com/LorenData/ECGridOS_API/wiki/Getting-Started-with-ECGridOS-and-Visual-Studio-SOAP-Connections)
+
 [**ECGridOS Wiki**](https://github.com/LorenData/ECGrid-API/wiki)
 * [About ECGridOS and Loren Data Corp.](https://github.com/LorenData/ECGridOS_API/wiki/About-ECGridOS-and-Loren-Data-Corp.)
 * [Documentation & Nomenclature](https://github.com/LorenData/ECGridOS_API/wiki/Documentation-&-Nomenclature)
@@ -13,14 +20,6 @@
 * [Interconnects](https://github.com/LorenData/ECGridOS_API/wiki/Interconnects)
 * [Parcels, Interchanges & Mailbags](https://github.com/LorenData/ECGridOS_API/wiki/Parcels,-Interchanges-&-Mailbags)
 * [Carbon Copies](https://github.com/LorenData/ECGridOS_API/wiki/Carbon-Copies)
-
-**Getting Started**
-
-* [**Getting Started - Basics**](https://support.ecgrid.com/en/support/solutions/articles/6000271712-ecgridos-api-getting-started)
-* [**Getting Started - Extended Capabilities**](https://support.ecgrid.com/en/support/solutions/articles/6000271768-ecgridos-api-getting-started-extended-capabilities)
-* [**HTTP Connections**](https://github.com/LorenData/ECGridOS_API/wiki/Getting-Started-with-ECGridOS-and-HTTP-Connections)
-* [**Visual Studio SOAP Connections**](https://github.com/LorenData/ECGridOS_API/wiki/Getting-Started-with-ECGridOS-and-Visual-Studio-SOAP-Connections)
-
 
 [**ECGridOS API Calls**](https://github.com/LorenData/ECGridOS_API/wiki/ECGridOS-API-Calls)
 * [Asynchronous API Calls - Events](https://github.com/LorenData/ECGridOS_API/wiki/Asynchronous-API-Calls---Events)
