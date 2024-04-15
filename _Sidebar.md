@@ -14,6 +14,10 @@
 * [Parcels, Interchanges & Mailbags](https://github.com/LorenData/ECGridOS_API/wiki/Parcels,-Interchanges-&-Mailbags)
 * [Carbon Copies](https://github.com/LorenData/ECGridOS_API/wiki/Carbon-Copies)
 
+[**Getting Started - Basics**](https://support.ecgrid.com/en/support/solutions/articles/6000271712-ecgridos-api-getting-started)
+
+[**Getting Started - Extended Capabilities**](https://support.ecgrid.com/en/support/solutions/articles/6000271768-ecgridos-api-getting-started-extended-capabilities)
+
 [**HTTP Connections**](https://github.com/LorenData/ECGridOS_API/wiki/Getting-Started-with-ECGridOS-and-HTTP-Connections)
 
 [**Visual Studio SOAP Connections**](https://github.com/LorenData/ECGridOS_API/wiki/Getting-Started-with-ECGridOS-and-Visual-Studio-SOAP-Connections)
