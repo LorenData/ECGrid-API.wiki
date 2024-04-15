@@ -23,4 +23,4 @@ It is also possible that one Network's traffic may be redirected to another netw
 
 ***
 
-[Back To ECGridOS User's Guide Home](https://github.com/LorenData/ECGridOS_API/wiki/ECGridOS-User's-Guide)
+[Back To ECGridOS Wiki](https://github.com/LorenData/ECGrid-API/wiki/ECGridOS-Wiki)
