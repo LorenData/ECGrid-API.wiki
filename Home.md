@@ -3,13 +3,33 @@ ECGrid's API version 4.X Production Change Log can be found here: [https://ecgri
 ## Welcome to the ECGridOS API documentation wiki!
 
 
-ECGridOS uses SOAP or HTTP protocol for its web services and the documentation contains the following sections. The example code provided is there for your reference only to give you a starting point for using this API not as a complete solution. We encourage you to provide feedback, ask questions, and share your code/experiences using the ECGridOS API in our [issues](https://github.com/LorenData/ECGridOS_API/issues) section. As this is an active and evolving API this documentation may not be 100% inclusive.
+[Back To ECGridOS Home](https://github.com/LorenData/ECGridOS_API/wiki)
 
 
-[ECGridOS User's Guide](https://github.com/LorenData/ECGridOS_API/wiki/ECGridOS-User's-Guide) - The basics on how to use the API. 
+[About ECGridOS and Loren Data Corp.](https://github.com/LorenData/ECGridOS_API/wiki/About-ECGridOS-and-Loren-Data-Corp.)
 
-[ECGridOS API Calls](https://github.com/LorenData/ECGridOS_API/wiki/ECGridOS-API-Calls) - A Description of the API Calls.
+[Documentation & Nomenclature](https://github.com/LorenData/ECGridOS_API/wiki/Documentation-&-Nomenclature)
 
-[Appendix](https://github.com/LorenData/ECGridOS_API/wiki/Appendix) - Definitions of API Classes, Parameters, Return Values, ENUMs Etc..
+[ECGridOS Support](https://github.com/LorenData/ECGridOS_API/wiki/ECGridOS-Support)
 
-[Legacy Forum Q & A](https://github.com/LorenData/ECGridOS_API/wiki/Legacy-Forum-Q-&-A) - Questions and answer from the legacy forum: [http://forums.ecgrid.com](http://forums.ecgrid.com)
+[Using Web Services](https://github.com/LorenData/ECGridOS_API/wiki/Using-Web-Services)
+
+[Networks & Mailboxes](https://github.com/LorenData/ECGridOS_API/wiki/Networks-&-Mailboxes)
+
+  * [Value Added Networks](https://github.com/LorenData/ECGridOS_API/wiki/Value-Added-Networks)
+
+[Users & Authorization Levels](https://github.com/LorenData/ECGridOS_API/wiki/Users-&-Authorization-Levels)
+
+[API Keys & Sessions](https://github.com/LorenData/ECGridOS_API/wiki/API-Keys-&-Sessions)
+
+[Trading Partners & ECGridIDs](https://github.com/LorenData/ECGridOS_API/wiki/Trading-Partners-&-ECGridIDs)
+
+[Interconnects](https://github.com/LorenData/ECGridOS_API/wiki/Interconnects)
+
+[Parcels, Interchanges & Mailbags](https://github.com/LorenData/ECGridOS_API/wiki/Parcels,-Interchanges-&-Mailbags)
+
+[Carbon Copies](https://github.com/LorenData/ECGridOS_API/wiki/Carbon-Copies)
+
+***
+
+[Back To ECGridOS Home](https://github.com/LorenData/ECGridOS_API/wiki)
