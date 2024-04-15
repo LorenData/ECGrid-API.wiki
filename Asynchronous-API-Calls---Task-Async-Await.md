@@ -164,4 +164,6 @@ namespace ECGridOS_Async
 
 ***
 
-[Back To API Calls Home](https://github.com/LorenData/ECGridOS_API/wiki/ECGridOS-API-Calls)
+[Back To API Calls Home](https://github.com/LorenData/ECGrid-API/wiki/API-Calls)
+
+[Back to ECGridOS Wiki](https://github.com/LorenData/ECGrid-API/wiki)
