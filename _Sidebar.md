@@ -34,6 +34,5 @@
 * [Parcel (Mailbag) Status Codes](https://github.com/LorenData/ECGridOS_API/wiki/Parcel-(Mailbag)-Status-Codes)
 * [Class Properties](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties)
 * [SOAP Exceptions](https://github.com/LorenData/ECGridOS_API/wiki/Soap-Exceptions)
-* [Revision Updates](https://github.com/LorenData/ECGridOS_API/wiki/Revision-Updates)
 
 [**Legacy Forum Q & A**](https://github.com/LorenData/ECGridOS_API/wiki/Legacy-Forum-Q-&-A)
