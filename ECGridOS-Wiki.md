@@ -1,6 +1,5 @@
-## Welcome to the ECGridOS API documentation wiki!
-
 ECGrid's API version 4.X Production Change Log can be found here: [https://ecgrid.freshdesk.com/support/solutions/articles/6000247116-ecgrid-api-updates-4-x](https://ecgrid.freshdesk.com/support/solutions/articles/6000247116-ecgrid-api-updates-4-x)
+
 
 
 [**ECGridOS Home**](https://github.com/LorenData/ECGrid-API/)
