@@ -32,6 +32,6 @@ When returning datasets and collections of objects, keep in mind that the entire
 
 ***
 
-[Back To ECGridOS User's Guide Home](https://github.com/LorenData/ECGridOS_API/wiki/ECGridOS-User's-Guide)
+[Back To ECGridOS Wiki](https://github.com/LorenData/ECGrid-API/wiki/ECGridOS-Wiki)
 
  
