@@ -45,4 +45,4 @@ When uploading and downloading files Byte Arrays or Base64 strings are used. thi
 
 ***
 
-[Back To ECGridOS User's Guide Home](https://github.com/LorenData/ECGridOS_API/wiki/ECGridOS-User's-Guide)
+[Back To ECGridOS Wiki](https://github.com/LorenData/ECGrid-API/wiki/ECGridOS-Wiki)
