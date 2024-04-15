@@ -3,7 +3,7 @@ ECGrid's API version 4.X Production Change Log can be found here: [https://ecgri
 ## Welcome to the ECGridOS API documentation wiki!
 
 
-[Back To ECGridOS Home](https://github.com/LorenData/ECGrid-API/)
+[ECGridOS Home](https://github.com/LorenData/ECGrid-API/)
 
 
 [About ECGridOS and Loren Data Corp.](https://github.com/LorenData/ECGridOS_API/wiki/About-ECGridOS-and-Loren-Data-Corp.)
