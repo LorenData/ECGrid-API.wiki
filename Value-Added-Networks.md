@@ -1,4 +1,4 @@
-[Back To ECGridOS Wiki](https://github.com/LorenData/ECGrid-API/wiki)
+[Back To ECGridOS Wiki](https://github.com/LorenData/ECGrid-API/wiki/ECGridOS-Wiki)
 
 ***
 
