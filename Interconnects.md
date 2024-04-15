@@ -1,4 +1,4 @@
-[Back To ECGridOS Wiki](https://github.com/LorenData/ECGrid-API/wiki)
+[Back To ECGridOS Wiki](https://github.com/LorenData/ECGrid-API/wiki/ECGridOS-Wiki)
 
 ***
 
@@ -32,4 +32,4 @@ ECGrid's expert system understands the requirements of each network and properly
 
 ***
 
-[Back To ECGridOS User's Guide Home](https://github.com/LorenData/ECGridOS_API/wiki/ECGridOS-User's-Guide)
+[Back To ECGridOS Wiki](https://github.com/LorenData/ECGrid-API/wiki/ECGridOS-Wiki)
