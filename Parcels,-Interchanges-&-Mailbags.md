@@ -1,4 +1,4 @@
-[Back To ECGridOS Wiki](https://github.com/LorenData/ECGrid-API/wiki)
+[Back To ECGridOS Wiki](https://github.com/LorenData/ECGrid-API/wiki/ECGridOS-Wiki)
 
 ***
 
@@ -32,4 +32,4 @@ All Parcels, Mailbags & Interchanges are kept on-line. To recover data from Arch
 
 ***
 
-[Back To ECGridOS User's Guide Home](https://github.com/LorenData/ECGridOS_API/wiki/ECGridOS-User's-Guide)
+[Back To ECGridOS Wiki](https://github.com/LorenData/ECGrid-API/wiki/ECGridOS-Wiki)
