@@ -3,17 +3,21 @@ ECGRIDOS Revision Updates
 
 4.1.469 - 04/29/2024
 Fixed typo in _CarbonCopyAdd()
+
 4.1.468 - 04/17/2024
 Fixed VDA segment length parsing bug x12Delimiters.getSegTerm(), envelope.getEndSegPattern()
 Fixed mailbag reprocessing to read from archive: mailbag.read(), mailbag.archive()
+
 4.1.467a - 04/11/2024
 Fixed EDIFACT date parsing with UNA substitution: envelope.validate(), api._InterchangeHeaderInfo(), api._InterchangeTPInfo()
 Fixed really bad data routing: envelope.route(), envelope.process()
 Fixed typo in _CarbonCopyAdd()
 Fixed parcelId for 2,000,000,000 but we will fail when we get to 2,147,483,647 as we max 32-bit integer x1256ia.parcelId
+
 4.1.466 - 04/02/2024
 Callback Timeout Management: api.MBSTAT_OUT_NODE_SEND_TIMEOUT;
 OFTP Status codes: sql.Status records, api.MBSTAT_OUT_NODE_OFTP_SENT, api.MBSTAT_OUT_NODE_OFTP_FAIL, MBSTAT_OUT_NODE_OFTP_ABORTED, ParcelStatus.oftpSendFailed, ParcelStatus.oftpSent, ParcelStatus.oftpAborted, api._ParcelInBox()
+
 4.1.465 - 02/22/2024
 Limit ECGRID* comm identifiers to NetOps or higher: api._CommValidate()
 Update KeySet to allow TTL by Minutes, added KeySetMinutes(), updated versions of _KeySet()
