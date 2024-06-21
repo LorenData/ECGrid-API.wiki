@@ -25,6 +25,6 @@
 [Carbon Copies](https://github.com/LorenData/ECGridOS_API/wiki/Carbon-Copies)
 
 ***
-ECGrid's API version 4.X Production Change Log can be found here: [https://ecgrid.freshdesk.com/support/solutions/articles/6000247116-ecgrid-api-updates-4-x](https://ecgrid.freshdesk.com/support/solutions/articles/6000247116-ecgrid-api-updates-4-x)
+ECGrid's API version 4.X Production Change Log can be found here: [https://github.com/LorenData/ECGrid-API/wiki/Revision-Updates](https://github.com/LorenData/ECGrid-API/wiki/Revision-Updates)
 
 [Back To ECGridOS Home](https://github.com/LorenData/ECGrid-API/)
