@@ -5,7 +5,7 @@
 Parcel Meta Information.
 
 ```C#
-  public int ParcelInfo(string SessionID,
+  public ParcelIDInfo ParcelInfo(string SessionID,
                         long ParcelID)
 ```
 
@@ -48,7 +48,7 @@ try
         try
         {
             string SessionID = "00000000-0000-0000-0000-000000000000";
-            int ParcelID = 56845;
+            long ParcelID = 56845;
 
             ECGridService.ParcelIDInfo ParcelInfoResults = ECGrid.ParcelInfo(SessionID, ParcelID);
 
@@ -126,7 +126,7 @@ Content-Length: length
         <Direction>NoDir or OutBox or InBox</Direction>
         <Interchanges>
           <InterchangeIDInfo>
-            <InterchangeID>int</InterchangeID>
+            <InterchangeID>long</InterchangeID>
             <InterchangeProcessDate>dateTime</InterchangeProcessDate>
             <NetworkIDFrom>int</NetworkIDFrom>
             <NetworkNameFrom>string</NetworkNameFrom>
@@ -149,7 +149,7 @@ Content-Length: length
             <Parcels xsi:nil="true" />
           </InterchangeIDInfo>
           <InterchangeIDInfo>
-            <InterchangeID>int</InterchangeID>
+            <InterchangeID>long</InterchangeID>
             <InterchangeProcessDate>dateTime</InterchangeProcessDate>
             <NetworkIDFrom>int</NetworkIDFrom>
             <NetworkNameFrom>string</NetworkNameFrom>
@@ -259,7 +259,7 @@ Content-Length: length
         <Direction>NoDir or OutBox or InBox</Direction>
         <Interchanges>
           <InterchangeIDInfo>
-            <InterchangeID>int</InterchangeID>
+            <InterchangeID>long</InterchangeID>
             <InterchangeProcessDate>dateTime</InterchangeProcessDate>
             <NetworkIDFrom>int</NetworkIDFrom>
             <NetworkNameFrom>string</NetworkNameFrom>
@@ -282,7 +282,7 @@ Content-Length: length
             <Parcels xsi:nil="true" />
           </InterchangeIDInfo>
           <InterchangeIDInfo>
-            <InterchangeID>int</InterchangeID>
+            <InterchangeID>long</InterchangeID>
             <InterchangeProcessDate>dateTime</InterchangeProcessDate>
             <NetworkIDFrom>int</NetworkIDFrom>
             <NetworkNameFrom>string</NetworkNameFrom>
@@ -378,7 +378,7 @@ Content-Length: length
   <Direction>NoDir or OutBox or InBox</Direction>
   <Interchanges>
     <InterchangeIDInfo>
-      <InterchangeID>int</InterchangeID>
+      <InterchangeID>long</InterchangeID>
       <InterchangeProcessDate>dateTime</InterchangeProcessDate>
       <NetworkIDFrom>int</NetworkIDFrom>
       <NetworkNameFrom>string</NetworkNameFrom>
@@ -436,7 +436,7 @@ Content-Length: length
       </Parcels>
     </InterchangeIDInfo>
     <InterchangeIDInfo>
-      <InterchangeID>int</InterchangeID>
+      <InterchangeID>long</InterchangeID>
       <InterchangeProcessDate>dateTime</InterchangeProcessDate>
       <NetworkIDFrom>int</NetworkIDFrom>
       <NetworkNameFrom>string</NetworkNameFrom>
@@ -567,7 +567,7 @@ Content-Length: length
   <Direction>NoDir or OutBox or InBox</Direction>
   <Interchanges>
     <InterchangeIDInfo>
-      <InterchangeID>int</InterchangeID>
+      <InterchangeID>long</InterchangeID>
       <InterchangeProcessDate>dateTime</InterchangeProcessDate>
       <NetworkIDFrom>int</NetworkIDFrom>
       <NetworkNameFrom>string</NetworkNameFrom>
@@ -625,7 +625,7 @@ Content-Length: length
       </Parcels>
     </InterchangeIDInfo>
     <InterchangeIDInfo>
-      <InterchangeID>int</InterchangeID>
+      <InterchangeID>long</InterchangeID>
       <InterchangeProcessDate>dateTime</InterchangeProcessDate>
       <NetworkIDFrom>int</NetworkIDFrom>
       <NetworkNameFrom>string</NetworkNameFrom>
