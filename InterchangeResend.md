@@ -13,7 +13,7 @@ Resend and Interchange, allows for rerouting.
 
 ## Parameters
   * [SessionID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#sessionid) - String - GUID
-  * [InterchangeID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#interchangeid) - Integer
+  * [InterchangeID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#interchangeid) - Long
 
 ***
 
@@ -38,7 +38,7 @@ try
         try
         {
             string SessionID = "00000000-0000-0000-0000-000000000000";
-            int InterchangeID = 976;
+            long InterchangeID = 976;
 
             bool InterchangeResent = ECGrid.InterchangeResend(SessionID, InterchangeID);
 
@@ -102,7 +102,7 @@ Content-Length: length
         <StatusDate>dateTime</StatusDate>
         <InterchangeHeader>string</InterchangeHeader>
         <standard>X12 or EDIFACT or TRADACOMS or VDA or XML or TXT or PDF or Binary or PEPPOL</standard>
-        <ParcelIDInbox>int</ParcelIDInbox>
+        <ParcelIDInbox>long</ParcelIDInbox>
       </InterchangeResendResult>
     </InterchangeResendResponse>
   </soap:Body>
@@ -155,7 +155,7 @@ Content-Length: length
         <StatusDate>dateTime</StatusDate>
         <InterchangeHeader>string</InterchangeHeader>
         <standard>X12 or EDIFACT or TRADACOMS or VDA or XML or TXT or PDF or Binary or PEPPOL</standard>
-        <ParcelIDInbox>int</ParcelIDInbox>
+        <ParcelIDInbox>long</ParcelIDInbox>
       </InterchangeResendResult>
     </InterchangeResendResponse>
   </soap12:Body>
@@ -194,7 +194,7 @@ Content-Length: length
   <StatusDate>dateTime</StatusDate>
   <InterchangeHeader>string</InterchangeHeader>
   <standard>X12 or EDIFACT or TRADACOMS or VDA or XML or TXT or PDF or Binary or PEPPOL</standard>
-  <ParcelIDInbox>int</ParcelIDInbox>
+  <ParcelIDInbox>long</ParcelIDInbox>
 </InterchangeIDStatus>
 ```
 ***
@@ -233,7 +233,7 @@ Content-Length: length
   <StatusDate>dateTime</StatusDate>
   <InterchangeHeader>string</InterchangeHeader>
   <standard>X12 or EDIFACT or TRADACOMS or VDA or XML or TXT or PDF or Binary or PEPPOL</standard>
-  <ParcelIDInbox>int</ParcelIDInbox>
+  <ParcelIDInbox>long</ParcelIDInbox>
 </InterchangeIDStatus>
 ```
 
