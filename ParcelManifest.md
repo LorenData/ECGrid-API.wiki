@@ -48,7 +48,7 @@ try
         try
         {
             string SessionID = "00000000-0000-0000-0000-000000000000";
-            int ParcelID = 56845;
+            long ParcelID = 56845;
 
             ECGridService.ManifestInfo[] ParcelManifestResults = ECGrid.ParcelManifest(SessionID, ParcelID);
 
