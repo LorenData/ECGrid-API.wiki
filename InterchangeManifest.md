@@ -13,7 +13,7 @@ A complete end-to-end transaction Manifest for a specific Interchange.
 
 ## Parameters
   * [SessionID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#sessionid) - String - GUID
-  * [InterchangeID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#interchangeid) - Integer
+  * [InterchangeID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#interchangeid) - Long
 
 ***
 
@@ -38,7 +38,7 @@ try
         try
         {
             string SessionID = "00000000-0000-0000-0000-000000000000";
-            int InterchangeID = 461;
+            long InterchangeID = 461;
 
             ECGridService.ManifestInfo[] InterchangeManifestsReturned = ECGrid.InterchangeManifest(SessionID, InterchangeID);
 
