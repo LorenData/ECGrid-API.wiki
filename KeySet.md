@@ -8,7 +8,7 @@ Set a Persistent Key Value Attached to an Object.
   public boolean KeySet(string SessionID,
                         string Key,
                         Objects SystemObject,
-                        int ObjectID,
+                        long ObjectID,
                         KeyVisibility Visibility,
                         string Value,
                         string Meta,
@@ -21,7 +21,7 @@ Set a Persistent Key Value Attached to an Object.
   * [SessionID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#sessionid) - String - GUID
   * [Key](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#key) - string
   * [SystemObject](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#systemobject) - Objects
-  * [ObjectID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#objectid) - int
+  * [ObjectID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#objectid) - long
   * [Visibility](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#visibility) - KeyVisibility
   * [Value](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#value) - string
   * [Meta](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#meta) - string
@@ -53,7 +53,7 @@ SOAPAction: "https://os.ecgrid.io/KeySet"
       <SessionID>string</SessionID>
       <Key>string</Key>
       <SystemObject>System or User or Network or Mailbox or ECGridID or Interconnect or Migration or Parcel or Interchange or CarbonCopy or CallBackEvent or AS2 or Comm or GISB or ParcelNotes or InterconnectNote or PriceList or Contract or Invoice</SystemObject>
-      <ObjectID>int</ObjectID>
+      <ObjectID>long</ObjectID>
       <Visibility>Private or Shared or Public or Session</Visibility>
       <Value>string</Value>
       <Meta>string</Meta>
@@ -96,7 +96,7 @@ Content-Length: length
       <SessionID>string</SessionID>
       <Key>string</Key>
       <SystemObject>System or User or Network or Mailbox or ECGridID or Interconnect or Migration or Parcel or Interchange or CarbonCopy or CallBackEvent or AS2 or Comm or GISB or ParcelNotes or InterconnectNote or PriceList or Contract or Invoice</SystemObject>
-      <ObjectID>int</ObjectID>
+      <ObjectID>long</ObjectID>
       <Visibility>Private or Shared or Public or Session</Visibility>
       <Value>string</Value>
       <Meta>string</Meta>
