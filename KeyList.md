@@ -7,7 +7,7 @@ Get a list of all Persistent Key Values Attached to an Object.
 ```C#
   public KeyValue[] KeyList(string SessionID,
                             Objects SystemObject,
-                            int ObjectID)
+                            long ObjectID)
 ```
 
 ***
@@ -15,7 +15,7 @@ Get a list of all Persistent Key Values Attached to an Object.
 ## Parameters
   * [SessionID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#sessionid) - String - GUID
   * [SystemObject](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#systemobject) - Objects
-  * [ObjectID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#objectid) - int
+  * [ObjectID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#objectid) - long
 
 ***
 
@@ -42,7 +42,7 @@ SOAPAction: "https://os.ecgrid.io/KeyList"
     <KeyList xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
       <SystemObject>System or User or Network or Mailbox or ECGridID or Interconnect or Migration or Parcel or Interchange or CarbonCopy or CallBackEvent or AS2 or Comm or GISB or ParcelNotes or InterconnectNote or PriceList or Contract or Invoice</SystemObject>
-      <ObjectID>int</ObjectID>
+      <ObjectID>long</ObjectID>
     </KeyList>
   </soap:Body>
 </soap:Envelope>
@@ -105,7 +105,7 @@ Content-Length: length
     <KeyList xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
       <SystemObject>System or User or Network or Mailbox or ECGridID or Interconnect or Migration or Parcel or Interchange or CarbonCopy or CallBackEvent or AS2 or Comm or GISB or ParcelNotes or InterconnectNote or PriceList or Contract or Invoice</SystemObject>
-      <ObjectID>int</ObjectID>
+      <ObjectID>long</ObjectID>
     </KeyList>
   </soap12:Body>
 </soap12:Envelope>
