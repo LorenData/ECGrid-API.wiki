@@ -19,7 +19,7 @@ Get Interchange Info from EDI Envelope (ISA or UNB)
 
 ## Returns
 
-   int
+   InterchangeIDInfo
 
 ***
 
@@ -101,7 +101,7 @@ Content-Length: length
   <soap:Body>
     <InterchangeHeaderInfoBResponse xmlns="https://os.ecgrid.io/">
       <InterchangeHeaderInfoBResult>
-        <InterchangeID>int</InterchangeID>
+        <InterchangeID>long</InterchangeID>
         <InterchangeProcessDate>dateTime</InterchangeProcessDate>
         <NetworkIDFrom>int</NetworkIDFrom>
         <NetworkNameFrom>string</NetworkNameFrom>
@@ -333,7 +333,7 @@ Content-Length: length
   <soap12:Body>
     <InterchangeHeaderInfoBResponse xmlns="https://os.ecgrid.io/">
       <InterchangeHeaderInfoBResult>
-        <InterchangeID>int</InterchangeID>
+        <InterchangeID>long</InterchangeID>
         <InterchangeProcessDate>dateTime</InterchangeProcessDate>
         <NetworkIDFrom>int</NetworkIDFrom>
         <NetworkNameFrom>string</NetworkNameFrom>
@@ -551,7 +551,7 @@ Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
 <InterchangeIDInfo xmlns="https://os.ecgrid.io/">
-  <InterchangeID>int</InterchangeID>
+  <InterchangeID>long</InterchangeID>
   <InterchangeProcessDate>dateTime</InterchangeProcessDate>
   <NetworkIDFrom>int</NetworkIDFrom>
   <NetworkNameFrom>string</NetworkNameFrom>
@@ -781,7 +781,7 @@ Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
 <InterchangeIDInfo xmlns="https://os.ecgrid.io/">
-  <InterchangeID>int</InterchangeID>
+  <InterchangeID>long</InterchangeID>
   <InterchangeProcessDate>dateTime</InterchangeProcessDate>
   <NetworkIDFrom>int</NetworkIDFrom>
   <NetworkNameFrom>string</NetworkNameFrom>
