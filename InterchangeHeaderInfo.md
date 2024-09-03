@@ -55,7 +55,7 @@ Content-Length: length
   <soap:Body>
     <InterchangeHeaderInfoResponse xmlns="https://os.ecgrid.io/">
       <InterchangeHeaderInfoResult>
-        <InterchangeID>int</InterchangeID>
+        <InterchangeID>long</InterchangeID>
         <InterchangeProcessDate>dateTime</InterchangeProcessDate>
         <NetworkIDFrom>int</NetworkIDFrom>
         <NetworkNameFrom>string</NetworkNameFrom>
@@ -287,7 +287,7 @@ Content-Length: length
   <soap12:Body>
     <InterchangeHeaderInfoResponse xmlns="https://os.ecgrid.io/">
       <InterchangeHeaderInfoResult>
-        <InterchangeID>int</InterchangeID>
+        <InterchangeID>long</InterchangeID>
         <InterchangeProcessDate>dateTime</InterchangeProcessDate>
         <NetworkIDFrom>int</NetworkIDFrom>
         <NetworkNameFrom>string</NetworkNameFrom>
@@ -505,7 +505,7 @@ Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
 <InterchangeIDInfo xmlns="https://os.ecgrid.io/">
-  <InterchangeID>int</InterchangeID>
+  <InterchangeID>long</InterchangeID>
   <InterchangeProcessDate>dateTime</InterchangeProcessDate>
   <NetworkIDFrom>int</NetworkIDFrom>
   <NetworkNameFrom>string</NetworkNameFrom>
@@ -735,7 +735,7 @@ Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
 <InterchangeIDInfo xmlns="https://os.ecgrid.io/">
-  <InterchangeID>int</InterchangeID>
+  <InterchangeID>long</InterchangeID>
   <InterchangeProcessDate>dateTime</InterchangeProcessDate>
   <NetworkIDFrom>int</NetworkIDFrom>
   <NetworkNameFrom>string</NetworkNameFrom>
