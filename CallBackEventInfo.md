@@ -85,7 +85,7 @@ Content-Length: length
             <CallsRemaining>short</CallsRemaining>
             <NextCall>dateTime</NextCall>
             <Status>Active or Pending or Completed or Error or Canceled</Status>
-            <ObjectID>int</ObjectID>
+            <ObjectID>long</ObjectID>
             <UserID>int</UserID>
             <Test>boolean</Test>
             <CallBackLog xsi:nil="true" />
@@ -97,7 +97,7 @@ Content-Length: length
             <CallsRemaining>short</CallsRemaining>
             <NextCall>dateTime</NextCall>
             <Status>Active or Pending or Completed or Error or Canceled</Status>
-            <ObjectID>int</ObjectID>
+            <ObjectID>long</ObjectID>
             <UserID>int</UserID>
             <Test>boolean</Test>
             <CallBackLog xsi:nil="true" />
