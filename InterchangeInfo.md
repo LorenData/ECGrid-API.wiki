@@ -13,13 +13,13 @@ Interchange information by InterchangeID.
 
 ## Parameters
   * [SessionID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#sessionid) - String - GUID
-  * [InterchangeID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#interchangeid) - Integer
+  * [InterchangeID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#interchangeid) - Long
 
 ***
 
 ## Returns
 
-   int
+   long
 
 ***
 
@@ -92,7 +92,7 @@ Content-Length: length
   <soap:Body>
     <InterchangeInfoResponse xmlns="https://os.ecgrid.io/">
       <InterchangeInfoResult>
-        <InterchangeID>int</InterchangeID>
+        <InterchangeID>long</InterchangeID>
         <InterchangeProcessDate>dateTime</InterchangeProcessDate>
         <NetworkIDFrom>int</NetworkIDFrom>
         <NetworkNameFrom>string</NetworkNameFrom>
@@ -324,7 +324,7 @@ Content-Length: length
   <soap12:Body>
     <InterchangeInfoResponse xmlns="https://os.ecgrid.io/">
       <InterchangeInfoResult>
-        <InterchangeID>int</InterchangeID>
+        <InterchangeID>long</InterchangeID>
         <InterchangeProcessDate>dateTime</InterchangeProcessDate>
         <NetworkIDFrom>int</NetworkIDFrom>
         <NetworkNameFrom>string</NetworkNameFrom>
@@ -542,7 +542,7 @@ Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
 <InterchangeIDInfo xmlns="https://os.ecgrid.io/">
-  <InterchangeID>int</InterchangeID>
+  <InterchangeID>long</InterchangeID>
   <InterchangeProcessDate>dateTime</InterchangeProcessDate>
   <NetworkIDFrom>int</NetworkIDFrom>
   <NetworkNameFrom>string</NetworkNameFrom>
@@ -772,7 +772,7 @@ Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
 <InterchangeIDInfo xmlns="https://os.ecgrid.io/">
-  <InterchangeID>int</InterchangeID>
+  <InterchangeID>long</InterchangeID>
   <InterchangeProcessDate>dateTime</InterchangeProcessDate>
   <NetworkIDFrom>int</NetworkIDFrom>
   <NetworkNameFrom>string</NetworkNameFrom>
