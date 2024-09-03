@@ -5,7 +5,7 @@
 Information for a a specific CallBackQueueID.
 
 ```C#
-  public int CallBackQueueInfo(string SessionID,
+  public CallBackQueueIDInfo CallBackQueueInfo(string SessionID,
                                long CallBackQueueID)
 ```
 
