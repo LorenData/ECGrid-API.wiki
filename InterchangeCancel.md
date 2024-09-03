@@ -6,14 +6,14 @@ Cancel an Interchange.
 
 ```C#
   public boolean InterchangeCancel(string SessionID,
-                                   int InterchangeID)
+                                   long InterchangeID)
 ```
 
 ***
 
 ## Parameters
   * [SessionID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#sessionid) - String - GUID
-  * [InterchangeID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#interchangeid) - Integer
+  * [InterchangeID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#interchangeid) - Long
 
 ***
 
@@ -38,7 +38,7 @@ try
         try
         {
             string SessionID = "00000000-0000-0000-0000-000000000000";
-            int InterchangeID = 1312;
+            long InterchangeID = 1312;
 
             bool success = ECGrid.InterchangeCancel(SessionID, InterchangeID);
         }
@@ -71,7 +71,7 @@ SOAPAction: "https://os.ecgrid.io/InterchangeCancel"
   <soap:Body>
     <InterchangeCancel xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
-      <InterchangeID>int</InterchangeID>
+      <InterchangeID>long</InterchangeID>
     </InterchangeCancel>
   </soap:Body>
 </soap:Envelope>
@@ -108,7 +108,7 @@ Content-Length: length
   <soap12:Body>
     <InterchangeCancel xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
-      <InterchangeID>int</InterchangeID>
+      <InterchangeID>long</InterchangeID>
     </InterchangeCancel>
   </soap12:Body>
 </soap12:Envelope>
