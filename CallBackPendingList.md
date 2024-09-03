@@ -53,7 +53,7 @@ Content-Length: length
     <CallBackPendingListResponse xmlns="https://os.ecgrid.io/">
       <CallBackPendingListResult>
         <CallBackQueueIDInfo>
-          <CallBackQueueID>int</CallBackQueueID>
+          <CallBackQueueID>long</CallBackQueueID>
           <Date>dateTime</Date>
           <CallBackEvent>
             <CallBackEventID>int</CallBackEventID>
@@ -76,7 +76,7 @@ Content-Length: length
           <CallsRemaining>short</CallsRemaining>
           <NextCall>dateTime</NextCall>
           <Status>Active or Pending or Completed or Error or Canceled</Status>
-          <ObjectID>int</ObjectID>
+          <ObjectID>long</ObjectID>
           <UserID>int</UserID>
           <Test>boolean</Test>
           <CallBackLog>
@@ -85,7 +85,7 @@ Content-Length: length
           </CallBackLog>
         </CallBackQueueIDInfo>
         <CallBackQueueIDInfo>
-          <CallBackQueueID>int</CallBackQueueID>
+          <CallBackQueueID>long</CallBackQueueID>
           <Date>dateTime</Date>
           <CallBackEvent>
             <CallBackEventID>int</CallBackEventID>
@@ -108,7 +108,7 @@ Content-Length: length
           <CallsRemaining>short</CallsRemaining>
           <NextCall>dateTime</NextCall>
           <Status>Active or Pending or Completed or Error or Canceled</Status>
-          <ObjectID>int</ObjectID>
+          <ObjectID>long</ObjectID>
           <UserID>int</UserID>
           <Test>boolean</Test>
           <CallBackLog>
@@ -154,7 +154,7 @@ Content-Length: length
     <CallBackPendingListResponse xmlns="https://os.ecgrid.io/">
       <CallBackPendingListResult>
         <CallBackQueueIDInfo>
-          <CallBackQueueID>int</CallBackQueueID>
+          <CallBackQueueID>long</CallBackQueueID>
           <Date>dateTime</Date>
           <CallBackEvent>
             <CallBackEventID>int</CallBackEventID>
@@ -177,7 +177,7 @@ Content-Length: length
           <CallsRemaining>short</CallsRemaining>
           <NextCall>dateTime</NextCall>
           <Status>Active or Pending or Completed or Error or Canceled</Status>
-          <ObjectID>int</ObjectID>
+          <ObjectID>long</ObjectID>
           <UserID>int</UserID>
           <Test>boolean</Test>
           <CallBackLog>
@@ -186,7 +186,7 @@ Content-Length: length
           </CallBackLog>
         </CallBackQueueIDInfo>
         <CallBackQueueIDInfo>
-          <CallBackQueueID>int</CallBackQueueID>
+          <CallBackQueueID>long</CallBackQueueID>
           <Date>dateTime</Date>
           <CallBackEvent>
             <CallBackEventID>int</CallBackEventID>
@@ -209,7 +209,7 @@ Content-Length: length
           <CallsRemaining>short</CallsRemaining>
           <NextCall>dateTime</NextCall>
           <Status>Active or Pending or Completed or Error or Canceled</Status>
-          <ObjectID>int</ObjectID>
+          <ObjectID>long</ObjectID>
           <UserID>int</UserID>
           <Test>boolean</Test>
           <CallBackLog>
@@ -242,7 +242,7 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <ArrayOfCallBackQueueIDInfo xmlns="https://os.ecgrid.io/">
   <CallBackQueueIDInfo>
-    <CallBackQueueID>int</CallBackQueueID>
+    <CallBackQueueID>long</CallBackQueueID>
     <Date>dateTime</Date>
     <CallBackEvent>
       <CallBackEventID>int</CallBackEventID>
@@ -272,19 +272,19 @@ Content-Length: length
     <CallsRemaining>short</CallsRemaining>
     <NextCall>dateTime</NextCall>
     <Status>Active or Pending or Completed or Error or Canceled</Status>
-    <ObjectID>int</ObjectID>
+    <ObjectID>long</ObjectID>
     <UserID>int</UserID>
     <Test>boolean</Test>
     <CallBackLog>
       <CallBackLogInfo>
-        <CallBackLogID>int</CallBackLogID>
+        <CallBackLogID>long</CallBackLogID>
         <Date>dateTime</Date>
         <CallNumber>short</CallNumber>
         <ReturnCode>int</ReturnCode>
         <Message>string</Message>
       </CallBackLogInfo>
       <CallBackLogInfo>
-        <CallBackLogID>int</CallBackLogID>
+        <CallBackLogID>long</CallBackLogID>
         <Date>dateTime</Date>
         <CallNumber>short</CallNumber>
         <ReturnCode>int</ReturnCode>
@@ -293,7 +293,7 @@ Content-Length: length
     </CallBackLog>
   </CallBackQueueIDInfo>
   <CallBackQueueIDInfo>
-    <CallBackQueueID>int</CallBackQueueID>
+    <CallBackQueueID>long</CallBackQueueID>
     <Date>dateTime</Date>
     <CallBackEvent>
       <CallBackEventID>int</CallBackEventID>
@@ -323,19 +323,19 @@ Content-Length: length
     <CallsRemaining>short</CallsRemaining>
     <NextCall>dateTime</NextCall>
     <Status>Active or Pending or Completed or Error or Canceled</Status>
-    <ObjectID>int</ObjectID>
+    <ObjectID>long</ObjectID>
     <UserID>int</UserID>
     <Test>boolean</Test>
     <CallBackLog>
       <CallBackLogInfo>
-        <CallBackLogID>int</CallBackLogID>
+        <CallBackLogID>long</CallBackLogID>
         <Date>dateTime</Date>
         <CallNumber>short</CallNumber>
         <ReturnCode>int</ReturnCode>
         <Message>string</Message>
       </CallBackLogInfo>
       <CallBackLogInfo>
-        <CallBackLogID>int</CallBackLogID>
+        <CallBackLogID>long</CallBackLogID>
         <Date>dateTime</Date>
         <CallNumber>short</CallNumber>
         <ReturnCode>int</ReturnCode>
@@ -368,7 +368,7 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <ArrayOfCallBackQueueIDInfo xmlns="https://os.ecgrid.io/">
   <CallBackQueueIDInfo>
-    <CallBackQueueID>int</CallBackQueueID>
+    <CallBackQueueID>long</CallBackQueueID>
     <Date>dateTime</Date>
     <CallBackEvent>
       <CallBackEventID>int</CallBackEventID>
@@ -398,19 +398,19 @@ Content-Length: length
     <CallsRemaining>short</CallsRemaining>
     <NextCall>dateTime</NextCall>
     <Status>Active or Pending or Completed or Error or Canceled</Status>
-    <ObjectID>int</ObjectID>
+    <ObjectID>long</ObjectID>
     <UserID>int</UserID>
     <Test>boolean</Test>
     <CallBackLog>
       <CallBackLogInfo>
-        <CallBackLogID>int</CallBackLogID>
+        <CallBackLogID>long</CallBackLogID>
         <Date>dateTime</Date>
         <CallNumber>short</CallNumber>
         <ReturnCode>int</ReturnCode>
         <Message>string</Message>
       </CallBackLogInfo>
       <CallBackLogInfo>
-        <CallBackLogID>int</CallBackLogID>
+        <CallBackLogID>long</CallBackLogID>
         <Date>dateTime</Date>
         <CallNumber>short</CallNumber>
         <ReturnCode>int</ReturnCode>
@@ -419,7 +419,7 @@ Content-Length: length
     </CallBackLog>
   </CallBackQueueIDInfo>
   <CallBackQueueIDInfo>
-    <CallBackQueueID>int</CallBackQueueID>
+    <CallBackQueueID>long</CallBackQueueID>
     <Date>dateTime</Date>
     <CallBackEvent>
       <CallBackEventID>int</CallBackEventID>
@@ -449,19 +449,19 @@ Content-Length: length
     <CallsRemaining>short</CallsRemaining>
     <NextCall>dateTime</NextCall>
     <Status>Active or Pending or Completed or Error or Canceled</Status>
-    <ObjectID>int</ObjectID>
+    <ObjectID>long</ObjectID>
     <UserID>int</UserID>
     <Test>boolean</Test>
     <CallBackLog>
       <CallBackLogInfo>
-        <CallBackLogID>int</CallBackLogID>
+        <CallBackLogID>long</CallBackLogID>
         <Date>dateTime</Date>
         <CallNumber>short</CallNumber>
         <ReturnCode>int</ReturnCode>
         <Message>string</Message>
       </CallBackLogInfo>
       <CallBackLogInfo>
-        <CallBackLogID>int</CallBackLogID>
+        <CallBackLogID>long</CallBackLogID>
         <Date>dateTime</Date>
         <CallNumber>short</CallNumber>
         <ReturnCode>int</ReturnCode>
