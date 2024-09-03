@@ -56,7 +56,7 @@ Content-Length: length
     <CallBackFailedListResponse xmlns="https://os.ecgrid.io/">
       <CallBackFailedListResult>
         <CallBackQueueIDInfo>
-          <CallBackQueueID>int</CallBackQueueID>
+          <CallBackQueueID>long</CallBackQueueID>
           <Date>dateTime</Date>
           <CallBackEvent>
             <CallBackEventID>int</CallBackEventID>
@@ -79,7 +79,7 @@ Content-Length: length
           <CallsRemaining>short</CallsRemaining>
           <NextCall>dateTime</NextCall>
           <Status>Active or Pending or Completed or Error or Canceled</Status>
-          <ObjectID>int</ObjectID>
+          <ObjectID>long</ObjectID>
           <UserID>int</UserID>
           <Test>boolean</Test>
           <CallBackLog>
