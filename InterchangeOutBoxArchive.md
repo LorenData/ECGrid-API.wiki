@@ -122,7 +122,7 @@ Content-Length: length
         <TotalPages>short</TotalPages>
         <InterchangeIDInfoList>
           <InterchangeIDInfo>
-            <InterchangeID>int</InterchangeID>
+            <InterchangeID>long</InterchangeID>
             <InterchangeProcessDate>dateTime</InterchangeProcessDate>
             <NetworkIDFrom>int</NetworkIDFrom>
             <NetworkNameFrom>string</NetworkNameFrom>
@@ -145,7 +145,7 @@ Content-Length: length
             <Parcels xsi:nil="true" />
           </InterchangeIDInfo>
           <InterchangeIDInfo>
-            <InterchangeID>int</InterchangeID>
+            <InterchangeID>long</InterchangeID>
             <InterchangeProcessDate>dateTime</InterchangeProcessDate>
             <NetworkIDFrom>int</NetworkIDFrom>
             <NetworkNameFrom>string</NetworkNameFrom>
@@ -219,7 +219,7 @@ Content-Length: length
         <TotalPages>short</TotalPages>
         <InterchangeIDInfoList>
           <InterchangeIDInfo>
-            <InterchangeID>int</InterchangeID>
+            <InterchangeID>long</InterchangeID>
             <InterchangeProcessDate>dateTime</InterchangeProcessDate>
             <NetworkIDFrom>int</NetworkIDFrom>
             <NetworkNameFrom>string</NetworkNameFrom>
@@ -242,7 +242,7 @@ Content-Length: length
             <Parcels xsi:nil="true" />
           </InterchangeIDInfo>
           <InterchangeIDInfo>
-            <InterchangeID>int</InterchangeID>
+            <InterchangeID>long</InterchangeID>
             <InterchangeProcessDate>dateTime</InterchangeProcessDate>
             <NetworkIDFrom>int</NetworkIDFrom>
             <NetworkNameFrom>string</NetworkNameFrom>
@@ -296,7 +296,7 @@ Content-Length: length
   <TotalPages>short</TotalPages>
   <InterchangeIDInfoList>
     <InterchangeIDInfo>
-      <InterchangeID>int</InterchangeID>
+      <InterchangeID>long</InterchangeID>
       <InterchangeProcessDate>dateTime</InterchangeProcessDate>
       <NetworkIDFrom>int</NetworkIDFrom>
       <NetworkNameFrom>string</NetworkNameFrom>
@@ -354,7 +354,7 @@ Content-Length: length
       </Parcels>
     </InterchangeIDInfo>
     <InterchangeIDInfo>
-      <InterchangeID>int</InterchangeID>
+      <InterchangeID>long</InterchangeID>
       <InterchangeProcessDate>dateTime</InterchangeProcessDate>
       <NetworkIDFrom>int</NetworkIDFrom>
       <NetworkNameFrom>string</NetworkNameFrom>
@@ -443,7 +443,7 @@ Content-Length: length
   <TotalPages>short</TotalPages>
   <InterchangeIDInfoList>
     <InterchangeIDInfo>
-      <InterchangeID>int</InterchangeID>
+      <InterchangeID>long</InterchangeID>
       <InterchangeProcessDate>dateTime</InterchangeProcessDate>
       <NetworkIDFrom>int</NetworkIDFrom>
       <NetworkNameFrom>string</NetworkNameFrom>
@@ -501,7 +501,7 @@ Content-Length: length
       </Parcels>
     </InterchangeIDInfo>
     <InterchangeIDInfo>
-      <InterchangeID>int</InterchangeID>
+      <InterchangeID>long</InterchangeID>
       <InterchangeProcessDate>dateTime</InterchangeProcessDate>
       <NetworkIDFrom>int</NetworkIDFrom>
       <NetworkNameFrom>string</NetworkNameFrom>
