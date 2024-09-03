@@ -25,7 +25,7 @@ Create a test call for a specific CallBackEventID.
 
 ## Returns
 
-   int
+   CallBackQueueIDInfo
 
 ***
 
