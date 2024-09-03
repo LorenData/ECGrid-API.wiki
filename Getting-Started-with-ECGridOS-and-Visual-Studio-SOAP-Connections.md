@@ -28,7 +28,7 @@ The same or similar process for referencing the ECGridOS API should apply to oth
 
 ![Add Web Reference](https://github.com/LorenData/ECGridOS_API/blob/master/wiki_img/Service_Reference_Settings_1.png)
 
-4. On the Add Web Services, enter the URL:https://ecgridos.net/v3.2/prod/ECGridOS.asmx and click the "->" button. Once the API is found click the "Add Reference" button.
+4. On the Add Web Services, enter the URL:https://ecgridos.net/v4.1/prod/ECGridOS.asmx and click the "->" button. Once the API is found click the "Add Reference" button.
 
 ![Add Web Reference](https://github.com/LorenData/ECGridOS_API/blob/master/wiki_img/Web_Reference_1.png)
 
