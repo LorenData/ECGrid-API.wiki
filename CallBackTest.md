@@ -7,8 +7,8 @@ Create a test call for a specific CallBackEventID.
 ```C#
   public int CallBackTest(string SessionID,
                           int CallBackEventID,
-                          int ParcelID,
-                          int InterchangeID,
+                          long ParcelID,
+                          long InterchangeID,
                           int UserID)
 ```
 
@@ -18,7 +18,7 @@ Create a test call for a specific CallBackEventID.
   * [SessionID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#sessionid) - String - GUID
   * [CallBackEventID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#callbackeventid) - int
   * [ParcelID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#parcelid) - Long
-  * [InterchangeID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#interchangeid) - Integer
+  * [InterchangeID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#interchangeid) - Long
   * [UserID](https://github.com/LorenData/ECGridOS_API/wiki/Parameters#userid) - Integer
 
 ***
@@ -46,8 +46,8 @@ SOAPAction: "https://os.ecgrid.io/CallBackTest"
     <CallBackTest xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
       <CallBackEventID>int</CallBackEventID>
-      <ParcelID>int</ParcelID>
-      <InterchangeID>int</InterchangeID>
+      <ParcelID>long</ParcelID>
+      <InterchangeID>long</InterchangeID>
       <UserID>int</UserID>
     </CallBackTest>
   </soap:Body>
@@ -64,7 +64,7 @@ Content-Length: length
   <soap:Body>
     <CallBackTestResponse xmlns="https://os.ecgrid.io/">
       <CallBackTestResult>
-        <CallBackQueueID>int</CallBackQueueID>
+        <CallBackQueueID>long</CallBackQueueID>
         <Date>dateTime</Date>
         <CallBackEvent>
           <CallBackEventID>int</CallBackEventID>
@@ -94,19 +94,19 @@ Content-Length: length
         <CallsRemaining>short</CallsRemaining>
         <NextCall>dateTime</NextCall>
         <Status>Active or Pending or Completed or Error or Canceled</Status>
-        <ObjectID>int</ObjectID>
+        <ObjectID>long</ObjectID>
         <UserID>int</UserID>
         <Test>boolean</Test>
         <CallBackLog>
           <CallBackLogInfo>
-            <CallBackLogID>int</CallBackLogID>
+            <CallBackLogID>long</CallBackLogID>
             <Date>dateTime</Date>
             <CallNumber>short</CallNumber>
             <ReturnCode>int</ReturnCode>
             <Message>string</Message>
           </CallBackLogInfo>
           <CallBackLogInfo>
-            <CallBackLogID>int</CallBackLogID>
+            <CallBackLogID>long</CallBackLogID>
             <Date>dateTime</Date>
             <CallNumber>short</CallNumber>
             <ReturnCode>int</ReturnCode>
@@ -136,8 +136,8 @@ Content-Length: length
     <CallBackTest xmlns="https://os.ecgrid.io/">
       <SessionID>string</SessionID>
       <CallBackEventID>int</CallBackEventID>
-      <ParcelID>int</ParcelID>
-      <InterchangeID>int</InterchangeID>
+      <ParcelID>long</ParcelID>
+      <InterchangeID>long</InterchangeID>
       <UserID>int</UserID>
     </CallBackTest>
   </soap12:Body>
@@ -154,7 +154,7 @@ Content-Length: length
   <soap12:Body>
     <CallBackTestResponse xmlns="https://os.ecgrid.io/">
       <CallBackTestResult>
-        <CallBackQueueID>int</CallBackQueueID>
+        <CallBackQueueID>long</CallBackQueueID>
         <Date>dateTime</Date>
         <CallBackEvent>
           <CallBackEventID>int</CallBackEventID>
@@ -184,19 +184,19 @@ Content-Length: length
         <CallsRemaining>short</CallsRemaining>
         <NextCall>dateTime</NextCall>
         <Status>Active or Pending or Completed or Error or Canceled</Status>
-        <ObjectID>int</ObjectID>
+        <ObjectID>long</ObjectID>
         <UserID>int</UserID>
         <Test>boolean</Test>
         <CallBackLog>
           <CallBackLogInfo>
-            <CallBackLogID>int</CallBackLogID>
+            <CallBackLogID>long</CallBackLogID>
             <Date>dateTime</Date>
             <CallNumber>short</CallNumber>
             <ReturnCode>int</ReturnCode>
             <Message>string</Message>
           </CallBackLogInfo>
           <CallBackLogInfo>
-            <CallBackLogID>int</CallBackLogID>
+            <CallBackLogID>long</CallBackLogID>
             <Date>dateTime</Date>
             <CallNumber>short</CallNumber>
             <ReturnCode>int</ReturnCode>
@@ -227,7 +227,7 @@ Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
 <CallBackQueueIDInfo xmlns="https://os.ecgrid.io/">
-  <CallBackQueueID>int</CallBackQueueID>
+  <CallBackQueueID>long</CallBackQueueID>
   <Date>dateTime</Date>
   <CallBackEvent>
     <CallBackEventID>int</CallBackEventID>
@@ -251,25 +251,25 @@ Content-Length: length
     </HTTPAuthentication>
     <CallBackQueue>
       <CallBackQueueIDInfo>
-        <CallBackQueueID>int</CallBackQueueID>
+        <CallBackQueueID>long</CallBackQueueID>
         <Date>dateTime</Date>
         <CallBackEvent d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
         <CallsRemaining>short</CallsRemaining>
         <NextCall>dateTime</NextCall>
         <Status>Active or Pending or Completed or Error or Canceled</Status>
-        <ObjectID>int</ObjectID>
+        <ObjectID>long</ObjectID>
         <UserID>int</UserID>
         <Test>boolean</Test>
         <CallBackLog d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
       </CallBackQueueIDInfo>
       <CallBackQueueIDInfo>
-        <CallBackQueueID>int</CallBackQueueID>
+        <CallBackQueueID>long</CallBackQueueID>
         <Date>dateTime</Date>
         <CallBackEvent d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
         <CallsRemaining>short</CallsRemaining>
         <NextCall>dateTime</NextCall>
         <Status>Active or Pending or Completed or Error or Canceled</Status>
-        <ObjectID>int</ObjectID>
+        <ObjectID>long</ObjectID>
         <UserID>int</UserID>
         <Test>boolean</Test>
         <CallBackLog d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
@@ -279,19 +279,19 @@ Content-Length: length
   <CallsRemaining>short</CallsRemaining>
   <NextCall>dateTime</NextCall>
   <Status>Active or Pending or Completed or Error or Canceled</Status>
-  <ObjectID>int</ObjectID>
+  <ObjectID>long</ObjectID>
   <UserID>int</UserID>
   <Test>boolean</Test>
   <CallBackLog>
     <CallBackLogInfo>
-      <CallBackLogID>int</CallBackLogID>
+      <CallBackLogID>long</CallBackLogID>
       <Date>dateTime</Date>
       <CallNumber>short</CallNumber>
       <ReturnCode>int</ReturnCode>
       <Message>string</Message>
     </CallBackLogInfo>
     <CallBackLogInfo>
-      <CallBackLogID>int</CallBackLogID>
+      <CallBackLogID>long</CallBackLogID>
       <Date>dateTime</Date>
       <CallNumber>short</CallNumber>
       <ReturnCode>int</ReturnCode>
@@ -322,7 +322,7 @@ Content-Length: length
 
 <?xml version="1.0" encoding="utf-8"?>
 <CallBackQueueIDInfo xmlns="https://os.ecgrid.io/">
-  <CallBackQueueID>int</CallBackQueueID>
+  <CallBackQueueID>long</CallBackQueueID>
   <Date>dateTime</Date>
   <CallBackEvent>
     <CallBackEventID>int</CallBackEventID>
@@ -346,25 +346,25 @@ Content-Length: length
     </HTTPAuthentication>
     <CallBackQueue>
       <CallBackQueueIDInfo>
-        <CallBackQueueID>int</CallBackQueueID>
+        <CallBackQueueID>long</CallBackQueueID>
         <Date>dateTime</Date>
         <CallBackEvent d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
         <CallsRemaining>short</CallsRemaining>
         <NextCall>dateTime</NextCall>
         <Status>Active or Pending or Completed or Error or Canceled</Status>
-        <ObjectID>int</ObjectID>
+        <ObjectID>long</ObjectID>
         <UserID>int</UserID>
         <Test>boolean</Test>
         <CallBackLog d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
       </CallBackQueueIDInfo>
       <CallBackQueueIDInfo>
-        <CallBackQueueID>int</CallBackQueueID>
+        <CallBackQueueID>long</CallBackQueueID>
         <Date>dateTime</Date>
         <CallBackEvent d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
         <CallsRemaining>short</CallsRemaining>
         <NextCall>dateTime</NextCall>
         <Status>Active or Pending or Completed or Error or Canceled</Status>
-        <ObjectID>int</ObjectID>
+        <ObjectID>long</ObjectID>
         <UserID>int</UserID>
         <Test>boolean</Test>
         <CallBackLog d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
@@ -374,19 +374,19 @@ Content-Length: length
   <CallsRemaining>short</CallsRemaining>
   <NextCall>dateTime</NextCall>
   <Status>Active or Pending or Completed or Error or Canceled</Status>
-  <ObjectID>int</ObjectID>
+  <ObjectID>long</ObjectID>
   <UserID>int</UserID>
   <Test>boolean</Test>
   <CallBackLog>
     <CallBackLogInfo>
-      <CallBackLogID>int</CallBackLogID>
+      <CallBackLogID>long</CallBackLogID>
       <Date>dateTime</Date>
       <CallNumber>short</CallNumber>
       <ReturnCode>int</ReturnCode>
       <Message>string</Message>
     </CallBackLogInfo>
     <CallBackLogInfo>
-      <CallBackLogID>int</CallBackLogID>
+      <CallBackLogID>long</CallBackLogID>
       <Date>dateTime</Date>
       <CallNumber>short</CallNumber>
       <ReturnCode>int</ReturnCode>
