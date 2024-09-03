@@ -247,25 +247,25 @@ Content-Length: length
     </HTTPAuthentication>
     <CallBackQueue>
       <CallBackQueueIDInfo>
-        <CallBackQueueID>int</CallBackQueueID>
+        <CallBackQueueID>long</CallBackQueueID>
         <Date>dateTime</Date>
         <CallBackEvent d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
         <CallsRemaining>short</CallsRemaining>
         <NextCall>dateTime</NextCall>
         <Status>Active or Pending or Completed or Error or Canceled</Status>
-        <ObjectID>int</ObjectID>
+        <ObjectID>long</ObjectID>
         <UserID>int</UserID>
         <Test>boolean</Test>
         <CallBackLog d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
       </CallBackQueueIDInfo>
       <CallBackQueueIDInfo>
-        <CallBackQueueID>int</CallBackQueueID>
+        <CallBackQueueID>long</CallBackQueueID>
         <Date>dateTime</Date>
         <CallBackEvent d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
         <CallsRemaining>short</CallsRemaining>
         <NextCall>dateTime</NextCall>
         <Status>Active or Pending or Completed or Error or Canceled</Status>
-        <ObjectID>int</ObjectID>
+        <ObjectID>long</ObjectID>
         <UserID>int</UserID>
         <Test>boolean</Test>
         <CallBackLog d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
@@ -294,25 +294,25 @@ Content-Length: length
     </HTTPAuthentication>
     <CallBackQueue>
       <CallBackQueueIDInfo>
-        <CallBackQueueID>int</CallBackQueueID>
+        <CallBackQueueID>long</CallBackQueueID>
         <Date>dateTime</Date>
         <CallBackEvent d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
         <CallsRemaining>short</CallsRemaining>
         <NextCall>dateTime</NextCall>
         <Status>Active or Pending or Completed or Error or Canceled</Status>
-        <ObjectID>int</ObjectID>
+        <ObjectID>long</ObjectID>
         <UserID>int</UserID>
         <Test>boolean</Test>
         <CallBackLog d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
       </CallBackQueueIDInfo>
       <CallBackQueueIDInfo>
-        <CallBackQueueID>int</CallBackQueueID>
+        <CallBackQueueID>long</CallBackQueueID>
         <Date>dateTime</Date>
         <CallBackEvent d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
         <CallsRemaining>short</CallsRemaining>
         <NextCall>dateTime</NextCall>
         <Status>Active or Pending or Completed or Error or Canceled</Status>
-        <ObjectID>int</ObjectID>
+        <ObjectID>long</ObjectID>
         <UserID>int</UserID>
         <Test>boolean</Test>
         <CallBackLog d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
@@ -365,25 +365,25 @@ Content-Length: length
     </HTTPAuthentication>
     <CallBackQueue>
       <CallBackQueueIDInfo>
-        <CallBackQueueID>int</CallBackQueueID>
+        <CallBackQueueID>long</CallBackQueueID>
         <Date>dateTime</Date>
         <CallBackEvent d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
         <CallsRemaining>short</CallsRemaining>
         <NextCall>dateTime</NextCall>
         <Status>Active or Pending or Completed or Error or Canceled</Status>
-        <ObjectID>int</ObjectID>
+        <ObjectID>long</ObjectID>
         <UserID>int</UserID>
         <Test>boolean</Test>
         <CallBackLog d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
       </CallBackQueueIDInfo>
       <CallBackQueueIDInfo>
-        <CallBackQueueID>int</CallBackQueueID>
+        <CallBackQueueID>long</CallBackQueueID>
         <Date>dateTime</Date>
         <CallBackEvent d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
         <CallsRemaining>short</CallsRemaining>
         <NextCall>dateTime</NextCall>
         <Status>Active or Pending or Completed or Error or Canceled</Status>
-        <ObjectID>int</ObjectID>
+        <ObjectID>long</ObjectID>
         <UserID>int</UserID>
         <Test>boolean</Test>
         <CallBackLog d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
@@ -412,25 +412,25 @@ Content-Length: length
     </HTTPAuthentication>
     <CallBackQueue>
       <CallBackQueueIDInfo>
-        <CallBackQueueID>int</CallBackQueueID>
+        <CallBackQueueID>long</CallBackQueueID>
         <Date>dateTime</Date>
         <CallBackEvent d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
         <CallsRemaining>short</CallsRemaining>
         <NextCall>dateTime</NextCall>
         <Status>Active or Pending or Completed or Error or Canceled</Status>
-        <ObjectID>int</ObjectID>
+        <ObjectID>long</ObjectID>
         <UserID>int</UserID>
         <Test>boolean</Test>
         <CallBackLog d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
       </CallBackQueueIDInfo>
       <CallBackQueueIDInfo>
-        <CallBackQueueID>int</CallBackQueueID>
+        <CallBackQueueID>long</CallBackQueueID>
         <Date>dateTime</Date>
         <CallBackEvent d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
         <CallsRemaining>short</CallsRemaining>
         <NextCall>dateTime</NextCall>
         <Status>Active or Pending or Completed or Error or Canceled</Status>
-        <ObjectID>int</ObjectID>
+        <ObjectID>long</ObjectID>
         <UserID>int</UserID>
         <Test>boolean</Test>
         <CallBackLog d5p1:nil="true" xmlns:d5p1="http://www.w3.org/2001/XMLSchema-instance" />
