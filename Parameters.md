@@ -388,7 +388,7 @@
 
 #### InterchangeID
 
-   _Integer_
+   _Long_
 
      The value assigned to a specific interchange. 
 
