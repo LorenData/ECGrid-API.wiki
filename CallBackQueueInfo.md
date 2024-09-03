@@ -19,7 +19,7 @@ Information for a a specific CallBackQueueID.
 
 ## Returns
 
-   int
+   CallBackQueueIDInfo
 
 ***
 
