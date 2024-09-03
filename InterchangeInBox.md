@@ -107,7 +107,7 @@ Content-Length: length
     <InterchangeInBoxResponse xmlns="https://os.ecgrid.io/">
       <InterchangeInBoxResult>
         <InterchangeIDInfo>
-          <InterchangeID>int</InterchangeID>
+          <InterchangeID>long</InterchangeID>
           <InterchangeProcessDate>dateTime</InterchangeProcessDate>
           <NetworkIDFrom>int</NetworkIDFrom>
           <NetworkNameFrom>string</NetworkNameFrom>
@@ -165,7 +165,7 @@ Content-Length: length
           </Parcels>
         </InterchangeIDInfo>
         <InterchangeIDInfo>
-          <InterchangeID>int</InterchangeID>
+          <InterchangeID>long</InterchangeID>
           <InterchangeProcessDate>dateTime</InterchangeProcessDate>
           <NetworkIDFrom>int</NetworkIDFrom>
           <NetworkNameFrom>string</NetworkNameFrom>
@@ -265,7 +265,7 @@ Content-Length: length
     <InterchangeInBoxResponse xmlns="https://os.ecgrid.io/">
       <InterchangeInBoxResult>
         <InterchangeIDInfo>
-          <InterchangeID>int</InterchangeID>
+          <InterchangeID>long</InterchangeID>
           <InterchangeProcessDate>dateTime</InterchangeProcessDate>
           <NetworkIDFrom>int</NetworkIDFrom>
           <NetworkNameFrom>string</NetworkNameFrom>
@@ -323,7 +323,7 @@ Content-Length: length
           </Parcels>
         </InterchangeIDInfo>
         <InterchangeIDInfo>
-          <InterchangeID>int</InterchangeID>
+          <InterchangeID>long</InterchangeID>
           <InterchangeProcessDate>dateTime</InterchangeProcessDate>
           <NetworkIDFrom>int</NetworkIDFrom>
           <NetworkNameFrom>string</NetworkNameFrom>
@@ -405,7 +405,7 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <ArrayOfInterchangeIDInfo xmlns="https://os.ecgrid.io/">
   <InterchangeIDInfo>
-    <InterchangeID>int</InterchangeID>
+    <InterchangeID>long</InterchangeID>
     <InterchangeProcessDate>dateTime</InterchangeProcessDate>
     <NetworkIDFrom>int</NetworkIDFrom>
     <NetworkNameFrom>string</NetworkNameFrom>
@@ -601,7 +601,7 @@ Content-Length: length
     </Parcels>
   </InterchangeIDInfo>
   <InterchangeIDInfo>
-    <InterchangeID>int</InterchangeID>
+    <InterchangeID>long</InterchangeID>
     <InterchangeProcessDate>dateTime</InterchangeProcessDate>
     <NetworkIDFrom>int</NetworkIDFrom>
     <NetworkNameFrom>string</NetworkNameFrom>
@@ -821,7 +821,7 @@ Content-Length: length
 <?xml version="1.0" encoding="utf-8"?>
 <ArrayOfInterchangeIDInfo xmlns="https://os.ecgrid.io/">
   <InterchangeIDInfo>
-    <InterchangeID>int</InterchangeID>
+    <InterchangeID>long</InterchangeID>
     <InterchangeProcessDate>dateTime</InterchangeProcessDate>
     <NetworkIDFrom>int</NetworkIDFrom>
     <NetworkNameFrom>string</NetworkNameFrom>
@@ -1017,7 +1017,7 @@ Content-Length: length
     </Parcels>
   </InterchangeIDInfo>
   <InterchangeIDInfo>
-    <InterchangeID>int</InterchangeID>
+    <InterchangeID>long</InterchangeID>
     <InterchangeProcessDate>dateTime</InterchangeProcessDate>
     <NetworkIDFrom>int</NetworkIDFrom>
     <NetworkNameFrom>string</NetworkNameFrom>
