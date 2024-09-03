@@ -112,25 +112,25 @@ Content-Length: length
         </HTTPAuthentication>
         <CallBackQueue>
           <CallBackQueueIDInfo>
-            <CallBackQueueID>int</CallBackQueueID>
+            <CallBackQueueID>long</CallBackQueueID>
             <Date>dateTime</Date>
             <CallBackEvent xsi:nil="true" />
             <CallsRemaining>short</CallsRemaining>
             <NextCall>dateTime</NextCall>
             <Status>Active or Pending or Completed or Error or Canceled</Status>
-            <ObjectID>int</ObjectID>
+            <ObjectID>long</ObjectID>
             <UserID>int</UserID>
             <Test>boolean</Test>
             <CallBackLog xsi:nil="true" />
           </CallBackQueueIDInfo>
           <CallBackQueueIDInfo>
-            <CallBackQueueID>int</CallBackQueueID>
+            <CallBackQueueID>long</CallBackQueueID>
             <Date>dateTime</Date>
             <CallBackEvent xsi:nil="true" />
             <CallsRemaining>short</CallsRemaining>
             <NextCall>dateTime</NextCall>
             <Status>Active or Pending or Completed or Error or Canceled</Status>
-            <ObjectID>int</ObjectID>
+            <ObjectID>long</ObjectID>
             <UserID>int</UserID>
             <Test>boolean</Test>
             <CallBackLog xsi:nil="true" />
@@ -207,25 +207,25 @@ Content-Length: length
         </HTTPAuthentication>
         <CallBackQueue>
           <CallBackQueueIDInfo>
-            <CallBackQueueID>int</CallBackQueueID>
+            <CallBackQueueID>long</CallBackQueueID>
             <Date>dateTime</Date>
             <CallBackEvent xsi:nil="true" />
             <CallsRemaining>short</CallsRemaining>
             <NextCall>dateTime</NextCall>
             <Status>Active or Pending or Completed or Error or Canceled</Status>
-            <ObjectID>int</ObjectID>
+            <ObjectID>long</ObjectID>
             <UserID>int</UserID>
             <Test>boolean</Test>
             <CallBackLog xsi:nil="true" />
           </CallBackQueueIDInfo>
           <CallBackQueueIDInfo>
-            <CallBackQueueID>int</CallBackQueueID>
+            <CallBackQueueID>long</CallBackQueueID>
             <Date>dateTime</Date>
             <CallBackEvent xsi:nil="true" />
             <CallsRemaining>short</CallsRemaining>
             <NextCall>dateTime</NextCall>
             <Status>Active or Pending or Completed or Error or Canceled</Status>
-            <ObjectID>int</ObjectID>
+            <ObjectID>long</ObjectID>
             <UserID>int</UserID>
             <Test>boolean</Test>
             <CallBackLog xsi:nil="true" />
@@ -276,7 +276,7 @@ Content-Length: length
   </HTTPAuthentication>
   <CallBackQueue>
     <CallBackQueueIDInfo>
-      <CallBackQueueID>int</CallBackQueueID>
+      <CallBackQueueID>long</CallBackQueueID>
       <Date>dateTime</Date>
       <CallBackEvent>
         <CallBackEventID>int</CallBackEventID>
@@ -299,7 +299,7 @@ Content-Length: length
       <CallsRemaining>short</CallsRemaining>
       <NextCall>dateTime</NextCall>
       <Status>Active or Pending or Completed or Error or Canceled</Status>
-      <ObjectID>int</ObjectID>
+      <ObjectID>long</ObjectID>
       <UserID>int</UserID>
       <Test>boolean</Test>
       <CallBackLog>
@@ -331,7 +331,7 @@ Content-Length: length
       <CallsRemaining>short</CallsRemaining>
       <NextCall>dateTime</NextCall>
       <Status>Active or Pending or Completed or Error or Canceled</Status>
-      <ObjectID>int</ObjectID>
+      <ObjectID>long</ObjectID>
       <UserID>int</UserID>
       <Test>boolean</Test>
       <CallBackLog>
@@ -385,7 +385,7 @@ Content-Length: length
   </HTTPAuthentication>
   <CallBackQueue>
     <CallBackQueueIDInfo>
-      <CallBackQueueID>int</CallBackQueueID>
+      <CallBackQueueID>long</CallBackQueueID>
       <Date>dateTime</Date>
       <CallBackEvent>
         <CallBackEventID>int</CallBackEventID>
@@ -408,7 +408,7 @@ Content-Length: length
       <CallsRemaining>short</CallsRemaining>
       <NextCall>dateTime</NextCall>
       <Status>Active or Pending or Completed or Error or Canceled</Status>
-      <ObjectID>int</ObjectID>
+      <ObjectID>long</ObjectID>
       <UserID>int</UserID>
       <Test>boolean</Test>
       <CallBackLog>
@@ -417,7 +417,7 @@ Content-Length: length
       </CallBackLog>
     </CallBackQueueIDInfo>
     <CallBackQueueIDInfo>
-      <CallBackQueueID>int</CallBackQueueID>
+      <CallBackQueueID>long</CallBackQueueID>
       <Date>dateTime</Date>
       <CallBackEvent>
         <CallBackEventID>int</CallBackEventID>
@@ -440,7 +440,7 @@ Content-Length: length
       <CallsRemaining>short</CallsRemaining>
       <NextCall>dateTime</NextCall>
       <Status>Active or Pending or Completed or Error or Canceled</Status>
-      <ObjectID>int</ObjectID>
+      <ObjectID>long</ObjectID>
       <UserID>int</UserID>
       <Test>boolean</Test>
       <CallBackLog>
