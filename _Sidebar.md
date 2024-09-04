@@ -35,5 +35,6 @@
 * [Class Properties](https://github.com/LorenData/ECGridOS_API/wiki/Class-Properties)
 * [SOAP Exceptions](https://github.com/LorenData/ECGridOS_API/wiki/Soap-Exceptions)
 * [Revision Updates](https://github.com/LorenData/ECGrid-API/wiki/Revision-Updates)
+* [ECGridOSMailboxIO.exe](https://github.com/LorenData/ECGrid-API/wiki/ECGridOSMailboxIO.exe-Web-Services-Tool)
 
 [**Legacy Forum Q & A**](https://github.com/LorenData/ECGridOS_API/wiki/Legacy-Forum-Q-&-A)
