@@ -1,6 +1,34 @@
 ECGRIDOS Revision Updates
 (v4.0 & v4.1)
 
+09/04/24
+Updated API calls which include ParcelID, InterchangeID, and ObjectID, to 64-bit Integer. This change is effective across every function call and every class object where ParcelID, InterchangeID, and ObjectID are included.
+
+Class Object Changes
+ 
+* CallBackQueueIDInfo Object - CallBackQueueID from Int to Long (int64), ObjectID from Int to Long(int64)
+* CallBackLogInfo Object - CallBackLogID from Int to Long (int64)
+* InterchangeIDInfo Object - InterchangeID from Int to Long (int64)
+* ManifestInfo Object - InterchangeID from Int to Long (int64), ParcelID Long(int64)
+* ParcelIDInfo Object - ParcelID - Long(int64), Included InterchangeIDInfo - InterchangeID from Int to Long (int64)
+ 
+API Calls
+ 
+* CallBackQueueInfo - Parameter
+* CallBackTest - Parameter
+
+* InterchangeCancel - Parameter
+* InterchangeInfo - Parameter
+* InterchangeManifest - Parameter
+* InterchangeResend - Parameter
+
+* KeyGet - Parameter
+* KeyList - Parameter
+* KeyRemove - Parameter
+* KeySet - Parameter
+* KeySetMinutes - Parameter
+
+
 4.1.469 - 04/29/2024
 Fixed typo in _CarbonCopyAdd()
 
