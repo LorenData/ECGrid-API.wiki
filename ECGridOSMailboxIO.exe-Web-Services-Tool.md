@@ -1,6 +1,6 @@
 The ECGridOS Windows Command Line Tool is a console program used to upload and download files using ECGridOS API Web Services over an SSL encrypted channel on port 443 (just like HTTPs on your web browser), using a simple script:
 
-**Example:** _ECGridOSMailboxIO <API Key> "C:\Loren Data\outbox" -upload:<ECGridID>,<ECGridID> -log_
+**Example:** _ECGridOSMailboxIO {API Key} "C:\Loren Data\outbox" -upload:{ECGridID},{ECGridID} -log_
 
 Using the ECGridOS Web Services tool allows you to:
 
