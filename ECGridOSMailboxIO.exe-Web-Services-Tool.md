@@ -6,8 +6,8 @@ Using the ECGridOS Web Services tool allows you to:
 
 * Upload a single EDI file by specifying the path combined with the filename.
 * Upload a single MFT or Non-EDI file by specifying the path combined with the filename and both ECGrid IDs.
-* Upload a multiple EDI files by specifying the path or directory on the file system.
-* Upload a multiple MFT or Non-EDI files by specifying the path or directory on the file system and both ECGrid IDs.
+* Upload multiple EDI files by specifying the path or directory on the file system.
+* Upload multiple MFT or Non-EDI files by specifying the path or directory on the file system and both ECGrid IDs.
 * Download all Pending files from the ECGrid InBox to a specified folder or directory.
 
 We recommend you fully review the ReadMe file, included in the zip file. 
