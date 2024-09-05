@@ -38,3 +38,8 @@
 * [ECGridOSMailboxIO.exe](https://github.com/LorenData/ECGrid-API/wiki/ECGridOSMailboxIO.exe-Web-Services-Tool)
 
 [**Legacy Forum Q & A**](https://github.com/LorenData/ECGridOS_API/wiki/Legacy-Forum-Q-&-A)
+
+[**Recent Updates**]
+* [ECGridOSMailboxIO.exe](https://github.com/LorenData/ECGrid-API/wiki/ECGridOSMailboxIO.exe-Web-Services-Tool)
+* [ECGridOS API 64-bit Update]
+* [Revision Updates](https://github.com/LorenData/ECGrid-API/wiki/Revision-Updates)
