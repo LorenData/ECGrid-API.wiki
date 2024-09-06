@@ -7,6 +7,11 @@
 * [**HTTP Connections**](https://github.com/LorenData/ECGridOS_API/wiki/Getting-Started-with-ECGridOS-and-HTTP-Connections)
 * [**Visual Studio SOAP Connections**](https://github.com/LorenData/ECGridOS_API/wiki/Getting-Started-with-ECGridOS-and-Visual-Studio-SOAP-Connections)
 
+[**Updates**](https://github.com/LorenData/ECGrid-API/wiki/Recent-Updates)
+* [ECGridOSMailboxIO.exe](https://github.com/LorenData/ECGrid-API/wiki/ECGridOSMailboxIO.exe-Web-Services-Tool)
+* [ECGridOS API 64-bit Update](https://github.com/LorenData/ECGrid-API/wiki/ECGridOS-API-64%E2%80%90bit-Update)
+* [Revision Updates](https://github.com/LorenData/ECGrid-API/wiki/Revision-Updates)
+
 [**ECGridOS Wiki**](https://github.com/LorenData/ECGrid-API/wiki/ECGridOS-Wiki)
 * [About ECGridOS and Loren Data Corp.](https://github.com/LorenData/ECGridOS_API/wiki/About-ECGridOS-and-Loren-Data-Corp.)
 * [Documentation & Nomenclature](https://github.com/LorenData/ECGridOS_API/wiki/Documentation-&-Nomenclature)
@@ -38,8 +43,3 @@
 * [ECGridOSMailboxIO.exe](https://github.com/LorenData/ECGrid-API/wiki/ECGridOSMailboxIO.exe-Web-Services-Tool)
 
 [**Legacy Forum Q & A**](https://github.com/LorenData/ECGridOS_API/wiki/Legacy-Forum-Q-&-A)
-
-[**Updates**](https://github.com/LorenData/ECGrid-API/wiki/Recent-Updates)
-* [ECGridOSMailboxIO.exe](https://github.com/LorenData/ECGrid-API/wiki/ECGridOSMailboxIO.exe-Web-Services-Tool)
-* [ECGridOS API 64-bit Update]
-* [Revision Updates](https://github.com/LorenData/ECGrid-API/wiki/Revision-Updates)
