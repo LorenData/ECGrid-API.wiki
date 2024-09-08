@@ -14,4 +14,4 @@ We recommend you fully review the ReadMe file, included in the zip file.
 
 **You can access the tool through the link below:**
 
-https://lorendatacorp.ecgrid.com/docs/ECGridMailboxIO.zip
+https://lorendatacorp.ecgrid.com/docs/ECGridOSMailboxIO.zip
