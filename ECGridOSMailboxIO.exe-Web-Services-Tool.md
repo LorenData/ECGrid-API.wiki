@@ -12,6 +12,6 @@ Using the ECGridOS Web Services tool allows you to:
 
 We recommend you fully review the ReadMe file, included in the zip file. 
 
-**You can access the tool through the link below:**
+**You can download the tool by clicking the link below:**
 
 https://lorendatacorp.ecgrid.com/docs/ECGridOSMailboxIO.zip
